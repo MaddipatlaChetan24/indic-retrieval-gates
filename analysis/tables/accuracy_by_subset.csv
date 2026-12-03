@@ -1,0 +1,253 @@
+model,lang,subset,split,pass,gold,n,in_acc,lo,hi
+qwen2.5-7b,en,all,all,cb,English gold,802,0.2344139650872818,0.20448877805486285,0.2655860349127182
+qwen2.5-7b,en,all,all,rag,English gold,802,0.4077306733167082,0.3740648379052369,0.44142768079800493
+qwen2.5-7b,en,all,test,cb,English gold,151,0.2119205298013245,0.1456953642384106,0.271523178807947
+qwen2.5-7b,en,all,test,rag,English gold,151,0.37748344370860926,0.304635761589404,0.45695364238410596
+qwen2.5-7b,en,native,all,cb,English gold,500,0.25,0.21,0.2860499999999999
+qwen2.5-7b,en,native,all,rag,English gold,500,0.39,0.348,0.43204999999999993
+qwen2.5-7b,en,native,test,cb,English gold,100,0.2,0.13,0.28
+qwen2.5-7b,en,native,test,rag,English gold,100,0.38,0.29,0.48
+qwen2.5-7b,en,parallel,all,cb,English gold,302,0.20860927152317882,0.16556291390728478,0.25165562913907286
+qwen2.5-7b,en,parallel,all,rag,English gold,302,0.4370860927152318,0.38079470198675497,0.49337748344370863
+qwen2.5-7b,en,parallel,test,cb,English gold,51,0.23529411764705882,0.1367647058823534,0.35294117647058826
+qwen2.5-7b,en,parallel,test,rag,English gold,51,0.37254901960784315,0.23529411764705882,0.5098039215686274
+qwen2.5-7b,hi,all,all,cb,"language gold (+en aliases, script-robust)",802,0.07855361596009976,0.059850374064837904,0.09725685785536159
+qwen2.5-7b,hi,all,all,rag,"language gold (+en aliases, script-robust)",802,0.3266832917705736,0.2955112219451372,0.36034912718204487
+qwen2.5-7b,hi,all,all,tr,English gold (human; MT soft gold on native),802,0.1546134663341646,0.12967581047381546,0.18079800498753118
+qwen2.5-7b,hi,all,all,tr_no_mt,"English gold, human only",802,0.1396508728179551,0.11596009975062344,0.1633416458852868
+qwen2.5-7b,hi,all,test,cb,"language gold (+en aliases, script-robust)",151,0.08609271523178808,0.046357615894039736,0.13245033112582782
+qwen2.5-7b,hi,all,test,rag,"language gold (+en aliases, script-robust)",151,0.423841059602649,0.3443708609271523,0.5033112582781457
+qwen2.5-7b,hi,all,test,tr,English gold (human; MT soft gold on native),151,0.17218543046357615,0.11258278145695365,0.23841059602649006
+qwen2.5-7b,hi,all,test,tr_no_mt,"English gold, human only",151,0.1456953642384106,0.09271523178807947,0.2052980132450331
+qwen2.5-7b,hi,native,all,cb,"language gold (+en aliases, script-robust)",500,0.068,0.046,0.09
+qwen2.5-7b,hi,native,all,rag,"language gold (+en aliases, script-robust)",500,0.406,0.364,0.448
+qwen2.5-7b,hi,native,all,tr,English gold (human; MT soft gold on native),500,0.122,0.096,0.152
+qwen2.5-7b,hi,native,all,tr_no_mt,"English gold, human only",500,0.098,0.074,0.124
+qwen2.5-7b,hi,native,test,cb,"language gold (+en aliases, script-robust)",100,0.08,0.03,0.13
+qwen2.5-7b,hi,native,test,rag,"language gold (+en aliases, script-robust)",100,0.49,0.39,0.6
+qwen2.5-7b,hi,native,test,tr,English gold (human; MT soft gold on native),100,0.14,0.08,0.21
+qwen2.5-7b,hi,native,test,tr_no_mt,"English gold, human only",100,0.1,0.05,0.16
+qwen2.5-7b,hi,parallel,all,cb,"language gold (+en aliases, script-robust)",302,0.09602649006622517,0.06291390728476821,0.1291390728476821
+qwen2.5-7b,hi,parallel,all,rag,"language gold (+en aliases, script-robust)",302,0.19536423841059603,0.1490066225165563,0.24172185430463577
+qwen2.5-7b,hi,parallel,all,tr,English gold (human; MT soft gold on native),302,0.20860927152317882,0.16556291390728478,0.25165562913907286
+qwen2.5-7b,hi,parallel,all,tr_no_mt,"English gold, human only",302,0.20860927152317882,0.16556291390728478,0.25165562913907286
+qwen2.5-7b,hi,parallel,test,cb,"language gold (+en aliases, script-robust)",51,0.09803921568627451,0.0196078431372549,0.17647058823529413
+qwen2.5-7b,hi,parallel,test,rag,"language gold (+en aliases, script-robust)",51,0.29411764705882354,0.17647058823529413,0.4117647058823529
+qwen2.5-7b,hi,parallel,test,tr,English gold (human; MT soft gold on native),51,0.23529411764705882,0.1367647058823534,0.35294117647058826
+qwen2.5-7b,hi,parallel,test,tr_no_mt,"English gold, human only",51,0.23529411764705882,0.1367647058823534,0.35294117647058826
+qwen2.5-7b,te,all,all,cb,"language gold (+en aliases, script-robust)",802,0.04738154613466334,0.032418952618453865,0.06359102244389027
+qwen2.5-7b,te,all,all,rag,"language gold (+en aliases, script-robust)",802,0.20947630922693267,0.18079800498753118,0.23566084788029926
+qwen2.5-7b,te,all,all,tr,English gold (human; MT soft gold on native),802,0.14214463840399003,0.11596009975062344,0.1658354114713217
+qwen2.5-7b,te,all,all,tr_no_mt,"English gold, human only",802,0.12967581047381546,0.10470698254364093,0.15336658354114713
+qwen2.5-7b,te,all,test,cb,"language gold (+en aliases, script-robust)",151,0.039735099337748346,0.013245033112582781,0.0728476821192053
+qwen2.5-7b,te,all,test,rag,"language gold (+en aliases, script-robust)",151,0.2185430463576159,0.152317880794702,0.2847682119205298
+qwen2.5-7b,te,all,test,tr,English gold (human; MT soft gold on native),151,0.1456953642384106,0.08609271523178808,0.19884105960264883
+qwen2.5-7b,te,all,test,tr_no_mt,"English gold, human only",151,0.12582781456953643,0.0728476821192053,0.17880794701986755
+qwen2.5-7b,te,native,all,cb,"language gold (+en aliases, script-robust)",500,0.034,0.02,0.050049999999999956
+qwen2.5-7b,te,native,all,rag,"language gold (+en aliases, script-robust)",500,0.298,0.25795000000000007,0.34
+qwen2.5-7b,te,native,all,tr,English gold (human; MT soft gold on native),500,0.102,0.076,0.128
+qwen2.5-7b,te,native,all,tr_no_mt,"English gold, human only",500,0.082,0.058,0.108
+qwen2.5-7b,te,native,test,cb,"language gold (+en aliases, script-robust)",100,0.01,0.0,0.03
+qwen2.5-7b,te,native,test,rag,"language gold (+en aliases, script-robust)",100,0.3,0.22,0.39
+qwen2.5-7b,te,native,test,tr,English gold (human; MT soft gold on native),100,0.1,0.05,0.16
+qwen2.5-7b,te,native,test,tr_no_mt,"English gold, human only",100,0.07,0.03,0.12024999999999977
+qwen2.5-7b,te,parallel,all,cb,"language gold (+en aliases, script-robust)",302,0.0695364238410596,0.04304635761589404,0.09933774834437085
+qwen2.5-7b,te,parallel,all,rag,"language gold (+en aliases, script-robust)",302,0.06291390728476821,0.03642384105960265,0.09602649006622517
+qwen2.5-7b,te,parallel,all,tr,English gold (human; MT soft gold on native),302,0.20860927152317882,0.16556291390728478,0.25165562913907286
+qwen2.5-7b,te,parallel,all,tr_no_mt,"English gold, human only",302,0.20860927152317882,0.16556291390728478,0.25165562913907286
+qwen2.5-7b,te,parallel,test,cb,"language gold (+en aliases, script-robust)",51,0.09803921568627451,0.0196078431372549,0.17647058823529413
+qwen2.5-7b,te,parallel,test,rag,"language gold (+en aliases, script-robust)",51,0.058823529411764705,0.0,0.13725490196078433
+qwen2.5-7b,te,parallel,test,tr,English gold (human; MT soft gold on native),51,0.23529411764705882,0.1367647058823534,0.35294117647058826
+qwen2.5-7b,te,parallel,test,tr_no_mt,"English gold, human only",51,0.23529411764705882,0.1367647058823534,0.35294117647058826
+qwen2.5-7b,bn,all,all,cb,"language gold (+en aliases, script-robust)",802,0.09850374064837905,0.07852244389027435,0.11845386533665836
+qwen2.5-7b,bn,all,all,rag,"language gold (+en aliases, script-robust)",802,0.31546134663341646,0.2855361596009975,0.3479114713216957
+qwen2.5-7b,bn,all,all,tr,English gold (human; MT soft gold on native),802,0.21820448877805487,0.19077306733167082,0.24812967581047382
+qwen2.5-7b,bn,all,all,tr_no_mt,"English gold, human only",802,0.1770573566084788,0.15211970074812967,0.20324189526184538
+qwen2.5-7b,bn,all,test,cb,"language gold (+en aliases, script-robust)",151,0.12582781456953643,0.0728476821192053,0.18543046357615894
+qwen2.5-7b,bn,all,test,rag,"language gold (+en aliases, script-robust)",151,0.33774834437086093,0.2647350993377485,0.4105960264900662
+qwen2.5-7b,bn,all,test,tr,English gold (human; MT soft gold on native),151,0.24503311258278146,0.17880794701986755,0.31788079470198677
+qwen2.5-7b,bn,all,test,tr_no_mt,"English gold, human only",151,0.2119205298013245,0.1456953642384106,0.2781456953642384
+qwen2.5-7b,bn,native,all,cb,"language gold (+en aliases, script-robust)",500,0.1,0.074,0.128
+qwen2.5-7b,bn,native,all,rag,"language gold (+en aliases, script-robust)",500,0.414,0.372,0.458
+qwen2.5-7b,bn,native,all,tr,English gold (human; MT soft gold on native),500,0.224,0.188,0.26
+qwen2.5-7b,bn,native,all,tr_no_mt,"English gold, human only",500,0.158,0.128,0.19
+qwen2.5-7b,bn,native,test,cb,"language gold (+en aliases, script-robust)",100,0.14,0.08,0.21
+qwen2.5-7b,bn,native,test,rag,"language gold (+en aliases, script-robust)",100,0.42,0.33,0.52
+qwen2.5-7b,bn,native,test,tr,English gold (human; MT soft gold on native),100,0.25,0.17975000000000022,0.3402499999999998
+qwen2.5-7b,bn,native,test,tr_no_mt,"English gold, human only",100,0.2,0.13,0.29
+qwen2.5-7b,bn,parallel,all,cb,"language gold (+en aliases, script-robust)",302,0.09602649006622517,0.06291390728476821,0.13245033112582782
+qwen2.5-7b,bn,parallel,all,rag,"language gold (+en aliases, script-robust)",302,0.152317880794702,0.11258278145695365,0.18874172185430463
+qwen2.5-7b,bn,parallel,all,tr,English gold (human; MT soft gold on native),302,0.20860927152317882,0.16556291390728478,0.25165562913907286
+qwen2.5-7b,bn,parallel,all,tr_no_mt,"English gold, human only",302,0.20860927152317882,0.16556291390728478,0.25165562913907286
+qwen2.5-7b,bn,parallel,test,cb,"language gold (+en aliases, script-robust)",51,0.09803921568627451,0.0196078431372549,0.19607843137254902
+qwen2.5-7b,bn,parallel,test,rag,"language gold (+en aliases, script-robust)",51,0.17647058823529413,0.0784313725490196,0.29411764705882354
+qwen2.5-7b,bn,parallel,test,tr,English gold (human; MT soft gold on native),51,0.23529411764705882,0.1367647058823534,0.35294117647058826
+qwen2.5-7b,bn,parallel,test,tr_no_mt,"English gold, human only",51,0.23529411764705882,0.1367647058823534,0.35294117647058826
+llama3.1-8b,en,all,all,cb,English gold,802,0.29177057356608477,0.26059850374064836,0.32169576059850374
+llama3.1-8b,en,all,all,rag,English gold,802,0.4251870324189526,0.39024314214463846,0.4613466334164589
+llama3.1-8b,en,all,test,cb,English gold,151,0.2582781456953642,0.19205298013245034,0.32450331125827814
+llama3.1-8b,en,all,test,rag,English gold,151,0.36423841059602646,0.2913907284768212,0.44370860927152317
+llama3.1-8b,en,native,all,cb,English gold,500,0.308,0.27,0.352
+llama3.1-8b,en,native,all,rag,English gold,500,0.39,0.346,0.43204999999999993
+llama3.1-8b,en,native,test,cb,English gold,100,0.24,0.16,0.33
+llama3.1-8b,en,native,test,rag,English gold,100,0.32,0.23,0.41
+llama3.1-8b,en,parallel,all,cb,English gold,302,0.26490066225165565,0.2152317880794702,0.3113410596026489
+llama3.1-8b,en,parallel,all,rag,English gold,302,0.48344370860927155,0.4271523178807947,0.5397350993377483
+llama3.1-8b,en,parallel,test,cb,English gold,51,0.29411764705882354,0.17647058823529413,0.43137254901960786
+llama3.1-8b,en,parallel,test,rag,English gold,51,0.45098039215686275,0.3137254901960784,0.5882352941176471
+llama3.1-8b,hi,all,all,cb,"language gold (+en aliases, script-robust)",802,0.14214463840399003,0.11845386533665836,0.1658354114713217
+llama3.1-8b,hi,all,all,rag,"language gold (+en aliases, script-robust)",802,0.3877805486284289,0.3553304239401497,0.4239401496259352
+llama3.1-8b,hi,all,all,tr,English gold (human; MT soft gold on native),802,0.19326683291770574,0.16458852867830423,0.22069825436408977
+llama3.1-8b,hi,all,all,tr_no_mt,"English gold, human only",802,0.16708229426433915,0.14089775561097256,0.19201995012468828
+llama3.1-8b,hi,all,test,cb,"language gold (+en aliases, script-robust)",151,0.16556291390728478,0.10596026490066225,0.2251655629139073
+llama3.1-8b,hi,all,test,rag,"language gold (+en aliases, script-robust)",151,0.4370860927152318,0.36407284768211934,0.5099337748344371
+llama3.1-8b,hi,all,test,tr,English gold (human; MT soft gold on native),151,0.23841059602649006,0.17218543046357615,0.304635761589404
+llama3.1-8b,hi,all,test,tr_no_mt,"English gold, human only",151,0.2119205298013245,0.1456953642384106,0.2781456953642384
+llama3.1-8b,hi,native,all,cb,"language gold (+en aliases, script-robust)",500,0.12,0.092,0.148
+llama3.1-8b,hi,native,all,rag,"language gold (+en aliases, script-robust)",500,0.488,0.444,0.532
+llama3.1-8b,hi,native,all,tr,English gold (human; MT soft gold on native),500,0.15,0.118,0.184
+llama3.1-8b,hi,native,all,tr_no_mt,"English gold, human only",500,0.108,0.08,0.138
+llama3.1-8b,hi,native,test,cb,"language gold (+en aliases, script-robust)",100,0.14,0.07,0.21
+llama3.1-8b,hi,native,test,rag,"language gold (+en aliases, script-robust)",100,0.53,0.43,0.63
+llama3.1-8b,hi,native,test,tr,English gold (human; MT soft gold on native),100,0.21,0.13,0.29
+llama3.1-8b,hi,native,test,tr_no_mt,"English gold, human only",100,0.17,0.1,0.25
+llama3.1-8b,hi,parallel,all,cb,"language gold (+en aliases, script-robust)",302,0.17880794701986755,0.1357615894039735,0.22185430463576158
+llama3.1-8b,hi,parallel,all,rag,"language gold (+en aliases, script-robust)",302,0.22185430463576158,0.17549668874172186,0.271523178807947
+llama3.1-8b,hi,parallel,all,tr,English gold (human; MT soft gold on native),302,0.26490066225165565,0.2152317880794702,0.3113410596026489
+llama3.1-8b,hi,parallel,all,tr_no_mt,"English gold, human only",302,0.26490066225165565,0.2152317880794702,0.3113410596026489
+llama3.1-8b,hi,parallel,test,cb,"language gold (+en aliases, script-robust)",51,0.21568627450980393,0.09803921568627451,0.3333333333333333
+llama3.1-8b,hi,parallel,test,rag,"language gold (+en aliases, script-robust)",51,0.2549019607843137,0.13725490196078433,0.37254901960784315
+llama3.1-8b,hi,parallel,test,tr,English gold (human; MT soft gold on native),51,0.29411764705882354,0.17647058823529413,0.43137254901960786
+llama3.1-8b,hi,parallel,test,tr_no_mt,"English gold, human only",51,0.29411764705882354,0.17647058823529413,0.43137254901960786
+llama3.1-8b,te,all,all,cb,"language gold (+en aliases, script-robust)",802,0.11471321695760599,0.09351620947630923,0.1371571072319202
+llama3.1-8b,te,all,all,rag,"language gold (+en aliases, script-robust)",802,0.29177057356608477,0.2581047381546135,0.3229426433915212
+llama3.1-8b,te,all,all,tr,English gold (human; MT soft gold on native),802,0.17331670822942644,0.14713216957605985,0.20074812967581046
+llama3.1-8b,te,all,all,tr_no_mt,"English gold, human only",802,0.15586034912718205,0.13092269326683292,0.18079800498753118
+llama3.1-8b,te,all,test,cb,"language gold (+en aliases, script-robust)",151,0.11920529801324503,0.0728476821192053,0.17218543046357615
+llama3.1-8b,te,all,test,rag,"language gold (+en aliases, script-robust)",151,0.31788079470198677,0.24503311258278146,0.39072847682119205
+llama3.1-8b,te,all,test,tr,English gold (human; MT soft gold on native),151,0.16556291390728478,0.10596026490066225,0.23178807947019867
+llama3.1-8b,te,all,test,tr_no_mt,"English gold, human only",151,0.1456953642384106,0.09254966887417233,0.2052980132450331
+llama3.1-8b,te,native,all,cb,"language gold (+en aliases, script-robust)",500,0.086,0.062,0.112
+llama3.1-8b,te,native,all,rag,"language gold (+en aliases, script-robust)",500,0.386,0.346,0.426
+llama3.1-8b,te,native,all,tr,English gold (human; MT soft gold on native),500,0.118,0.092,0.146
+llama3.1-8b,te,native,all,tr_no_mt,"English gold, human only",500,0.09,0.066,0.11604999999999996
+llama3.1-8b,te,native,test,cb,"language gold (+en aliases, script-robust)",100,0.07,0.03,0.12
+llama3.1-8b,te,native,test,rag,"language gold (+en aliases, script-robust)",100,0.41,0.31,0.51
+llama3.1-8b,te,native,test,tr,English gold (human; MT soft gold on native),100,0.1,0.05,0.16
+llama3.1-8b,te,native,test,tr_no_mt,"English gold, human only",100,0.07,0.02,0.12
+llama3.1-8b,te,parallel,all,cb,"language gold (+en aliases, script-robust)",302,0.16225165562913907,0.11920529801324503,0.2052980132450331
+llama3.1-8b,te,parallel,all,rag,"language gold (+en aliases, script-robust)",302,0.1357615894039735,0.09602649006622517,0.17549668874172186
+llama3.1-8b,te,parallel,all,tr,English gold (human; MT soft gold on native),302,0.26490066225165565,0.2152317880794702,0.3113410596026489
+llama3.1-8b,te,parallel,all,tr_no_mt,"English gold, human only",302,0.26490066225165565,0.2152317880794702,0.3113410596026489
+llama3.1-8b,te,parallel,test,cb,"language gold (+en aliases, script-robust)",51,0.21568627450980393,0.09803921568627451,0.3333333333333333
+llama3.1-8b,te,parallel,test,rag,"language gold (+en aliases, script-robust)",51,0.13725490196078433,0.058823529411764705,0.23529411764705882
+llama3.1-8b,te,parallel,test,tr,English gold (human; MT soft gold on native),51,0.29411764705882354,0.17647058823529413,0.43137254901960786
+llama3.1-8b,te,parallel,test,tr_no_mt,"English gold, human only",51,0.29411764705882354,0.17647058823529413,0.43137254901960786
+llama3.1-8b,bn,all,all,cb,"language gold (+en aliases, script-robust)",802,0.1596009975062344,0.13591022443890274,0.18456982543640896
+llama3.1-8b,bn,all,all,rag,"language gold (+en aliases, script-robust)",802,0.37032418952618457,0.33912094763092276,0.40399002493765584
+llama3.1-8b,bn,all,all,tr,English gold (human; MT soft gold on native),802,0.25311720698254364,0.2231920199501247,0.283073566084788
+llama3.1-8b,bn,all,all,tr_no_mt,"English gold, human only",802,0.2144638403990025,0.18703241895261846,0.24317331670822942
+llama3.1-8b,bn,all,test,cb,"language gold (+en aliases, script-robust)",151,0.2185430463576159,0.152317880794702,0.2847682119205298
+llama3.1-8b,bn,all,test,rag,"language gold (+en aliases, script-robust)",151,0.41721854304635764,0.33774834437086093,0.4966887417218543
+llama3.1-8b,bn,all,test,tr,English gold (human; MT soft gold on native),151,0.33112582781456956,0.2581125827814571,0.4105960264900662
+llama3.1-8b,bn,all,test,tr_no_mt,"English gold, human only",151,0.271523178807947,0.1986754966887417,0.3443708609271523
+llama3.1-8b,bn,native,all,cb,"language gold (+en aliases, script-robust)",500,0.178,0.14595000000000002,0.212
+llama3.1-8b,bn,native,all,rag,"language gold (+en aliases, script-robust)",500,0.472,0.43,0.5180999999999999
+llama3.1-8b,bn,native,all,tr,English gold (human; MT soft gold on native),500,0.246,0.208,0.286
+llama3.1-8b,bn,native,all,tr_no_mt,"English gold, human only",500,0.184,0.15,0.218
+llama3.1-8b,bn,native,test,cb,"language gold (+en aliases, script-robust)",100,0.24,0.16,0.32
+llama3.1-8b,bn,native,test,rag,"language gold (+en aliases, script-robust)",100,0.49,0.4,0.59
+llama3.1-8b,bn,native,test,tr,English gold (human; MT soft gold on native),100,0.35,0.26,0.45
+llama3.1-8b,bn,native,test,tr_no_mt,"English gold, human only",100,0.26,0.18,0.35
+llama3.1-8b,bn,parallel,all,cb,"language gold (+en aliases, script-robust)",302,0.1291390728476821,0.09271523178807947,0.16564569536423834
+llama3.1-8b,bn,parallel,all,rag,"language gold (+en aliases, script-robust)",302,0.20198675496688742,0.15562913907284767,0.24834437086092714
+llama3.1-8b,bn,parallel,all,tr,English gold (human; MT soft gold on native),302,0.26490066225165565,0.2152317880794702,0.3113410596026489
+llama3.1-8b,bn,parallel,all,tr_no_mt,"English gold, human only",302,0.26490066225165565,0.2152317880794702,0.3113410596026489
+llama3.1-8b,bn,parallel,test,cb,"language gold (+en aliases, script-robust)",51,0.17647058823529413,0.0784313725490196,0.29411764705882354
+llama3.1-8b,bn,parallel,test,rag,"language gold (+en aliases, script-robust)",51,0.27450980392156865,0.1568627450980392,0.39215686274509803
+llama3.1-8b,bn,parallel,test,tr,English gold (human; MT soft gold on native),51,0.29411764705882354,0.17647058823529413,0.43137254901960786
+llama3.1-8b,bn,parallel,test,tr_no_mt,"English gold, human only",51,0.29411764705882354,0.17647058823529413,0.43137254901960786
+qwen2.5-1.5b,en,all,all,cb,English gold,802,0.11596009975062344,0.09476309226932668,0.13840399002493767
+qwen2.5-1.5b,en,all,all,rag,English gold,802,0.32418952618453867,0.29177057356608477,0.3553615960099751
+qwen2.5-1.5b,en,all,test,cb,English gold,151,0.13245033112582782,0.07947019867549669,0.19205298013245034
+qwen2.5-1.5b,en,all,test,rag,English gold,151,0.2913907284768212,0.22500000000000017,0.36423841059602646
+qwen2.5-1.5b,en,native,all,cb,English gold,500,0.124,0.096,0.154
+qwen2.5-1.5b,en,native,all,rag,English gold,500,0.294,0.25795000000000007,0.33404999999999996
+qwen2.5-1.5b,en,native,test,cb,English gold,100,0.12,0.06,0.19
+qwen2.5-1.5b,en,native,test,rag,English gold,100,0.25,0.16,0.33
+qwen2.5-1.5b,en,parallel,all,cb,English gold,302,0.10264900662251655,0.0695364238410596,0.1357615894039735
+qwen2.5-1.5b,en,parallel,all,rag,English gold,302,0.3741721854304636,0.3211920529801324,0.4272350993377483
+qwen2.5-1.5b,en,parallel,test,cb,English gold,51,0.1568627450980392,0.058823529411764705,0.27450980392156865
+qwen2.5-1.5b,en,parallel,test,rag,English gold,51,0.37254901960784315,0.23529411764705882,0.5098039215686274
+qwen2.5-1.5b,hi,all,all,cb,"language gold (+en aliases, script-robust)",802,0.017456359102244388,0.008728179551122194,0.02743142144638404
+qwen2.5-1.5b,hi,all,all,rag,"language gold (+en aliases, script-robust)",802,0.185785536159601,0.16084788029925187,0.2144638403990025
+qwen2.5-1.5b,hi,all,all,tr,English gold (human; MT soft gold on native),802,0.07855361596009976,0.06109725685785536,0.09850374064837905
+qwen2.5-1.5b,hi,all,all,tr_no_mt,"English gold, human only",802,0.0685785536159601,0.05236907730673317,0.08603491271820449
+qwen2.5-1.5b,hi,all,test,cb,"language gold (+en aliases, script-robust)",151,0.026490066225165563,0.006622516556291391,0.052980132450331126
+qwen2.5-1.5b,hi,all,test,rag,"language gold (+en aliases, script-robust)",151,0.23178807947019867,0.16556291390728478,0.2980132450331126
+qwen2.5-1.5b,hi,all,test,tr,English gold (human; MT soft gold on native),151,0.12582781456953643,0.0728476821192053,0.17880794701986755
+qwen2.5-1.5b,hi,all,test,tr_no_mt,"English gold, human only",151,0.09933774834437085,0.052980132450331126,0.1456953642384106
+qwen2.5-1.5b,hi,native,all,cb,"language gold (+en aliases, script-robust)",500,0.01,0.002,0.02
+qwen2.5-1.5b,hi,native,all,rag,"language gold (+en aliases, script-robust)",500,0.22,0.184,0.256
+qwen2.5-1.5b,hi,native,all,tr,English gold (human; MT soft gold on native),500,0.064,0.044,0.086
+qwen2.5-1.5b,hi,native,all,tr_no_mt,"English gold, human only",500,0.048,0.03,0.068
+qwen2.5-1.5b,hi,native,test,cb,"language gold (+en aliases, script-robust)",100,0.0,0.0,0.0
+qwen2.5-1.5b,hi,native,test,rag,"language gold (+en aliases, script-robust)",100,0.24,0.16,0.32
+qwen2.5-1.5b,hi,native,test,tr,English gold (human; MT soft gold on native),100,0.11,0.05,0.17
+qwen2.5-1.5b,hi,native,test,tr_no_mt,"English gold, human only",100,0.07,0.03,0.12
+qwen2.5-1.5b,hi,parallel,all,cb,"language gold (+en aliases, script-robust)",302,0.029801324503311258,0.013245033112582781,0.04966887417218543
+qwen2.5-1.5b,hi,parallel,all,rag,"language gold (+en aliases, script-robust)",302,0.1291390728476821,0.09271523178807947,0.16887417218543047
+qwen2.5-1.5b,hi,parallel,all,tr,English gold (human; MT soft gold on native),302,0.10264900662251655,0.0695364238410596,0.1357615894039735
+qwen2.5-1.5b,hi,parallel,all,tr_no_mt,"English gold, human only",302,0.10264900662251655,0.0695364238410596,0.1357615894039735
+qwen2.5-1.5b,hi,parallel,test,cb,"language gold (+en aliases, script-robust)",51,0.0784313725490196,0.0196078431372549,0.1568627450980392
+qwen2.5-1.5b,hi,parallel,test,rag,"language gold (+en aliases, script-robust)",51,0.21568627450980393,0.11715686274509848,0.3333333333333333
+qwen2.5-1.5b,hi,parallel,test,tr,English gold (human; MT soft gold on native),51,0.1568627450980392,0.058823529411764705,0.27450980392156865
+qwen2.5-1.5b,hi,parallel,test,tr_no_mt,"English gold, human only",51,0.1568627450980392,0.058823529411764705,0.27450980392156865
+qwen2.5-1.5b,te,all,all,cb,"language gold (+en aliases, script-robust)",802,0.007481296758104738,0.0024937655860349127,0.013746882793017428
+qwen2.5-1.5b,te,all,all,rag,"language gold (+en aliases, script-robust)",802,0.08728179551122195,0.0685785536159601,0.10726309226932665
+qwen2.5-1.5b,te,all,all,tr,English gold (human; MT soft gold on native),802,0.08728179551122195,0.0685785536159601,0.10723192019950124
+qwen2.5-1.5b,te,all,all,tr_no_mt,"English gold, human only",802,0.07605985037406483,0.05860349127182045,0.09476309226932668
+qwen2.5-1.5b,te,all,test,cb,"language gold (+en aliases, script-robust)",151,0.006622516556291391,0.0,0.019867549668874173
+qwen2.5-1.5b,te,all,test,rag,"language gold (+en aliases, script-robust)",151,0.08609271523178808,0.039735099337748346,0.13245033112582782
+qwen2.5-1.5b,te,all,test,tr,English gold (human; MT soft gold on native),151,0.09933774834437085,0.052980132450331126,0.1456953642384106
+qwen2.5-1.5b,te,all,test,tr_no_mt,"English gold, human only",151,0.08609271523178808,0.046192052980132604,0.13245033112582782
+qwen2.5-1.5b,te,native,all,cb,"language gold (+en aliases, script-robust)",500,0.006,0.0,0.014
+qwen2.5-1.5b,te,native,all,rag,"language gold (+en aliases, script-robust)",500,0.124,0.09595000000000005,0.154
+qwen2.5-1.5b,te,native,all,tr,English gold (human; MT soft gold on native),500,0.078,0.056,0.102
+qwen2.5-1.5b,te,native,all,tr_no_mt,"English gold, human only",500,0.06,0.04,0.082
+qwen2.5-1.5b,te,native,test,cb,"language gold (+en aliases, script-robust)",100,0.0,0.0,0.0
+qwen2.5-1.5b,te,native,test,rag,"language gold (+en aliases, script-robust)",100,0.1,0.05,0.16
+qwen2.5-1.5b,te,native,test,tr,English gold (human; MT soft gold on native),100,0.07,0.03,0.12
+qwen2.5-1.5b,te,native,test,tr_no_mt,"English gold, human only",100,0.05,0.01,0.1
+qwen2.5-1.5b,te,parallel,all,cb,"language gold (+en aliases, script-robust)",302,0.009933774834437087,0.0,0.023178807947019868
+qwen2.5-1.5b,te,parallel,all,rag,"language gold (+en aliases, script-robust)",302,0.026490066225165563,0.009933774834437087,0.046357615894039736
+qwen2.5-1.5b,te,parallel,all,tr,English gold (human; MT soft gold on native),302,0.10264900662251655,0.0695364238410596,0.1357615894039735
+qwen2.5-1.5b,te,parallel,all,tr_no_mt,"English gold, human only",302,0.10264900662251655,0.0695364238410596,0.1357615894039735
+qwen2.5-1.5b,te,parallel,test,cb,"language gold (+en aliases, script-robust)",51,0.0196078431372549,0.0,0.058823529411764705
+qwen2.5-1.5b,te,parallel,test,rag,"language gold (+en aliases, script-robust)",51,0.058823529411764705,0.0,0.13725490196078433
+qwen2.5-1.5b,te,parallel,test,tr,English gold (human; MT soft gold on native),51,0.1568627450980392,0.058823529411764705,0.27450980392156865
+qwen2.5-1.5b,te,parallel,test,tr_no_mt,"English gold, human only",51,0.1568627450980392,0.058823529411764705,0.27450980392156865
+qwen2.5-1.5b,bn,all,all,cb,"language gold (+en aliases, script-robust)",802,0.02119700748129676,0.011221945137157107,0.03120324189526182
+qwen2.5-1.5b,bn,all,all,rag,"language gold (+en aliases, script-robust)",802,0.1882793017456359,0.16084788029925187,0.21571072319201995
+qwen2.5-1.5b,bn,all,all,tr,English gold (human; MT soft gold on native),802,0.13341645885286782,0.11097256857855362,0.15838528678304237
+qwen2.5-1.5b,bn,all,all,tr_no_mt,"English gold, human only",802,0.10723192019950124,0.08728179551122195,0.12967581047381546
+qwen2.5-1.5b,bn,all,test,cb,"language gold (+en aliases, script-robust)",151,0.019867549668874173,0.0,0.046357615894039736
+qwen2.5-1.5b,bn,all,test,rag,"language gold (+en aliases, script-robust)",151,0.19205298013245034,0.13245033112582782,0.25182119205298
+qwen2.5-1.5b,bn,all,test,tr,English gold (human; MT soft gold on native),151,0.152317880794702,0.09933774834437085,0.2119205298013245
+qwen2.5-1.5b,bn,all,test,tr_no_mt,"English gold, human only",151,0.13245033112582782,0.07947019867549669,0.19205298013245034
+qwen2.5-1.5b,bn,native,all,cb,"language gold (+en aliases, script-robust)",500,0.026,0.014,0.04
+qwen2.5-1.5b,bn,native,all,rag,"language gold (+en aliases, script-robust)",500,0.246,0.20995000000000003,0.284
+qwen2.5-1.5b,bn,native,all,tr,English gold (human; MT soft gold on native),500,0.152,0.122,0.184
+qwen2.5-1.5b,bn,native,all,tr_no_mt,"English gold, human only",500,0.11,0.084,0.138
+qwen2.5-1.5b,bn,native,test,cb,"language gold (+en aliases, script-robust)",100,0.01,0.0,0.03
+qwen2.5-1.5b,bn,native,test,rag,"language gold (+en aliases, script-robust)",100,0.23,0.15,0.32
+qwen2.5-1.5b,bn,native,test,tr,English gold (human; MT soft gold on native),100,0.15,0.09,0.23
+qwen2.5-1.5b,bn,native,test,tr_no_mt,"English gold, human only",100,0.12,0.06,0.19
+qwen2.5-1.5b,bn,parallel,all,cb,"language gold (+en aliases, script-robust)",302,0.013245033112582781,0.0033112582781456954,0.029801324503311258
+qwen2.5-1.5b,bn,parallel,all,rag,"language gold (+en aliases, script-robust)",302,0.09271523178807947,0.059602649006622516,0.12582781456953643
+qwen2.5-1.5b,bn,parallel,all,tr,English gold (human; MT soft gold on native),302,0.10264900662251655,0.0695364238410596,0.1357615894039735
+qwen2.5-1.5b,bn,parallel,all,tr_no_mt,"English gold, human only",302,0.10264900662251655,0.0695364238410596,0.1357615894039735
+qwen2.5-1.5b,bn,parallel,test,cb,"language gold (+en aliases, script-robust)",51,0.0392156862745098,0.0,0.09803921568627451
+qwen2.5-1.5b,bn,parallel,test,rag,"language gold (+en aliases, script-robust)",51,0.11764705882352941,0.0392156862745098,0.21568627450980393
+qwen2.5-1.5b,bn,parallel,test,tr,English gold (human; MT soft gold on native),51,0.1568627450980392,0.058823529411764705,0.27450980392156865
+qwen2.5-1.5b,bn,parallel,test,tr_no_mt,"English gold, human only",51,0.1568627450980392,0.058823529411764705,0.27450980392156865

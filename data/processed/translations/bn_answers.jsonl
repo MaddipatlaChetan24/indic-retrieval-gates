@@ -1,0 +1,500 @@
+{"id": "bn-nat-0000", "lang": "bn", "answers": ["জীবন সংসার"], "answers_en_mt": ["The World of Life"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0001", "lang": "bn", "answers": ["শশাঙ্ক"], "answers_en_mt": ["Shashank"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0002", "lang": "bn", "answers": ["১৫ জুন, ১৯০৯ সালে"], "answers_en_mt": ["On the 15th of June, 1909,"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0003", "lang": "bn", "answers": ["২০১১"], "answers_en_mt": ["2011"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0004", "lang": "bn", "answers": ["তিন"], "answers_en_mt": ["It's three."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0005", "lang": "bn", "answers": ["দুই"], "answers_en_mt": ["Two of them."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0006", "lang": "bn", "answers": ["বেথুন কলেজ"], "answers_en_mt": ["Bethune College"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0007", "lang": "bn", "answers": ["সান হুয়ান"], "answers_en_mt": ["San Juan"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0008", "lang": "bn", "answers": ["রোম"], "answers_en_mt": ["Rome"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0009", "lang": "bn", "answers": ["মেনেস অথবা নারমের"], "answers_en_mt": ["Menis or soft."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0010", "lang": "bn", "answers": ["হ্যানিবাল"], "answers_en_mt": ["It was Hannibal."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0011", "lang": "bn", "answers": ["সেন্ট পিটার্স হাই স্কুলে"], "answers_en_mt": ["St. Peter's High School"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0012", "lang": "bn", "answers": ["৬৭"], "answers_en_mt": ["67"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0013", "lang": "bn", "answers": ["রেবতী রমণ"], "answers_en_mt": ["Revathi Raman"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0500", "lang": "bn", "answers": ["সাত"], "answers_en_mt": ["It's seven."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0015", "lang": "bn", "answers": ["তাজউদ্দীন আহমদ"], "answers_en_mt": ["Tajuddin Ahmed"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0016", "lang": "bn", "answers": ["আইওএস ১২"], "answers_en_mt": ["IOS 12 and later"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0017", "lang": "bn", "answers": ["প্রথম গান"], "answers_en_mt": ["The first song."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0018", "lang": "bn", "answers": ["শচীন্দ্র লাল সিং"], "answers_en_mt": ["Sachindra Lal Singh is an Indian politician."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0019", "lang": "bn", "answers": ["ডান থেকে বাম দিকে"], "answers_en_mt": ["From right to left."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0020", "lang": "bn", "answers": ["১৪ই সেপ্টেম্বর, ১৮৮৮"], "answers_en_mt": ["It was September 14, 1888."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0021", "lang": "bn", "answers": ["প্রথম বাহাউদ্দিন সাম"], "answers_en_mt": ["The first Bahá'u'lláh"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0022", "lang": "bn", "answers": ["২০০৯"], "answers_en_mt": ["2009"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0023", "lang": "bn", "answers": ["১৯৩৮ সালের ১০ ফেব্রুয়ারি"], "answers_en_mt": ["February 10, 1938"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0024", "lang": "bn", "answers": ["১৯ শতকে"], "answers_en_mt": ["In the 19th century"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0025", "lang": "bn", "answers": ["স্ট্যামফোর্ড, কানেকটিকাট"], "answers_en_mt": ["Stamford, connecticut."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0026", "lang": "bn", "answers": ["“এল” ডিটাচমেন্ট"], "answers_en_mt": ["L Detachment"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0027", "lang": "bn", "answers": ["তিনটি"], "answers_en_mt": ["Three of them."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0028", "lang": "bn", "answers": ["১৬০০ সালে"], "answers_en_mt": ["In the 1600's."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0029", "lang": "bn", "answers": ["ম্যানগ্রোভ"], "answers_en_mt": ["The Mangrove"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0030", "lang": "bn", "answers": ["রোবাব"], "answers_en_mt": ["The robot."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0031", "lang": "bn", "answers": ["১৯৮১ সালে"], "answers_en_mt": ["In 1981"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0032", "lang": "bn", "answers": ["৬,২৩৬"], "answers_en_mt": ["6,236"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0033", "lang": "bn", "answers": ["৭০০-এর অধিক"], "answers_en_mt": ["More than 700"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0034", "lang": "bn", "answers": ["বাবরের"], "answers_en_mt": ["It's Babur."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0035", "lang": "bn", "answers": ["লীলা বনশালি"], "answers_en_mt": ["Leela Bonshali"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0036", "lang": "bn", "answers": ["২০১৪"], "answers_en_mt": ["2014"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0037", "lang": "bn", "answers": ["কলকাতা"], "answers_en_mt": ["Calcutta"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0038", "lang": "bn", "answers": ["এইচপি"], "answers_en_mt": ["H.P."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0039", "lang": "bn", "answers": ["নানক"], "answers_en_mt": ["The nanny."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0040", "lang": "bn", "answers": ["১৯৭৫"], "answers_en_mt": ["1975"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0041", "lang": "bn", "answers": ["– ১৯ জুলাই, ২০১২"], "answers_en_mt": ["July 19, 2012"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0042", "lang": "bn", "answers": ["১৯৭১"], "answers_en_mt": ["1971"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0043", "lang": "bn", "answers": ["ইস্ট্রোজেন ও প্রোজেস্টেরন"], "answers_en_mt": ["Estrogen and progesterone"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0044", "lang": "bn", "answers": ["২০০৮"], "answers_en_mt": ["2008"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0045", "lang": "bn", "answers": ["লিমা"], "answers_en_mt": ["What is it?"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0046", "lang": "bn", "answers": ["ঝরা পালক"], "answers_en_mt": ["Drop feathers"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0047", "lang": "bn", "answers": ["এক্টোডার্মাল কলার একাধিক স্তর নিয়ে"], "answers_en_mt": ["With multiple layers of ectodermal collar."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0048", "lang": "bn", "answers": ["ব্রিটিশদের"], "answers_en_mt": ["The British."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0049", "lang": "bn", "answers": ["৫,২৮৩ বর্গ কিলোমিটার"], "answers_en_mt": ["It is 5,283 square kilometers [5,283 sq mi] in size."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0050", "lang": "bn", "answers": ["১৯৪৯ খ্রিস্টাব্দে"], "answers_en_mt": ["I was born in the United States, in 1949."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0051", "lang": "bn", "answers": ["শমীন্দ্রনাথে"], "answers_en_mt": ["Shamindranath"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0052", "lang": "bn", "answers": ["বেলগ্রেড"], "answers_en_mt": ["Belgrade"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0053", "lang": "bn", "answers": ["৬৭৬,৫৫২ বর্গকিলোমিটার"], "answers_en_mt": ["It covers an area of 676,552 square kilometers."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0054", "lang": "bn", "answers": ["১২,৫৯৫.৯৫ বর্গ কিলোমিটার"], "answers_en_mt": ["It covers an area of 12,595.95 square kilometers."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0055", "lang": "bn", "answers": ["সংগ্রাম"], "answers_en_mt": ["The Struggle"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0056", "lang": "bn", "answers": ["২০১৮ সালের ২ জানুয়ারি"], "answers_en_mt": ["January 2, 2018"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0057", "lang": "bn", "answers": ["২০০০"], "answers_en_mt": ["2000"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0058", "lang": "bn", "answers": ["২৬ এপ্রিল, ১৫৬৪"], "answers_en_mt": ["April 26, 1564"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0059", "lang": "bn", "answers": ["১৫৬১ সালে"], "answers_en_mt": ["In the year 1561."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0060", "lang": "bn", "answers": ["জহির আব্বাস"], "answers_en_mt": ["Zahir Abbas"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0061", "lang": "bn", "answers": ["আঠারো"], "answers_en_mt": ["Eighteen."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0062", "lang": "bn", "answers": ["সরদার মইনউদ্দিন আহমদ"], "answers_en_mt": ["Sardar Moinuddin Ahmed"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0063", "lang": "bn", "answers": ["পুয়ের্তো রিকো ক্যারিবীয় দ্বীপপুঞ্জের উত্তর-পূর্ব অংশে"], "answers_en_mt": ["Puerto Rico in the northeastern part of the Caribbean"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0064", "lang": "bn", "answers": ["আরবি س-ل-م"], "answers_en_mt": ["Arabic س-ل-م"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0065", "lang": "bn", "answers": ["লয়"], "answers_en_mt": ["Loy"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0066", "lang": "bn", "answers": ["১৯১৩"], "answers_en_mt": ["1913"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0067", "lang": "bn", "answers": ["বোরজিগিন"], "answers_en_mt": ["Borzigin, what are you talking about?"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0068", "lang": "bn", "answers": ["আফানাসিয়েভিচ লেনিনগ্রাদ"], "answers_en_mt": ["Afanasievich Leningrad was the capital of the Russian Empire."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0069", "lang": "bn", "answers": ["৫ মিলিয়ন ডলার"], "answers_en_mt": ["$5 million."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0070", "lang": "bn", "answers": ["বাংলাদেশ জাতীয় বিশ্ববিদ্যালয়"], "answers_en_mt": ["Bangladesh National University is located in Bangalore."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0071", "lang": "bn", "answers": ["বাইবেল"], "answers_en_mt": ["The Bible"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0072", "lang": "bn", "answers": ["১ লিটার পানিতে ১০ মাইক্রোগ্রাম"], "answers_en_mt": ["10 micrograms in a liter of water."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0073", "lang": "bn", "answers": ["শিশুদের জ্ঞানের ঘাটতি সহ আরো অন্যান্য সমস্যা"], "answers_en_mt": ["Other problems, including cognitive deficits in children"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0074", "lang": "bn", "answers": ["প্রায় ৬০ লক্ষ"], "answers_en_mt": ["Approximately 60 million"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0075", "lang": "bn", "answers": ["মালয়"], "answers_en_mt": ["Malay"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0076", "lang": "bn", "answers": ["পিতৃপক্ষ"], "answers_en_mt": ["Parents"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0077", "lang": "bn", "answers": ["১৮৫৭ সালের ২৪ জানুয়ারি"], "answers_en_mt": ["January 24, 1857"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0078", "lang": "bn", "answers": ["১৯৪৫ সালের ৩০ এপ্রিল"], "answers_en_mt": ["I was born on April 30, 1945."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0079", "lang": "bn", "answers": ["অস্ট্রেলিয়া"], "answers_en_mt": ["Australia"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0080", "lang": "bn", "answers": ["উইন্ডোজ ১০"], "answers_en_mt": ["What is Windows 10?"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0081", "lang": "bn", "answers": ["ঢাকা"], "answers_en_mt": ["Dhaka"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0082", "lang": "bn", "answers": ["জলপাইগুড়ি"], "answers_en_mt": ["The Octopus"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0083", "lang": "bn", "answers": ["সিধু, কানু, চাঁদ প্রমুখ"], "answers_en_mt": ["Sidhu, Kanu, and Moon Pramukh."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0084", "lang": "bn", "answers": ["২৮ অক্টোবর, ১৮৬৭"], "answers_en_mt": ["October 28th, 1867"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0085", "lang": "bn", "answers": ["ভিয়েনতিয়েন"], "answers_en_mt": ["Vientiane"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0086", "lang": "bn", "answers": ["The Marine"], "answers_en_mt": ["The Marine."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0087", "lang": "bn", "answers": ["মার্কিন যুক্তরাষ্ট্রের"], "answers_en_mt": ["From the United States"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0088", "lang": "bn", "answers": ["সিটি ল কলেজে"], "answers_en_mt": ["City Law School."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0089", "lang": "bn", "answers": ["মহীশূর রাজ্য"], "answers_en_mt": ["Kingdom of Mysore"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0090", "lang": "bn", "answers": ["দুই"], "answers_en_mt": ["Two of them."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0091", "lang": "bn", "answers": ["পালি"], "answers_en_mt": ["Pally"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0092", "lang": "bn", "answers": ["উল্‌ম"], "answers_en_mt": ["The first."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0093", "lang": "bn", "answers": ["ইসলামাবাদ"], "answers_en_mt": ["Islamabad"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0094", "lang": "bn", "answers": ["গুনাহ"], "answers_en_mt": ["It's a sin."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0095", "lang": "bn", "answers": ["ফ্রান্স"], "answers_en_mt": ["France"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0096", "lang": "bn", "answers": ["১৪৫৩ খ্রিষ্টাব্দে"], "answers_en_mt": ["In 1453 C.E."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0097", "lang": "bn", "answers": ["১৩৪ বর্গমাইল"], "answers_en_mt": ["One hundred and thirty-four square miles."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0098", "lang": "bn", "answers": ["১৮৬০ খ্রিস্টাব্দে"], "answers_en_mt": ["In the 1860's"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0099", "lang": "bn", "answers": ["যোসেফ"], "answers_en_mt": ["What is it?"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0100", "lang": "bn", "answers": ["তিন"], "answers_en_mt": ["It's three."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0101", "lang": "bn", "answers": ["১৭০"], "answers_en_mt": ["170"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0102", "lang": "bn", "answers": ["মোটোরোলা"], "answers_en_mt": ["It's called Motorola."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0103", "lang": "bn", "answers": ["খ্রিষ্টপূর্ব ২৪০০ সালে"], "answers_en_mt": ["In the year 2400 B.C.E."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0104", "lang": "bn", "answers": ["আহমদ শাহ দুররানি"], "answers_en_mt": ["Ahmed Shah Durrani"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0105", "lang": "bn", "answers": ["সূর্য তুমি সাথী"], "answers_en_mt": ["Sun, you're my friend."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0106", "lang": "bn", "answers": ["মালে"], "answers_en_mt": ["In the mall."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0107", "lang": "bn", "answers": ["তিন"], "answers_en_mt": ["It's three."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0108", "lang": "bn", "answers": ["নেপিডো"], "answers_en_mt": ["The Nepean."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0109", "lang": "bn", "answers": ["ডি"], "answers_en_mt": ["D"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0110", "lang": "bn", "answers": ["খ্রিস্টীয় ১৫শ শতাব্দী"], "answers_en_mt": ["15th century C.E."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0111", "lang": "bn", "answers": ["শি জিনপিং"], "answers_en_mt": ["Xi Jinping"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0112", "lang": "bn", "answers": ["১৩৪ বর্গমাইল"], "answers_en_mt": ["One hundred and thirty-four square miles."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0113", "lang": "bn", "answers": ["তাজ খান কররানী"], "answers_en_mt": ["Taz Khan Karrani"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0114", "lang": "bn", "answers": ["ট্রাবল"], "answers_en_mt": ["Trouble"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0115", "lang": "bn", "answers": ["ভরত বংশের মহান উপাখ্যান"], "answers_en_mt": ["The great tales of the Bharata dynasty"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0116", "lang": "bn", "answers": ["পিটার"], "answers_en_mt": ["Peter, what's going on?"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0117", "lang": "bn", "answers": ["২০০৩ সালের ২৬শে মার্চ"], "answers_en_mt": ["On the 26th of March, 2003,"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0118", "lang": "bn", "answers": ["টাইটান স্পোর্টস ইনকর্পোরেটেড"], "answers_en_mt": ["Titans Sports Incorporated"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0119", "lang": "bn", "answers": ["১৯৭৬"], "answers_en_mt": ["1976"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0120", "lang": "bn", "answers": ["আবাকা খান"], "answers_en_mt": ["Abaka Khan"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0121", "lang": "bn", "answers": ["ওয়েলেসলি"], "answers_en_mt": ["Wellesley, where are you?"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0122", "lang": "bn", "answers": ["জামায়াতে ইসলামীর"], "answers_en_mt": ["Islamists in the Jamaat"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0123", "lang": "bn", "answers": ["১৯১৬"], "answers_en_mt": ["1916"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0124", "lang": "bn", "answers": ["পাউন্ড"], "answers_en_mt": ["The pound."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0125", "lang": "bn", "answers": ["১৮"], "answers_en_mt": ["18"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0126", "lang": "bn", "answers": ["১৯৪৯"], "answers_en_mt": ["1949"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0127", "lang": "bn", "answers": ["সৌদি আরবের মক্কা শহরে"], "answers_en_mt": ["In the city of Mecca, Saudi Arabia"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0128", "lang": "bn", "answers": ["১৪৭৩ সালের ১৮ ফেব্রুয়ারী"], "answers_en_mt": ["February 18, 1473"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0129", "lang": "bn", "answers": ["কালিন্দি"], "answers_en_mt": ["Kalindi"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0130", "lang": "bn", "answers": ["সবুজ"], "answers_en_mt": ["It's green."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0131", "lang": "bn", "answers": ["আব্দুল মোতালেব হাওলাদার"], "answers_en_mt": ["Abdul Motaleb Howladar is a former police officer."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0132", "lang": "bn", "answers": ["হোসেন শহীদ সোহরাওয়ার্দী ও আবুল হাশেমে"], "answers_en_mt": ["Hossein Shahid Sohrawardy and Abul Hashem"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0133", "lang": "bn", "answers": ["২১,১৯৬ কিমি"], "answers_en_mt": ["21,196 miles"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0134", "lang": "bn", "answers": ["খগেন্দ্র নাথ চক্রবর্তী"], "answers_en_mt": ["Khagendra Nath Chakraborty"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0135", "lang": "bn", "answers": ["ইউক্যারিওটিক"], "answers_en_mt": ["Eukaryotic"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0136", "lang": "bn", "answers": ["অনেকটা ডিম্বাকার"], "answers_en_mt": ["It's like an egg."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0137", "lang": "bn", "answers": ["১৮৭৯"], "answers_en_mt": ["1879"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0138", "lang": "bn", "answers": ["বঙ্গোপসাগরে"], "answers_en_mt": ["In the Bay of Bengal"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0139", "lang": "bn", "answers": ["২০০২"], "answers_en_mt": ["2002"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0140", "lang": "bn", "answers": ["১৯৫৩"], "answers_en_mt": ["1953"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0141", "lang": "bn", "answers": ["হ্যারি পটার অ্যান্ড দ্য ফিলোসফার্স স্টোন"], "answers_en_mt": ["Harry Potter and the Philosopher's Stone"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0142", "lang": "bn", "answers": ["চারটি"], "answers_en_mt": ["Four of them."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0143", "lang": "bn", "answers": ["পল ফ্রেঞ্চ"], "answers_en_mt": ["Paul French"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0144", "lang": "bn", "answers": ["এশিয়া"], "answers_en_mt": ["Asia"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0145", "lang": "bn", "answers": ["২০০০ সালে"], "answers_en_mt": ["In the year 2000"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0146", "lang": "bn", "answers": ["১৪৭৫ খ্রিষ্টাব্দের ৬ মার্চ"], "answers_en_mt": ["March 6, 1475"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0147", "lang": "bn", "answers": ["গুরু রামদাসের"], "answers_en_mt": ["It's from Guru Ramdas."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0501", "lang": "bn", "answers": ["১৮শ শতাব্দী"], "answers_en_mt": ["18th century"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0149", "lang": "bn", "answers": ["লেসবিয়ান"], "answers_en_mt": ["The lesbian."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0150", "lang": "bn", "answers": ["১৩০"], "answers_en_mt": ["130"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0151", "lang": "bn", "answers": ["২০৬টি"], "answers_en_mt": ["206 of them."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0152", "lang": "bn", "answers": ["হিটলার"], "answers_en_mt": ["Hitler is dead."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0153", "lang": "bn", "answers": ["৬৯৯৬"], "answers_en_mt": ["6996"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0154", "lang": "bn", "answers": ["বোভেরি"], "answers_en_mt": ["Bowery"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0155", "lang": "bn", "answers": ["কুয়োতলা"], "answers_en_mt": ["The watermelon."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0156", "lang": "bn", "answers": ["লি ঝাও হু"], "answers_en_mt": ["Li Zhao Hu"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0157", "lang": "bn", "answers": ["১,২০,৫৩৮ বর্গকিলোমিটার"], "answers_en_mt": ["It covers an area of 1,20,538 square kilometers."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0158", "lang": "bn", "answers": ["বারাসাত"], "answers_en_mt": ["Twelve and seven."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0159", "lang": "bn", "answers": ["৭৫০- ১২৫৮ খ্রিস্টাব্দ"], "answers_en_mt": ["750-1258 C.E. Jesus was born in Jerusalem."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0160", "lang": "bn", "answers": ["ওজেন দুবোয়া"], "answers_en_mt": ["Ozen Dubois is a good man."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0161", "lang": "bn", "answers": ["গৌতম বুদ্ধ"], "answers_en_mt": ["Gautama Buddha"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0162", "lang": "bn", "answers": ["অনুষ্টুপ"], "answers_en_mt": ["I'm sorry about that."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0163", "lang": "bn", "answers": ["১৯৭২ খ্রিস্টাব্দের ৪ঠা নভেম্বর"], "answers_en_mt": ["It was November 4, 1972."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0164", "lang": "bn", "answers": ["কামারপুকুর"], "answers_en_mt": ["The Pond of Kamara"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0165", "lang": "bn", "answers": ["১৪"], "answers_en_mt": ["14"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0166", "lang": "bn", "answers": ["১৫ জানুয়ারি ১৮৭৬"], "answers_en_mt": ["January 15, 1876"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0167", "lang": "bn", "answers": ["১৪"], "answers_en_mt": ["14"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0168", "lang": "bn", "answers": ["১৯৮০"], "answers_en_mt": ["1980"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0169", "lang": "bn", "answers": ["গৌতম বুদ্ধ"], "answers_en_mt": ["Gautama Buddha"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0170", "lang": "bn", "answers": ["১৪৯৮"], "answers_en_mt": ["1498"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0171", "lang": "bn", "answers": ["ঋগ্বেদ"], "answers_en_mt": ["The Rigveda"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0172", "lang": "bn", "answers": ["ব্রিটিশ ভারতের বঙ্গ প্রদেশের পাবনা জেলার হিমায়তপুরে"], "answers_en_mt": ["In Himayatpur, in the district of Pabna in the Bengal province of British India."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0173", "lang": "bn", "answers": ["মিলি অ্যানেট টেলর"], "answers_en_mt": ["Millie and Annette Taylor"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0174", "lang": "bn", "answers": ["জন ড্রিউ ব্যারিমোর"], "answers_en_mt": ["John Drew Barrymore"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0175", "lang": "bn", "answers": ["Anastomus oscitans"], "answers_en_mt": ["Anastomus oscitans, commonly known as"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0176", "lang": "bn", "answers": ["ত্রিশ লক্ষাধিক মানুষ"], "answers_en_mt": ["Thirty million people."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0177", "lang": "bn", "answers": ["তিন"], "answers_en_mt": ["It's three."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0178", "lang": "bn", "answers": ["৭৫টি"], "answers_en_mt": ["Seventy-five of them."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0179", "lang": "bn", "answers": ["মধ্যযুগের ইউরোপে"], "answers_en_mt": ["In the Middle Ages in Europe"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0180", "lang": "bn", "answers": ["মুন জে ইন"], "answers_en_mt": ["Moon Jae-in"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0181", "lang": "bn", "answers": ["ইলেকট্রন"], "answers_en_mt": ["The electron."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0182", "lang": "bn", "answers": ["২০০৯"], "answers_en_mt": ["2009"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0183", "lang": "bn", "answers": ["১১ টি"], "answers_en_mt": ["11 of them."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0184", "lang": "bn", "answers": ["ব্রহ্মদেশ"], "answers_en_mt": ["Brahma"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0185", "lang": "bn", "answers": ["১৯২০ সালে"], "answers_en_mt": ["In the 1920's"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0186", "lang": "bn", "answers": ["তেইশ বছর"], "answers_en_mt": ["Twenty three years."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0187", "lang": "bn", "answers": ["কাজাখ"], "answers_en_mt": ["The Kazakh"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0188", "lang": "bn", "answers": ["গৌতম বুদ্ধ"], "answers_en_mt": ["Gautama Buddha"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0189", "lang": "bn", "answers": ["মুসলমানদের"], "answers_en_mt": ["The Muslims."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0190", "lang": "bn", "answers": ["সিরাজউদ্দৌলা"], "answers_en_mt": ["Siraj-ud-Dawla"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0191", "lang": "bn", "answers": ["৭.৮ বা ৮.১ মাত্রা"], "answers_en_mt": ["7.8 or 8.1 magnitude."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0192", "lang": "bn", "answers": ["চার"], "answers_en_mt": ["Four of them."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0193", "lang": "bn", "answers": ["হানাহ্‌ এইসকফ"], "answers_en_mt": ["Hannah Ayscoff"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0194", "lang": "bn", "answers": ["১৯৭১"], "answers_en_mt": ["1971"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0195", "lang": "bn", "answers": ["সুত্ত"], "answers_en_mt": ["The Sutta"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0196", "lang": "bn", "answers": ["ঢাকা"], "answers_en_mt": ["Dhaka"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0197", "lang": "bn", "answers": ["রাবাহ"], "answers_en_mt": ["Why not?"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0198", "lang": "bn", "answers": ["৩১%"], "answers_en_mt": ["31%"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0199", "lang": "bn", "answers": ["গ্রিক ভাষাপরিবার"], "answers_en_mt": ["Greek language family"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0200", "lang": "bn", "answers": ["২০১৪ খ্রিস্টাব্দের ১০ অক্টোবর"], "answers_en_mt": ["The Bible says: \"Jehovah is near to all those asking him for a ransom\"."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0201", "lang": "bn", "answers": ["লুমিয়ের সিনেমাটোগ্রাফ"], "answers_en_mt": ["Lumière's cinematograph was also used."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0202", "lang": "bn", "answers": ["উমর ইবনুল খাত্তাব"], "answers_en_mt": ["He was a man of great wisdom."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0203", "lang": "bn", "answers": ["প্রায় ১ কোটি ৫০ লক্ষ"], "answers_en_mt": ["About one and a half million."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0204", "lang": "bn", "answers": ["প্রায় খ্রিস্টপূর্ব ৩০০ সালে"], "answers_en_mt": ["About 300 B.C.E."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0205", "lang": "bn", "answers": ["২০শে আগস্ট, ১৯৪৪"], "answers_en_mt": ["It was August 20, 1944."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0206", "lang": "bn", "answers": ["তানাখ"], "answers_en_mt": ["Tanakh"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0207", "lang": "bn", "answers": ["অটোম্যান সাম্রাজ্যের ইউস্কুবে"], "answers_en_mt": ["In the Ottoman Empire, the city was known as Uskube."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0208", "lang": "bn", "answers": ["গুজারিশ"], "answers_en_mt": ["Gujarish"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0209", "lang": "bn", "answers": ["পিয়ং ইয়াং"], "answers_en_mt": ["Pyongyang"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0210", "lang": "bn", "answers": ["১৯৮৮ সালের ৩১ মার্চ"], "answers_en_mt": ["It was March 31, 1988."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0211", "lang": "bn", "answers": ["মান্যতা"], "answers_en_mt": ["Obedience"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0212", "lang": "bn", "answers": ["রেবতী রমণ দত্ত"], "answers_en_mt": ["Revathi Raman Dutt"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0213", "lang": "bn", "answers": ["প্রায় সাত কোটি ১৫ লাখ"], "answers_en_mt": ["About seven and a half million."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0214", "lang": "bn", "answers": ["দুই"], "answers_en_mt": ["Two of them."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0215", "lang": "bn", "answers": ["১৯১২ সালে"], "answers_en_mt": ["In 1912"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0216", "lang": "bn", "answers": ["হুগলী জেলার রাধানগর গ্রামে"], "answers_en_mt": ["Radhanagar village in Hooghly district"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0217", "lang": "bn", "answers": ["রোমান সৈন্য"], "answers_en_mt": ["The Roman army"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0218", "lang": "bn", "answers": ["আলমগীর মনসুর মিন্টু মেমোরিয়াল কলেজ"], "answers_en_mt": ["Almagir Mansoor Mintu Memorial College"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0219", "lang": "bn", "answers": ["৬,২৩৬ টি"], "answers_en_mt": ["6,236 of them"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0220", "lang": "bn", "answers": ["জামাল আবদেল নাসের"], "answers_en_mt": ["This is Jamal Abdel Nasser."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0221", "lang": "bn", "answers": ["ড্যানিয়েল র‌্যাডক্লিফ"], "answers_en_mt": ["It was Daniel Radcliffe."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0222", "lang": "bn", "answers": ["১৯৬১"], "answers_en_mt": ["1961"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0223", "lang": "bn", "answers": ["১৯৬৯ সালে"], "answers_en_mt": ["In 1969"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0224", "lang": "bn", "answers": ["রিয়েলিটি বাইটস"], "answers_en_mt": ["Reality bytes"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0225", "lang": "bn", "answers": ["রিপন কলেজ"], "answers_en_mt": ["Ripon College"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0226", "lang": "bn", "answers": ["এইচ.আই.ভি"], "answers_en_mt": ["HIV, the virus that causes AIDS."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0227", "lang": "bn", "answers": ["২৫ ডিসেম্বর ১৮৭৬"], "answers_en_mt": ["It was December 25, 1876."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0228", "lang": "bn", "answers": ["Porphyrio porphyrio"], "answers_en_mt": ["Porphyrio is porphyrio."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0229", "lang": "bn", "answers": ["১৮৯৪"], "answers_en_mt": ["1894"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0230", "lang": "bn", "answers": ["১৮৩৯ থেকে ১৮৪২ সালের মধ্যে"], "answers_en_mt": ["Between 1839 and 1842"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0231", "lang": "bn", "answers": ["প্রতি বর্গমাইল এলাকায় ১ লক্ষ ১৫ হাজার"], "answers_en_mt": ["One hundred and fifteen thousand per square mile."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0232", "lang": "bn", "answers": ["৫.৭৯ মিলিয়ন বর্গ মাইল"], "answers_en_mt": ["5.79 million square miles"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0233", "lang": "bn", "answers": ["১"], "answers_en_mt": ["1"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0234", "lang": "bn", "answers": ["জ্যোতি বসু"], "answers_en_mt": ["Jyoti Basu"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0235", "lang": "bn", "answers": ["১৯৯৬ সালের ১২ ডিসেম্বর"], "answers_en_mt": ["It was December 12, 1996."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0236", "lang": "bn", "answers": ["আলাউদ্দিন খিলজি"], "answers_en_mt": ["He is a great man."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0237", "lang": "bn", "answers": ["৫ দিন"], "answers_en_mt": ["Five days."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0238", "lang": "bn", "answers": ["মাইন কাম্ফ"], "answers_en_mt": ["Mine is Kamph."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0239", "lang": "bn", "answers": ["শেষ বিকেলের মেয়ে"], "answers_en_mt": ["The girl from last afternoon."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0240", "lang": "bn", "answers": ["বর্তমান সৌদি আরবে অবস্থিত মক্কা নগরী"], "answers_en_mt": ["The city of Mecca in present-day Saudi Arabia"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0241", "lang": "bn", "answers": ["খ্রিষ্টপূর্ব নবম শতাব্দীর একেবারে শেষ কাল অথবা অষ্টম শতাব্দী"], "answers_en_mt": ["Late ninth or early eighth century B.C.E."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0242", "lang": "bn", "answers": ["ডেনড্রোনব্রাঞ্চিয়াটা"], "answers_en_mt": ["It's called the Dendrobranchia."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0243", "lang": "bn", "answers": ["১৫৮২ সালের ২৪ ফেব্রুয়ারি"], "answers_en_mt": ["February 24, 1582"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0244", "lang": "bn", "answers": ["২০১৮"], "answers_en_mt": ["2018"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0245", "lang": "bn", "answers": ["প্যারিস"], "answers_en_mt": ["I'm going to Paris."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0246", "lang": "bn", "answers": ["১৯৬৩ সালের ২৫ এপ্রিল"], "answers_en_mt": ["It was April 25, 1963."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0247", "lang": "bn", "answers": ["চার"], "answers_en_mt": ["Four of them."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0248", "lang": "bn", "answers": ["১৯৫৩ সালের ২ ফেব্রুয়ারি"], "answers_en_mt": ["February 2, 1953"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0249", "lang": "bn", "answers": ["জেরুসালেম"], "answers_en_mt": ["The city of Jerusalem."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0250", "lang": "bn", "answers": ["১"], "answers_en_mt": ["1"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0251", "lang": "bn", "answers": ["আওরঙ্গজেব"], "answers_en_mt": ["Aurangzeb"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0252", "lang": "bn", "answers": ["বহরমপুর"], "answers_en_mt": ["Bharampur"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0253", "lang": "bn", "answers": ["দুটি"], "answers_en_mt": ["Two of them."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0254", "lang": "bn", "answers": ["১০৮৮ খ্রিস্টাব্দে"], "answers_en_mt": ["In 1088 C.E."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0255", "lang": "bn", "answers": ["সংক্ষেপ, সমর্থন, সংগ্রহ, মিলন, একাধিক পদের একপদীকরণ"], "answers_en_mt": ["Abbreviation, support, collection, merger, unification of several terms"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0256", "lang": "bn", "answers": ["আরবি"], "answers_en_mt": ["Arabic"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0257", "lang": "bn", "answers": ["মামলুক"], "answers_en_mt": ["What do you mean?"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0258", "lang": "bn", "answers": ["আজ থেকে প্রায় ৪০ হাজার বছর আগে"], "answers_en_mt": ["About 40,000 years ago today."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0259", "lang": "bn", "answers": ["প্রায় ৬ হাজার"], "answers_en_mt": ["About six thousand."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0260", "lang": "bn", "answers": ["২০০০"], "answers_en_mt": ["2000"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0261", "lang": "bn", "answers": ["১৯৭১"], "answers_en_mt": ["1971"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0262", "lang": "bn", "answers": ["ক্যাম্ব্রিয়ান"], "answers_en_mt": ["The Cambrian"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0263", "lang": "bn", "answers": ["ডাউনি"], "answers_en_mt": ["Downie"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0264", "lang": "bn", "answers": ["১৮৯০-এর দশকে"], "answers_en_mt": ["In the 1890's"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0265", "lang": "bn", "answers": ["দুইটি"], "answers_en_mt": ["Two of them."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0266", "lang": "bn", "answers": ["দেব"], "answers_en_mt": ["I'll give it to you."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0267", "lang": "bn", "answers": ["এপ্রিল ১৮, ১৯৫৫"], "answers_en_mt": ["I was born on April 18, 1955."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0268", "lang": "bn", "answers": ["সনাতন ধর্ম"], "answers_en_mt": ["Traditional religion"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0269", "lang": "bn", "answers": ["ফারসি"], "answers_en_mt": ["Persian"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0270", "lang": "bn", "answers": ["মার্গারেট এলিজাবেথ নোবেল"], "answers_en_mt": ["Margaret Elizabeth Nobel was the first woman to be awarded the Nobel Prize for Literature."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0271", "lang": "bn", "answers": ["৮ জুন ৬৩২"], "answers_en_mt": ["June 8, 632"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0272", "lang": "bn", "answers": ["১৯২১ সালে"], "answers_en_mt": ["In the year 1921."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0273", "lang": "bn", "answers": ["হ্যারি পটার অ্যান্ড দ্য ফিলোসফার্স স্টোন"], "answers_en_mt": ["Harry Potter and the Philosopher's Stone"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0274", "lang": "bn", "answers": ["১৮ ফেব্রুয়ারি, ১৮৯৯"], "answers_en_mt": ["February 18, 1899"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0275", "lang": "bn", "answers": ["৭৩,৫৫৬,০০০ বর্গ কিলোমিটার"], "answers_en_mt": ["It covers an area of 73,556,000 square kilometers."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0276", "lang": "bn", "answers": ["ক্যাপ্রিসি"], "answers_en_mt": ["Capricious"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0277", "lang": "bn", "answers": ["২৪,৭০৯,০০০ বর্গ কি.মি"], "answers_en_mt": ["It covers an area of 24,709,000 square kilometers."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0278", "lang": "bn", "answers": ["১২৯৯ সালে"], "answers_en_mt": ["In the year 1299."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0279", "lang": "bn", "answers": ["ঋগ্বেদ"], "answers_en_mt": ["The Rigveda"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0280", "lang": "bn", "answers": ["২০১৩ সালের ২ মার্চ শনিবার রাতে"], "answers_en_mt": ["On the evening of Saturday, March 2, 2013,"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0281", "lang": "bn", "answers": ["আয়রন ম্যান"], "answers_en_mt": ["The Iron Man."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0282", "lang": "bn", "answers": ["আব্দুল্লাহ ইয়ামিন আব্দুল গাইয়ুম"], "answers_en_mt": ["I'm going to tell you something."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0283", "lang": "bn", "answers": ["ধণাত্মক"], "answers_en_mt": ["It's positive."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0284", "lang": "bn", "answers": ["উরুগুয়ে"], "answers_en_mt": ["Uruguay"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0285", "lang": "bn", "answers": ["একত্রিত হওয়া, নারী পুরুষ মিলিত হওয়া"], "answers_en_mt": ["Getting together, man and woman getting together."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0286", "lang": "bn", "answers": ["২০০৮"], "answers_en_mt": ["2008"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0287", "lang": "bn", "answers": ["ফ্র্যাংক ড্যারাবন্ট"], "answers_en_mt": ["It was Frank Darabont."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0288", "lang": "bn", "answers": ["১৯৮৮"], "answers_en_mt": ["1988"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0289", "lang": "bn", "answers": ["চন্দ্রগুপ্ত মৌর্য্য"], "answers_en_mt": ["Chandra Gupta Maurya was born in India."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0290", "lang": "bn", "answers": ["১৪৬৯ - ডিসেম্বর ২৪"], "answers_en_mt": ["1469 - December 24th"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0291", "lang": "bn", "answers": ["১৯০ বর্গ কিলোমিটার"], "answers_en_mt": ["190 square kilometers"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0292", "lang": "bn", "answers": ["৩৬"], "answers_en_mt": ["36"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0293", "lang": "bn", "answers": ["কলকাতা"], "answers_en_mt": ["Calcutta"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0294", "lang": "bn", "answers": ["৫ ফুট ১১ ইঞ্চি"], "answers_en_mt": ["5 feet 11 inches."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0295", "lang": "bn", "answers": ["১৯৬৭"], "answers_en_mt": ["1967"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0296", "lang": "bn", "answers": ["দক্ষিণ আফ্রিকা এবং ইংল্যান্ড"], "answers_en_mt": ["South Africa and England"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0297", "lang": "bn", "answers": ["গঙ্গা নদী"], "answers_en_mt": ["River Ganga"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0298", "lang": "bn", "answers": ["কুরআন"], "answers_en_mt": ["The Qur'an."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0299", "lang": "bn", "answers": ["১৯১৬ সালের ৮ ফেব্রুয়ারি"], "answers_en_mt": ["February 8, 1916."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0300", "lang": "bn", "answers": ["২০০৮ সালের দিকে"], "answers_en_mt": ["Around 2008"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0301", "lang": "bn", "answers": ["১৯০২ সালের ৬ই মার্চে"], "answers_en_mt": ["On the 6th of March, 1902,"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0302", "lang": "bn", "answers": ["১৯২১"], "answers_en_mt": ["1921"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0303", "lang": "bn", "answers": ["ওবেসিটি"], "answers_en_mt": ["Obesity"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0304", "lang": "bn", "answers": ["১৯২৩ সালের ২৪ জুলাই"], "answers_en_mt": ["July 24, 1923"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0305", "lang": "bn", "answers": ["১.৩৬ কেজি"], "answers_en_mt": ["It weighs 1.36 kg."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0306", "lang": "bn", "answers": ["১৮৬৮"], "answers_en_mt": ["1868"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0307", "lang": "bn", "answers": ["ডোন্ট ফরগেট"], "answers_en_mt": ["Do not forget."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0308", "lang": "bn", "answers": ["১৮১২"], "answers_en_mt": ["1812"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0309", "lang": "bn", "answers": ["জিন গুডএনাফ"], "answers_en_mt": ["Jean Goodenaf is here."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0310", "lang": "bn", "answers": ["২০০৮"], "answers_en_mt": ["2008"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0311", "lang": "bn", "answers": ["ডিসেম্বর ১৬, ১৯৭১ সালে"], "answers_en_mt": ["It was December 16, 1971."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0312", "lang": "bn", "answers": ["মেসোপটেমিয়া"], "answers_en_mt": ["It was in Mesopotamia."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0313", "lang": "bn", "answers": ["৩৩০ খ্রিস্টাব্দে"], "answers_en_mt": ["In 330 C.E."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0314", "lang": "bn", "answers": ["শাহরুখ খান"], "answers_en_mt": ["Shah Rukh Khan"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0315", "lang": "bn", "answers": ["ম্যানচেস্টার ইউনাইটেড"], "answers_en_mt": ["Manchester United is a football club."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0316", "lang": "bn", "answers": ["২০০৬ সালের ৩০ ডিসেম্বর"], "answers_en_mt": ["It was December 30, 2006."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0317", "lang": "bn", "answers": ["ইংল্যান্ডে"], "answers_en_mt": ["In England"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0318", "lang": "bn", "answers": ["হ্যারি পটার অ্যান্ড দ্য প্রিজনার অফ আজকাবান"], "answers_en_mt": ["Harry Potter and the Prisoner of Azkaban"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0319", "lang": "bn", "answers": ["বঙ্গীয় সাহিত্য পরিষদ"], "answers_en_mt": ["Bengali Literary Council"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0320", "lang": "bn", "answers": ["ইশি"], "answers_en_mt": ["Ishii, what's going on?"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0321", "lang": "bn", "answers": ["১৯১১"], "answers_en_mt": ["1911"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0322", "lang": "bn", "answers": ["১১৪টি"], "answers_en_mt": ["One hundred and fourteen."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0323", "lang": "bn", "answers": ["অটলবিহারী বাজপেয়ী প্রধানমন্ত্রী"], "answers_en_mt": ["Atal Bihari Vajpayee is the Prime Minister"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0324", "lang": "bn", "answers": ["১৯৫৩ সালের ২ ফেব্রুয়ারি"], "answers_en_mt": ["February 2, 1953"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0325", "lang": "bn", "answers": ["সান্তিয়াগো"], "answers_en_mt": ["What is it?"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0326", "lang": "bn", "answers": ["শ্রীপুর বা বিক্রমপুর"], "answers_en_mt": ["Sripur or Vikrampur"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0327", "lang": "bn", "answers": ["যুক্তরাষ্ট্র"], "answers_en_mt": ["United States"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0328", "lang": "bn", "answers": ["ঈশ্বরাম্মা"], "answers_en_mt": ["Mother of God."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0329", "lang": "bn", "answers": ["রিচার্ড স্টলম্যান"], "answers_en_mt": ["Richard Stallman is a man of many talents."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0330", "lang": "bn", "answers": ["কুরআন"], "answers_en_mt": ["The Qur'an."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0331", "lang": "bn", "answers": ["১৮৩৩ সালে"], "answers_en_mt": ["In 1833"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0332", "lang": "bn", "answers": ["সারাহ ও হাজেরা"], "answers_en_mt": ["Sarah and Hagar"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0333", "lang": "bn", "answers": ["Panthera tigris bengalensis"], "answers_en_mt": ["Panthera tigris bengalensis is a species of swallowtail butterfly."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0334", "lang": "bn", "answers": ["আইটি ও শিন কর্পোরেশন"], "answers_en_mt": ["I.T. and Shin Corporation"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0335", "lang": "bn", "answers": ["দকুজ খাতুন"], "answers_en_mt": ["The Dukes of Khatun"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0336", "lang": "bn", "answers": ["গ্রেগর জোহান মেন্ডেল"], "answers_en_mt": ["It was written by Gregor Johan Mendel."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0337", "lang": "bn", "answers": ["বিক্রমপুর (বর্তমান মুন্সীগঞ্জ জেলার) টঙ্গীবাড়ী উপজেলার সোনারং গ্রামের সেন পরিবারে"], "answers_en_mt": ["In the Sen family of Sonarang village of Tangiwari Upsala, Vikrampur (present-day Munsiganj district)"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0338", "lang": "bn", "answers": ["তৃতীয় বিগ্রহপালে"], "answers_en_mt": ["The third pilgrimage."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0339", "lang": "bn", "answers": ["১২ জুলাই ১৯৭৭"], "answers_en_mt": ["July 12, 1977"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0340", "lang": "bn", "answers": ["৫-৬ লিটার"], "answers_en_mt": ["Five or six liters."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0341", "lang": "bn", "answers": ["দ্বিতীয় বাহাদুর শাহ"], "answers_en_mt": ["Bahadur Shah II"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0342", "lang": "bn", "answers": ["ষোল"], "answers_en_mt": ["Sixteen of them."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0343", "lang": "bn", "answers": ["মিঃ এন্ড মিসেস আইয়ার"], "answers_en_mt": ["Mr. and Mrs. Iyer"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0344", "lang": "bn", "answers": ["১.৩৬ কেজি"], "answers_en_mt": ["It weighs 1.36 kg."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0345", "lang": "bn", "answers": ["ম্যানলো পার্কে"], "answers_en_mt": ["In Manlo Park."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0346", "lang": "bn", "answers": ["৭৫"], "answers_en_mt": ["75"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0347", "lang": "bn", "answers": ["পশ্চিমবঙ্গ"], "answers_en_mt": ["West Bengal"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0348", "lang": "bn", "answers": ["৪ হাজার ৪০০ ফুট"], "answers_en_mt": ["Four thousand four hundred feet."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0349", "lang": "bn", "answers": ["অর্ডোভিশিয়ান"], "answers_en_mt": ["The Ordovician"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0350", "lang": "bn", "answers": ["পর্তুগিসা সানতিস্তা"], "answers_en_mt": ["Portuguese Santista"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0351", "lang": "bn", "answers": ["বঙ্গবন্ধু শেখ মুজিবুর রহমান"], "answers_en_mt": ["Bangabandhu Sheikh Mujibur Rahman"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0352", "lang": "bn", "answers": ["মো. আখতারুজ্জামান"], "answers_en_mt": ["Mo Akhtarouzzaman"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0353", "lang": "bn", "answers": ["অষ্টম শ্রেণী পাশ"], "answers_en_mt": ["Eighth grade pass."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0354", "lang": "bn", "answers": ["ক্যান্সারের"], "answers_en_mt": ["It's called cancer."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0355", "lang": "bn", "answers": ["১৯১১"], "answers_en_mt": ["1911"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0356", "lang": "bn", "answers": ["আগ হি আগ"], "answers_en_mt": ["Oh, my God."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0357", "lang": "bn", "answers": ["ডোরেমন"], "answers_en_mt": ["The Doremon."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0358", "lang": "bn", "answers": ["মেরি"], "answers_en_mt": ["Mary."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0359", "lang": "bn", "answers": ["৩৯"], "answers_en_mt": ["39"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0360", "lang": "bn", "answers": ["আফগানি"], "answers_en_mt": ["Afghan"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0361", "lang": "bn", "answers": ["সংযুক্ত আরব আমিরাতের দুবাই"], "answers_en_mt": ["Dubai in the United Arab Emirates"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0362", "lang": "bn", "answers": ["প্রথম ফারাওয়ে"], "answers_en_mt": ["The first Faroe"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0363", "lang": "bn", "answers": ["রশিদ চৌধুরী"], "answers_en_mt": ["Rashid Chowdhury"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0364", "lang": "bn", "answers": ["আর্যভট্টীয়"], "answers_en_mt": ["Aryabhata"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0365", "lang": "bn", "answers": ["১৯৯২"], "answers_en_mt": ["1992"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0366", "lang": "bn", "answers": ["১২১৬"], "answers_en_mt": ["1216"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0367", "lang": "bn", "answers": ["দ্য বিলিভার"], "answers_en_mt": ["The Believer"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0368", "lang": "bn", "answers": ["২০১১"], "answers_en_mt": ["2011"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0369", "lang": "bn", "answers": ["বেদ"], "answers_en_mt": ["The Vedas."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0370", "lang": "bn", "answers": ["9.1085×10−28g"], "answers_en_mt": ["9.1085 × 10−28 g"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0371", "lang": "bn", "answers": ["বিশ্ব স্বাস্থ্য সংস্থা"], "answers_en_mt": ["World health organization"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0372", "lang": "bn", "answers": ["ত্যাগ ও বৈরাগ্যের"], "answers_en_mt": ["The sacrifice and the enmity"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0373", "lang": "bn", "answers": ["১৯৩৯"], "answers_en_mt": ["1939"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0374", "lang": "bn", "answers": ["কাবুল"], "answers_en_mt": ["It's Kabul."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0375", "lang": "bn", "answers": ["১৪"], "answers_en_mt": ["14"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0376", "lang": "bn", "answers": ["১৯৭১ সালের ১৫ ডিসেম্বর"], "answers_en_mt": ["It was December 15, 1971."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0377", "lang": "bn", "answers": ["দুটি"], "answers_en_mt": ["Two of them."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0378", "lang": "bn", "answers": ["পাঁচ"], "answers_en_mt": ["It's five."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0379", "lang": "bn", "answers": ["রাজা রামমোহন রায় (১৭৭২-১৮৩৩) ও তার বন্ধুবর্গ"], "answers_en_mt": ["Raja Rammohan Roy (1772-1833) and his friends"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0380", "lang": "bn", "answers": ["২৯ কিলোমিটার"], "answers_en_mt": ["Twenty-nine miles from here."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0381", "lang": "bn", "answers": ["প্রায় ৪৮১ ফুট"], "answers_en_mt": ["About 481 feet."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0382", "lang": "bn", "answers": ["লাগুক দোলা"], "answers_en_mt": ["Swing the hook."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0383", "lang": "bn", "answers": ["বগুড়া"], "answers_en_mt": ["The buffalo."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0384", "lang": "bn", "answers": ["যুক্তরাষ্ট্রের ওয়াশিংটন অঙ্গরাজ্যের রেডমন্ড শহরে"], "answers_en_mt": ["In the city of Redmond, Washington, U.S.A."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0385", "lang": "bn", "answers": ["লখনউ"], "answers_en_mt": ["Lucknow"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0386", "lang": "bn", "answers": ["হ্যারি পটার অ্যান্ড দ্য ফিলোসফার্স স্টোন"], "answers_en_mt": ["Harry Potter and the Philosopher's Stone"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0387", "lang": "bn", "answers": ["১৯৩৯ সালের জুলাই মাসে"], "answers_en_mt": ["In July 1939"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0388", "lang": "bn", "answers": ["২০১৩ সালে"], "answers_en_mt": ["In the year 2013"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0389", "lang": "bn", "answers": ["২০১৭ সালে"], "answers_en_mt": ["In 2017"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0390", "lang": "bn", "answers": ["প্রাচীন মানুষ"], "answers_en_mt": ["The Ancient People"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0391", "lang": "bn", "answers": ["১ জানুয়ারি ১৮৯৪"], "answers_en_mt": ["January 1, 1894"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0392", "lang": "bn", "answers": ["কামরুল হাসান"], "answers_en_mt": ["Kamrul Hasan"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0393", "lang": "bn", "answers": ["১৯৭১"], "answers_en_mt": ["1971"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0394", "lang": "bn", "answers": ["তিন গোয়েন্দা"], "answers_en_mt": ["The three spies."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0395", "lang": "bn", "answers": ["১৯১৪ খ্রিস্টাব্দের ৮ জুলাই"], "answers_en_mt": ["July 8, 1914"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0396", "lang": "bn", "answers": ["বাইবেল"], "answers_en_mt": ["The Bible"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0397", "lang": "bn", "answers": ["১৯৯২"], "answers_en_mt": ["1992"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0398", "lang": "bn", "answers": ["আমিনা"], "answers_en_mt": ["Amen to that."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0399", "lang": "bn", "answers": ["১৮৬১"], "answers_en_mt": ["1861"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0400", "lang": "bn", "answers": ["২০১৪"], "answers_en_mt": ["2014"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0401", "lang": "bn", "answers": ["প্রথম কন্সট্যান্টাইন"], "answers_en_mt": ["Constantine the Great"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0402", "lang": "bn", "answers": ["১১ টি"], "answers_en_mt": ["11 of them."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0403", "lang": "bn", "answers": ["মে ৩, ১৯২৯"], "answers_en_mt": ["It was May 3, 1929."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0404", "lang": "bn", "answers": ["কাঠমান্ডু"], "answers_en_mt": ["Kathmandu"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0405", "lang": "bn", "answers": ["পিঙ্গালি ভেঙ্কাইয়া"], "answers_en_mt": ["Pingali Venkaiah"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0406", "lang": "bn", "answers": ["ভারতীয় রিজার্ভ ব্যাংক"], "answers_en_mt": ["Reserve Bank of India"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0407", "lang": "bn", "answers": ["খ্রিস্টীয় ১২শ শতাব্দীতে"], "answers_en_mt": ["In the 12th century C.E."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0408", "lang": "bn", "answers": ["ড. কামাল হোসেনকে সভাপতি করে ৩৪ সদস্যের একটি কমিটি"], "answers_en_mt": ["A 34-member committee chaired by Dr. Kamal Hossain"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0409", "lang": "bn", "answers": ["কুতারাজা"], "answers_en_mt": ["I'm going to kill you."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0410", "lang": "bn", "answers": ["৪ খ্রিস্টপূর্বাব্দ?"], "answers_en_mt": ["4 B.C.E.?"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0411", "lang": "bn", "answers": ["আল কিতাব"], "answers_en_mt": ["The Al-Kitab"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0412", "lang": "bn", "answers": ["মুম্বাই"], "answers_en_mt": ["Mumbai"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0413", "lang": "bn", "answers": ["বুয়েন্স আয়ার্স বিশ্ববিদ্যালয়ে"], "answers_en_mt": ["At the University of Buenos Aires"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0414", "lang": "bn", "answers": ["লিওপোল্ডো বাসুর্তো"], "answers_en_mt": ["I'm going to tell you something."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0415", "lang": "bn", "answers": ["১৯৬১ সালে"], "answers_en_mt": ["In 1961"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0416", "lang": "bn", "answers": ["১২১৬"], "answers_en_mt": ["1216"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0417", "lang": "bn", "answers": ["সৈয়দ আহমেদ"], "answers_en_mt": ["Syed Ahmed"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0418", "lang": "bn", "answers": ["আগস্ট ২০, ১৮২৮"], "answers_en_mt": ["August 20, 1828"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0419", "lang": "bn", "answers": ["মে ১৯, ১৯০৮"], "answers_en_mt": ["It was May 19, 1908."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0420", "lang": "bn", "answers": ["জগবন্ধু দত্ত"], "answers_en_mt": ["Jagbandhu Dutt"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0421", "lang": "bn", "answers": ["সৈয়দ ফরিদ উদ্দিন"], "answers_en_mt": ["Syed Farid Uddin"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0422", "lang": "bn", "answers": ["৯৪"], "answers_en_mt": ["94"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0423", "lang": "bn", "answers": ["ইস্ট"], "answers_en_mt": ["The East."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0424", "lang": "bn", "answers": ["প্রথম উসমান"], "answers_en_mt": ["Osman the First"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0425", "lang": "bn", "answers": ["২১৩২০০"], "answers_en_mt": ["213200"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0426", "lang": "bn", "answers": ["৩৬ - ৩৮ ডিগ্রি সেন্টিগ্রেড"], "answers_en_mt": ["36 to 38 degrees Celsius."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0427", "lang": "bn", "answers": ["আইজাক নিউটন ও গটফ্রিড লাইবনিৎসে"], "answers_en_mt": ["Isaac Newton and Gottfried Leibniz"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0428", "lang": "bn", "answers": ["জোসেফ জ্যাকবসন এবং ব্যারেট কমিস্কি"], "answers_en_mt": ["Joseph Jacobson and Barrett Comiskey"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0429", "lang": "bn", "answers": ["মৎস্য"], "answers_en_mt": ["Fish"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0430", "lang": "bn", "answers": ["ঢাকা"], "answers_en_mt": ["Dhaka"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0431", "lang": "bn", "answers": ["হযরতুল্যা প্রামাণিক"], "answers_en_mt": ["This is authentic."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0432", "lang": "bn", "answers": ["আদিমল্ল"], "answers_en_mt": ["The Primordial"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0433", "lang": "bn", "answers": ["এশিয়া"], "answers_en_mt": ["Asia"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0434", "lang": "bn", "answers": ["চারটি"], "answers_en_mt": ["Four of them."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0435", "lang": "bn", "answers": ["মিমি রজার্স"], "answers_en_mt": ["I'm sorry to bother you."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0436", "lang": "bn", "answers": ["ম্যানিলা"], "answers_en_mt": ["Manila"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0437", "lang": "bn", "answers": ["জানুয়ারি ১৯, ১৯৩৬"], "answers_en_mt": ["January 19, 1936"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0438", "lang": "bn", "answers": ["অনেক দিনের চেনা"], "answers_en_mt": ["We've known each other a long time."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0439", "lang": "bn", "answers": ["২০০৩ সালে"], "answers_en_mt": ["In the year 2003"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0440", "lang": "bn", "answers": ["রাহাত আরা বেগমে"], "answers_en_mt": ["We're in the middle of something."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0441", "lang": "bn", "answers": ["সারদা দেবী"], "answers_en_mt": ["Sarada is a goddess."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0442", "lang": "bn", "answers": ["আলিয়া"], "answers_en_mt": ["Alia"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0443", "lang": "bn", "answers": ["১৯৫৭"], "answers_en_mt": ["1957"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0444", "lang": "bn", "answers": ["মাইকেল মধুসূদন দত্ত"], "answers_en_mt": ["Michael Dutt has been arrested on suspicion of murder."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0445", "lang": "bn", "answers": ["মামলুকদের"], "answers_en_mt": ["The Mamluks"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0446", "lang": "bn", "answers": ["১৯৯২"], "answers_en_mt": ["1992"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0447", "lang": "bn", "answers": ["মুসলিম গুরজার"], "answers_en_mt": ["Muslim Gurjar"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0448", "lang": "bn", "answers": ["খন্দকার মোশতাক আহমেদ"], "answers_en_mt": ["Mushtaq Ahmed of Khandkar"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0449", "lang": "bn", "answers": ["সিদ্ধং"], "answers_en_mt": ["Sidhang"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0450", "lang": "bn", "answers": ["অ্যানি হ্যাথাওয়ে"], "answers_en_mt": ["Annie Hathaway"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0451", "lang": "bn", "answers": ["২৯ আগস্ট ৫৭০"], "answers_en_mt": ["August 29, 570"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0452", "lang": "bn", "answers": ["টোকিও"], "answers_en_mt": ["It's in Tokyo."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0453", "lang": "bn", "answers": ["বিদ্যাসাগর"], "answers_en_mt": ["The Vidyasagar"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0454", "lang": "bn", "answers": ["দীপনির্বাণ"], "answers_en_mt": ["The lightning bolt."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0455", "lang": "bn", "answers": ["পাঁচ"], "answers_en_mt": ["It's five."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0456", "lang": "bn", "answers": ["ঢাকায়"], "answers_en_mt": ["In Dhaka"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0457", "lang": "bn", "answers": ["ফেব্রুয়ারি"], "answers_en_mt": ["February"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0458", "lang": "bn", "answers": ["সুরাইয়া হাসান"], "answers_en_mt": ["Surya Hasan"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0459", "lang": "bn", "answers": ["তিনটি"], "answers_en_mt": ["Three of them."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0460", "lang": "bn", "answers": ["রূপকথার গল্প"], "answers_en_mt": ["The Fairy Tale"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0461", "lang": "bn", "answers": ["সান্তিয়াগো"], "answers_en_mt": ["What is it?"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0462", "lang": "bn", "answers": ["১৯৪৭"], "answers_en_mt": ["1947"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0463", "lang": "bn", "answers": ["সংস্কৃতঃसूत्र, পালিঃ সুত্ত, অর্ধমাগধিঃ সুয়"], "answers_en_mt": ["Sanskrit:Sutra, Pāli:Sutta, halfmagadhi: Suy. It is also known as the Sanskrit:Sutra, Pali:Sutta, halfmagadhi:Suya."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0464", "lang": "bn", "answers": ["জার্মানি"], "answers_en_mt": ["Germany"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0465", "lang": "bn", "answers": ["অ্যালেন-ব্রাডলি কোম্পানি"], "answers_en_mt": ["The Allen-Bradley company"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0466", "lang": "bn", "answers": ["জে. কে. রাউলিং"], "answers_en_mt": ["J.K. Rowling"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0467", "lang": "bn", "answers": ["৩৮,০০০"], "answers_en_mt": ["38,000"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0468", "lang": "bn", "answers": ["২০১৬"], "answers_en_mt": ["2016"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0469", "lang": "bn", "answers": ["স্পেনীয়"], "answers_en_mt": ["Spanish"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0470", "lang": "bn", "answers": ["আব্দুল হামিদ"], "answers_en_mt": ["Abdul Hamid"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0471", "lang": "bn", "answers": ["১৯৯৪ খ্রিস্টাব্দে"], "answers_en_mt": ["In 1994 C.E."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0472", "lang": "bn", "answers": ["সিক্রেট ইন্টেলিজেন্স সার্ভিস বা এমআই৬"], "answers_en_mt": ["The Secret Intelligence Service, or MI6."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0473", "lang": "bn", "answers": ["এবি"], "answers_en_mt": ["A.B."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0474", "lang": "bn", "answers": ["অ্যাবাকাস"], "answers_en_mt": ["The abacus."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0475", "lang": "bn", "answers": ["দুই জন"], "answers_en_mt": ["Two of them."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0476", "lang": "bn", "answers": ["পালি"], "answers_en_mt": ["Pally"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0477", "lang": "bn", "answers": ["১৯৬০"], "answers_en_mt": ["1960"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0478", "lang": "bn", "answers": ["জালালউদ্দিন ফিরোজ খিলজি"], "answers_en_mt": ["Jalaluddin Firoz Khilji was born"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0479", "lang": "bn", "answers": ["তৃতীয়"], "answers_en_mt": ["The third"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0480", "lang": "bn", "answers": ["ছেলেদের রামায়ণ"], "answers_en_mt": ["Ramayana for boys"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0481", "lang": "bn", "answers": ["চার্লস অগাস্টিন ডি কুলম্ব"], "answers_en_mt": ["Charles Augustine of Coulomb"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0482", "lang": "bn", "answers": ["কেন্দ্রস্থলে"], "answers_en_mt": ["In the center."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0483", "lang": "bn", "answers": ["বামপন্থী গনতন্ত্রী দলের"], "answers_en_mt": ["Democratic Party of the Left"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0484", "lang": "bn", "answers": ["গোপাল"], "answers_en_mt": ["Gopal"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0485", "lang": "bn", "answers": ["প্রতিভাদেবী"], "answers_en_mt": ["The Gifted"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0486", "lang": "bn", "answers": ["রানি রাসমণি"], "answers_en_mt": ["Queen Rasmani"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0487", "lang": "bn", "answers": ["ল্যাটিন ভাষায় সুই সেইডেয়ার"], "answers_en_mt": ["Suede in Latin"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0488", "lang": "bn", "answers": ["১৯ ডিসেম্বর, ১৯৬৬ সালে"], "answers_en_mt": ["On the 19th of December, 1966,"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0489", "lang": "bn", "answers": ["জার্মান ভাষা"], "answers_en_mt": ["German language"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0490", "lang": "bn", "answers": ["সিদ্ধং"], "answers_en_mt": ["Sidhang"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0491", "lang": "bn", "answers": ["ল্যাঙ্কাশায়ার"], "answers_en_mt": ["Lancashire"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0492", "lang": "bn", "answers": ["বিজয় সেন"], "answers_en_mt": ["Vijay Sen"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0493", "lang": "bn", "answers": ["নেপিডো"], "answers_en_mt": ["The Nepean."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0494", "lang": "bn", "answers": ["১"], "answers_en_mt": ["1"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0495", "lang": "bn", "answers": ["১৫৫৬ সালে"], "answers_en_mt": ["In 1556"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0496", "lang": "bn", "answers": ["রবার্ট এ. ডেলি"], "answers_en_mt": ["It was written by Robert A. Daly."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0497", "lang": "bn", "answers": ["দ্বিতীয় সেলিমে"], "answers_en_mt": ["The Second Salem"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0498", "lang": "bn", "answers": ["আবু কুহাফা"], "answers_en_mt": ["Abu Khawafa"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "bn-nat-0499", "lang": "bn", "answers": ["২০ অগাস্ট, ১৯৫১"], "answers_en_mt": ["It was August 20, 1951."], "mt_model": "facebook/nllb-200-distilled-1.3B"}

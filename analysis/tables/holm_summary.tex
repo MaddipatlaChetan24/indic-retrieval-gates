@@ -1,0 +1,160 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Significant tests before and after Holm correction, per family}
+\label{tab:holm_summary}
+\begin{tabular}{llrrrrrrrrrr}
+\toprule
+table & family & p\_column & n\_tests & n\_sig\_raw & n\_sig\_holm & min\_p\_raw & min\_p\_holm & n\_sig\_raw\_neg & n\_sig\_raw\_pos & n\_sig\_holm\_neg & n\_sig\_holm\_pos \\
+\midrule
+rq1\_diff\_all & 7B+8B|helps|all & p\_boot & 24 & 15 & 10 & 0.000 & 0.000 & 15 & 0 & 10 & 0 \\
+rq1\_diff\_all & 7B+8B|helps|native & p\_boot & 24 & 7 & 1 & 0.001 & 0.019 & 6 & 1 & 1 & 0 \\
+rq1\_diff\_all & 7B+8B|helps|parallel & p\_boot & 24 & 19 & 9 & 0.000 & 0.000 & 19 & 0 & 9 & 0 \\
+rq1\_diff\_all & 7B+8B|cb\_wrong|all & p\_boot & 24 & 7 & 3 & 0.000 & 0.000 & 2 & 5 & 0 & 3 \\
+rq1\_diff\_all & 7B+8B|cb\_wrong|native & p\_boot & 24 & 6 & 4 & 0.000 & 0.000 & 0 & 6 & 0 & 4 \\
+rq1\_diff\_all & 7B+8B|cb\_wrong|parallel & p\_boot & 24 & 6 & 0 & 0.005 & 0.115 & 6 & 0 & 0 & 0 \\
+rq1\_diff\_all & qwen2.5-1.5b|helps|all & p\_boot & 12 & 7 & 0 & 0.007 & 0.089 & 7 & 0 & 0 & 0 \\
+rq1\_diff\_all & qwen2.5-1.5b|helps|native & p\_boot & 12 & 2 & 0 & 0.011 & 0.137 & 2 & 0 & 0 & 0 \\
+rq1\_diff\_all & qwen2.5-1.5b|helps|parallel & p\_boot & 12 & 4 & 1 & 0.004 & 0.048 & 4 & 0 & 1 & 0 \\
+rq1\_diff\_all & qwen2.5-1.5b|cb\_wrong|all & p\_boot & 12 & 5 & 0 & 0.019 & 0.223 & 5 & 0 & 0 & 0 \\
+rq1\_diff\_all & qwen2.5-1.5b|cb\_wrong|native & p\_boot & 12 & 5 & 5 & 0.000 & 0.000 & 4 & 1 & 4 & 1 \\
+rq1\_diff\_all & qwen2.5-1.5b|cb\_wrong|parallel & p\_boot & 12 & 2 & 1 & 0.001 & 0.008 & 1 & 1 & 0 & 1 \\
+paired\_tests & 7B+8B|0.1|en\_gate+lang\_thr|en\_only & acc\_p\_boot & 8 & 0 & 0 & 0.146 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_tests & 7B+8B|0.1|en\_gate+lang\_thr|en\_only & mcnemar\_p & 8 & 0 & 0 & 0.219 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_tests & 7B+8B|0.1|full\_lang|en\_only & acc\_p\_boot & 8 & 0 & 0 & 0.084 & 0.672 & 0 & 0 & 0 & 0 \\
+paired\_tests & 7B+8B|0.1|full\_lang|en\_only & mcnemar\_p & 8 & 0 & 0 & 0.125 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_tests & 7B+8B|0.1|full\_lang|en\_gate+lang\_thr & acc\_p\_boot & 8 & 0 & 0 & 0.084 & 0.672 & 0 & 0 & 0 & 0 \\
+paired\_tests & 7B+8B|0.1|full\_lang|en\_gate+lang\_thr & mcnemar\_p & 8 & 0 & 0 & 0.125 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_tests & 7B+8B|0.1|pooled+mondrian|pooled+global & acc\_p\_boot & 8 & 0 & 0 & 0.220 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_tests & 7B+8B|0.1|pooled+mondrian|pooled+global & mcnemar\_p & 8 & 0 & 0 & 0.289 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_tests & 7B+8B|0.1|twopart\_lang|full\_lang & acc\_p\_boot & 8 & 0 & 0 & 0.100 & 0.800 & 0 & 0 & 0 & 0 \\
+paired\_tests & 7B+8B|0.1|twopart\_lang|full\_lang & mcnemar\_p & 8 & 0 & 0 & 0.250 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_tests & 7B+8B|0.1|twopart\_lang|lang\_thr:max\_entropy & acc\_p\_boot & 8 & 0 & 0 & 0.200 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_tests & 7B+8B|0.1|twopart\_lang|lang\_thr:max\_entropy & mcnemar\_p & 8 & 0 & 0 & 0.289 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_tests & 7B+8B|0.1|twopart\_lang\_top5|full\_lang & acc\_p\_boot & 8 & 0 & 0 & 0.102 & 0.816 & 0 & 0 & 0 & 0 \\
+paired\_tests & 7B+8B|0.1|twopart\_lang\_top5|full\_lang & mcnemar\_p & 8 & 0 & 0 & 0.219 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_tests & 7B+8B|0.2|en\_gate+lang\_thr|en\_only & acc\_p\_boot & 8 & 1 & 1 & 0.002 & 0.016 & 0 & 1 & 0 & 1 \\
+paired\_tests & 7B+8B|0.2|en\_gate+lang\_thr|en\_only & mcnemar\_p & 8 & 1 & 0 & 0.006 & 0.051 & 0 & 1 & 0 & 0 \\
+paired\_tests & 7B+8B|0.2|full\_lang|en\_only & acc\_p\_boot & 8 & 0 & 0 & 0.086 & 0.688 & 0 & 0 & 0 & 0 \\
+paired\_tests & 7B+8B|0.2|full\_lang|en\_only & mcnemar\_p & 8 & 0 & 0 & 0.108 & 0.862 & 0 & 0 & 0 & 0 \\
+paired\_tests & 7B+8B|0.2|full\_lang|en\_gate+lang\_thr & acc\_p\_boot & 8 & 1 & 0 & 0.014 & 0.112 & 1 & 0 & 0 & 0 \\
+paired\_tests & 7B+8B|0.2|full\_lang|en\_gate+lang\_thr & mcnemar\_p & 8 & 1 & 0 & 0.039 & 0.312 & 1 & 0 & 0 & 0 \\
+paired\_tests & 7B+8B|0.2|pooled+mondrian|pooled+global & acc\_p\_boot & 8 & 1 & 1 & 0.000 & 0.000 & 0 & 1 & 0 & 1 \\
+paired\_tests & 7B+8B|0.2|pooled+mondrian|pooled+global & mcnemar\_p & 8 & 1 & 0 & 0.006 & 0.051 & 0 & 1 & 0 & 0 \\
+paired\_tests & 7B+8B|0.2|twopart\_lang|full\_lang & acc\_p\_boot & 8 & 0 & 0 & 0.322 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_tests & 7B+8B|0.2|twopart\_lang|full\_lang & mcnemar\_p & 8 & 0 & 0 & 0.453 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_tests & 7B+8B|0.2|twopart\_lang|lang\_thr:max\_entropy & acc\_p\_boot & 8 & 2 & 1 & 0.002 & 0.016 & 2 & 0 & 1 & 0 \\
+paired\_tests & 7B+8B|0.2|twopart\_lang|lang\_thr:max\_entropy & mcnemar\_p & 8 & 1 & 1 & 0.004 & 0.033 & 1 & 0 & 1 & 0 \\
+paired\_tests & 7B+8B|0.2|twopart\_lang\_top5|full\_lang & acc\_p\_boot & 8 & 0 & 0 & 0.072 & 0.576 & 0 & 0 & 0 & 0 \\
+paired\_tests & 7B+8B|0.2|twopart\_lang\_top5|full\_lang & mcnemar\_p & 8 & 0 & 0 & 0.118 & 0.948 & 0 & 0 & 0 & 0 \\
+paired\_tests & 7B+8B|0.3|en\_gate+lang\_thr|en\_only & acc\_p\_boot & 8 & 1 & 1 & 0.000 & 0.000 & 0 & 1 & 0 & 1 \\
+paired\_tests & 7B+8B|0.3|en\_gate+lang\_thr|en\_only & mcnemar\_p & 8 & 1 & 1 & 0.000 & 0.000 & 0 & 1 & 0 & 1 \\
+paired\_tests & 7B+8B|0.3|full\_lang|en\_only & acc\_p\_boot & 8 & 2 & 1 & 0.000 & 0.000 & 0 & 2 & 0 & 1 \\
+paired\_tests & 7B+8B|0.3|full\_lang|en\_only & mcnemar\_p & 8 & 2 & 1 & 0.006 & 0.047 & 0 & 2 & 0 & 1 \\
+paired\_tests & 7B+8B|0.3|full\_lang|en\_gate+lang\_thr & acc\_p\_boot & 8 & 0 & 0 & 0.174 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_tests & 7B+8B|0.3|full\_lang|en\_gate+lang\_thr & mcnemar\_p & 8 & 0 & 0 & 0.210 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_tests & 7B+8B|0.3|pooled+mondrian|pooled+global & acc\_p\_boot & 8 & 3 & 0 & 0.012 & 0.096 & 1 & 2 & 0 & 0 \\
+paired\_tests & 7B+8B|0.3|pooled+mondrian|pooled+global & mcnemar\_p & 8 & 1 & 0 & 0.031 & 0.250 & 1 & 0 & 0 & 0 \\
+paired\_tests & 7B+8B|0.3|twopart\_lang|full\_lang & acc\_p\_boot & 8 & 0 & 0 & 0.128 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_tests & 7B+8B|0.3|twopart\_lang|full\_lang & mcnemar\_p & 8 & 0 & 0 & 0.180 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_tests & 7B+8B|0.3|twopart\_lang|lang\_thr:max\_entropy & acc\_p\_boot & 8 & 3 & 3 & 0.000 & 0.000 & 2 & 1 & 2 & 1 \\
+paired\_tests & 7B+8B|0.3|twopart\_lang|lang\_thr:max\_entropy & mcnemar\_p & 8 & 3 & 2 & 0.001 & 0.006 & 2 & 1 & 2 & 0 \\
+paired\_tests & 7B+8B|0.3|twopart\_lang\_top5|full\_lang & acc\_p\_boot & 8 & 1 & 1 & 0.000 & 0.000 & 0 & 1 & 0 & 1 \\
+paired\_tests & 7B+8B|0.3|twopart\_lang\_top5|full\_lang & mcnemar\_p & 8 & 1 & 1 & 0.000 & 0.002 & 0 & 1 & 0 & 1 \\
+paired\_tests & qwen2.5-1.5b|0.1|en\_gate+lang\_thr|en\_only & acc\_p\_boot & 4 & 0 & 0 & 0.072 & 0.288 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.1|en\_gate+lang\_thr|en\_only & mcnemar\_p & 4 & 0 & 0 & 0.125 & 0.500 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.1|full\_lang|en\_only & acc\_p\_boot & 4 & 0 & 0 & 0.706 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.1|full\_lang|en\_only & mcnemar\_p & 4 & 0 & 0 & 1.000 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.1|full\_lang|en\_gate+lang\_thr & acc\_p\_boot & 4 & 0 & 0 & 0.122 & 0.488 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.1|full\_lang|en\_gate+lang\_thr & mcnemar\_p & 4 & 0 & 0 & 0.219 & 0.875 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.1|pooled+mondrian|pooled+global & acc\_p\_boot & 4 & 1 & 1 & 0.002 & 0.008 & 0 & 1 & 0 & 1 \\
+paired\_tests & qwen2.5-1.5b|0.1|pooled+mondrian|pooled+global & mcnemar\_p & 4 & 1 & 0 & 0.031 & 0.125 & 0 & 1 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.1|twopart\_lang|full\_lang & acc\_p\_boot & 4 & 0 & 0 & 0.432 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.1|twopart\_lang|full\_lang & mcnemar\_p & 4 & 0 & 0 & 0.625 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.1|twopart\_lang|lang\_thr:max\_entropy & acc\_p\_boot & 4 & 0 & 0 & 0.284 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.1|twopart\_lang|lang\_thr:max\_entropy & mcnemar\_p & 4 & 0 & 0 & 0.500 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.1|twopart\_lang\_top5|full\_lang & acc\_p\_boot & 4 & 1 & 1 & 0.012 & 0.048 & 0 & 1 & 0 & 1 \\
+paired\_tests & qwen2.5-1.5b|0.1|twopart\_lang\_top5|full\_lang & mcnemar\_p & 4 & 0 & 0 & 0.062 & 0.250 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.2|en\_gate+lang\_thr|en\_only & acc\_p\_boot & 4 & 1 & 0 & 0.036 & 0.144 & 0 & 1 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.2|en\_gate+lang\_thr|en\_only & mcnemar\_p & 4 & 0 & 0 & 0.057 & 0.229 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.2|full\_lang|en\_only & acc\_p\_boot & 4 & 0 & 0 & 0.108 & 0.432 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.2|full\_lang|en\_only & mcnemar\_p & 4 & 0 & 0 & 0.143 & 0.574 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.2|full\_lang|en\_gate+lang\_thr & acc\_p\_boot & 4 & 0 & 0 & 0.102 & 0.408 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.2|full\_lang|en\_gate+lang\_thr & mcnemar\_p & 4 & 0 & 0 & 0.250 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.2|pooled+mondrian|pooled+global & acc\_p\_boot & 4 & 2 & 1 & 0.000 & 0.000 & 0 & 2 & 0 & 1 \\
+paired\_tests & qwen2.5-1.5b|0.2|pooled+mondrian|pooled+global & mcnemar\_p & 4 & 1 & 1 & 0.004 & 0.016 & 0 & 1 & 0 & 1 \\
+paired\_tests & qwen2.5-1.5b|0.2|twopart\_lang|full\_lang & acc\_p\_boot & 4 & 1 & 0 & 0.018 & 0.072 & 1 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.2|twopart\_lang|full\_lang & mcnemar\_p & 4 & 0 & 0 & 0.062 & 0.250 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.2|twopart\_lang|lang\_thr:max\_entropy & acc\_p\_boot & 4 & 0 & 0 & 0.080 & 0.320 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.2|twopart\_lang|lang\_thr:max\_entropy & mcnemar\_p & 4 & 0 & 0 & 0.146 & 0.584 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.2|twopart\_lang\_top5|full\_lang & acc\_p\_boot & 4 & 1 & 0 & 0.036 & 0.144 & 0 & 1 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.2|twopart\_lang\_top5|full\_lang & mcnemar\_p & 4 & 0 & 0 & 0.070 & 0.281 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.3|en\_gate+lang\_thr|en\_only & acc\_p\_boot & 4 & 1 & 1 & 0.002 & 0.008 & 0 & 1 & 0 & 1 \\
+paired\_tests & qwen2.5-1.5b|0.3|en\_gate+lang\_thr|en\_only & mcnemar\_p & 4 & 1 & 1 & 0.004 & 0.017 & 0 & 1 & 0 & 1 \\
+paired\_tests & qwen2.5-1.5b|0.3|full\_lang|en\_only & acc\_p\_boot & 4 & 0 & 0 & 0.092 & 0.368 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.3|full\_lang|en\_only & mcnemar\_p & 4 & 0 & 0 & 0.115 & 0.461 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.3|full\_lang|en\_gate+lang\_thr & acc\_p\_boot & 4 & 1 & 0 & 0.038 & 0.152 & 0 & 1 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.3|full\_lang|en\_gate+lang\_thr & mcnemar\_p & 4 & 0 & 0 & 0.065 & 0.262 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.3|pooled+mondrian|pooled+global & acc\_p\_boot & 4 & 0 & 0 & 0.224 & 0.896 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.3|pooled+mondrian|pooled+global & mcnemar\_p & 4 & 0 & 0 & 0.375 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.3|twopart\_lang|full\_lang & acc\_p\_boot & 4 & 0 & 0 & 0.220 & 0.880 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.3|twopart\_lang|full\_lang & mcnemar\_p & 4 & 0 & 0 & 0.375 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.3|twopart\_lang|lang\_thr:max\_entropy & acc\_p\_boot & 4 & 0 & 0 & 0.198 & 0.792 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.3|twopart\_lang|lang\_thr:max\_entropy & mcnemar\_p & 4 & 0 & 0 & 0.267 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.3|twopart\_lang\_top5|full\_lang & acc\_p\_boot & 4 & 0 & 0 & 0.106 & 0.424 & 0 & 0 & 0 & 0 \\
+paired\_tests & qwen2.5-1.5b|0.3|twopart\_lang\_top5|full\_lang & mcnemar\_p & 4 & 0 & 0 & 0.146 & 0.584 & 0 & 0 & 0 & 0 \\
+paired\_auc\_tests & 7B+8B|gate\_lang|max\_entropy & p\_boot & 8 & 0 & 0 & 0.088 & 0.704 & 0 & 0 & 0 & 0 \\
+paired\_auc\_tests & 7B+8B|gate\_en|max\_entropy & p\_boot & 8 & 0 & 0 & 0.052 & 0.416 & 0 & 0 & 0 & 0 \\
+paired\_auc\_tests & 7B+8B|gate\_lang|gate\_en & p\_boot & 8 & 1 & 0 & 0.020 & 0.160 & 0 & 1 & 0 & 0 \\
+paired\_auc\_tests & 7B+8B|gate\_pooled|gate\_en & p\_boot & 8 & 0 & 0 & 0.050 & 0.400 & 0 & 0 & 0 & 0 \\
+paired\_auc\_tests & 7B+8B|probe\_en|max\_entropy & p\_boot & 8 & 1 & 0 & 0.016 & 0.128 & 1 & 0 & 0 & 0 \\
+paired\_auc\_tests & 7B+8B|gate\_lang|gate\_lang\_no\_bm25 & p\_boot & 8 & 1 & 1 & 0.006 & 0.048 & 0 & 1 & 0 & 1 \\
+paired\_auc\_tests & 7B+8B|gate\_lang|gate\_lang\_no\_question & p\_boot & 8 & 0 & 0 & 0.194 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_auc\_tests & 7B+8B|gate\_lang|gate\_lang\_no\_bm25+question & p\_boot & 8 & 0 & 0 & 0.050 & 0.400 & 0 & 0 & 0 & 0 \\
+paired\_auc\_tests & 7B+8B|twopart\_lang|gate\_lang & p\_boot & 8 & 0 & 0 & 0.128 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_auc\_tests & 7B+8B|twopart\_lang|max\_entropy & p\_boot & 8 & 1 & 0 & 0.044 & 0.352 & 0 & 1 & 0 & 0 \\
+paired\_auc\_tests & 7B+8B|twopart\_lang\_top5|gate\_lang & p\_boot & 8 & 0 & 0 & 0.180 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_auc\_tests & 7B+8B|gate\_lang|gate\_lang\_no\_xling & p\_boot & 6 & 0 & 0 & 0.106 & 0.636 & 0 & 0 & 0 & 0 \\
+paired\_auc\_tests & qwen2.5-1.5b|gate\_lang|max\_entropy & p\_boot & 4 & 0 & 0 & 0.204 & 0.816 & 0 & 0 & 0 & 0 \\
+paired\_auc\_tests & qwen2.5-1.5b|gate\_en|max\_entropy & p\_boot & 4 & 0 & 0 & 0.202 & 0.808 & 0 & 0 & 0 & 0 \\
+paired\_auc\_tests & qwen2.5-1.5b|gate\_lang|gate\_en & p\_boot & 4 & 0 & 0 & 0.288 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_auc\_tests & qwen2.5-1.5b|gate\_pooled|gate\_en & p\_boot & 4 & 0 & 0 & 0.446 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_auc\_tests & qwen2.5-1.5b|probe\_en|max\_entropy & p\_boot & 4 & 0 & 0 & 0.456 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_auc\_tests & qwen2.5-1.5b|gate\_lang|gate\_lang\_no\_bm25 & p\_boot & 4 & 0 & 0 & 0.180 & 0.720 & 0 & 0 & 0 & 0 \\
+paired\_auc\_tests & qwen2.5-1.5b|gate\_lang|gate\_lang\_no\_question & p\_boot & 4 & 0 & 0 & 0.350 & 1.000 & 0 & 0 & 0 & 0 \\
+paired\_auc\_tests & qwen2.5-1.5b|gate\_lang|gate\_lang\_no\_bm25+question & p\_boot & 4 & 1 & 0 & 0.034 & 0.136 & 1 & 0 & 0 & 0 \\
+paired\_auc\_tests & qwen2.5-1.5b|twopart\_lang|gate\_lang & p\_boot & 4 & 2 & 1 & 0.006 & 0.024 & 0 & 2 & 0 & 1 \\
+paired\_auc\_tests & qwen2.5-1.5b|twopart\_lang|max\_entropy & p\_boot & 4 & 1 & 1 & 0.012 & 0.048 & 0 & 1 & 0 & 1 \\
+paired\_auc\_tests & qwen2.5-1.5b|twopart\_lang\_top5|gate\_lang & p\_boot & 4 & 1 & 0 & 0.040 & 0.160 & 0 & 1 & 0 & 0 \\
+paired\_auc\_tests & qwen2.5-1.5b|gate\_lang|gate\_lang\_no\_xling & p\_boot & 3 & 0 & 0 & 0.156 & 0.468 & 0 & 0 & 0 & 0 \\
+baseline\_tests & 7B+8B|dragin|always\_rag & p\_boot & 8 & 3 & 1 & 0.000 & 0.000 & 3 & 0 & 1 & 0 \\
+baseline\_tests & 7B+8B|dragin|always\_rag & mcnemar\_p & 8 & 3 & 1 & 0.001 & 0.006 & 3 & 0 & 1 & 0 \\
+baseline\_tests & 7B+8B|dragin|max\_entropy@matched\_budget & p\_boot & 8 & 1 & 0 & 0.036 & 0.288 & 0 & 1 & 0 & 0 \\
+baseline\_tests & 7B+8B|dragin|max\_entropy@matched\_budget & mcnemar\_p & 8 & 0 & 0 & 0.070 & 0.562 & 0 & 0 & 0 & 0 \\
+baseline\_tests & 7B+8B|dragin|LAG full\_lang (alpha=0.2) & p\_boot & 8 & 2 & 1 & 0.000 & 0.000 & 2 & 0 & 1 & 0 \\
+baseline\_tests & 7B+8B|dragin|LAG full\_lang (alpha=0.2) & mcnemar\_p & 8 & 2 & 1 & 0.001 & 0.007 & 2 & 0 & 1 & 0 \\
+baseline\_tests & 7B+8B|flare|always\_rag & p\_boot & 8 & 1 & 0 & 0.028 & 0.224 & 1 & 0 & 0 & 0 \\
+baseline\_tests & 7B+8B|flare|always\_rag & mcnemar\_p & 8 & 0 & 0 & 0.050 & 0.401 & 0 & 0 & 0 & 0 \\
+baseline\_tests & 7B+8B|flare|max\_entropy@matched\_budget & p\_boot & 8 & 3 & 0 & 0.014 & 0.112 & 3 & 0 & 0 & 0 \\
+baseline\_tests & 7B+8B|flare|max\_entropy@matched\_budget & mcnemar\_p & 8 & 2 & 0 & 0.029 & 0.236 & 2 & 0 & 0 & 0 \\
+baseline\_tests & 7B+8B|flare|LAG full\_lang (alpha=0.2) & p\_boot & 8 & 1 & 0 & 0.030 & 0.240 & 1 & 0 & 0 & 0 \\
+baseline\_tests & 7B+8B|flare|LAG full\_lang (alpha=0.2) & mcnemar\_p & 8 & 0 & 0 & 0.052 & 0.418 & 0 & 0 & 0 & 0 \\
+adaptive\_rag\_tests & 7B+8B|always\_rag & p\_boot & 8 & 1 & 1 & 0.000 & 0.000 & 1 & 0 & 1 & 0 \\
+adaptive\_rag\_tests & 7B+8B|always\_rag & mcnemar\_p & 8 & 1 & 1 & 0.002 & 0.015 & 1 & 0 & 1 & 0 \\
+adaptive\_rag\_tests & 7B+8B|max\_entropy@matched\_budget & p\_boot & 8 & 3 & 0 & 0.018 & 0.144 & 3 & 0 & 0 & 0 \\
+adaptive\_rag\_tests & 7B+8B|max\_entropy@matched\_budget & mcnemar\_p & 8 & 1 & 0 & 0.039 & 0.309 & 1 & 0 & 0 & 0 \\
+adaptive\_rag\_tests & 7B+8B|LAG full\_lang (alpha=0.2) & p\_boot & 8 & 1 & 0 & 0.032 & 0.256 & 0 & 1 & 0 & 0 \\
+adaptive\_rag\_tests & 7B+8B|LAG full\_lang (alpha=0.2) & mcnemar\_p & 8 & 0 & 0 & 0.070 & 0.562 & 0 & 0 & 0 & 0 \\
+adaptive\_rag\_tests & 7B+8B|max\_entropy lang\_thr (alpha=0.2) & p\_boot & 8 & 2 & 1 & 0.000 & 0.000 & 2 & 0 & 1 & 0 \\
+adaptive\_rag\_tests & 7B+8B|max\_entropy lang\_thr (alpha=0.2) & mcnemar\_p & 8 & 1 & 1 & 0.001 & 0.008 & 1 & 0 & 1 & 0 \\
+adaptive\_rag\_tests & qwen2.5-1.5b|always\_rag & p\_boot & 4 & 1 & 1 & 0.012 & 0.048 & 1 & 0 & 1 & 0 \\
+adaptive\_rag\_tests & qwen2.5-1.5b|always\_rag & mcnemar\_p & 4 & 1 & 0 & 0.039 & 0.156 & 1 & 0 & 0 & 0 \\
+adaptive\_rag\_tests & qwen2.5-1.5b|max\_entropy@matched\_budget & p\_boot & 4 & 0 & 0 & 0.434 & 1.000 & 0 & 0 & 0 & 0 \\
+adaptive\_rag\_tests & qwen2.5-1.5b|max\_entropy@matched\_budget & mcnemar\_p & 4 & 0 & 0 & 0.549 & 1.000 & 0 & 0 & 0 & 0 \\
+adaptive\_rag\_tests & qwen2.5-1.5b|LAG full\_lang (alpha=0.2) & p\_boot & 4 & 0 & 0 & 0.062 & 0.248 & 0 & 0 & 0 & 0 \\
+adaptive\_rag\_tests & qwen2.5-1.5b|LAG full\_lang (alpha=0.2) & mcnemar\_p & 4 & 0 & 0 & 0.125 & 0.500 & 0 & 0 & 0 & 0 \\
+adaptive\_rag\_tests & qwen2.5-1.5b|max\_entropy lang\_thr (alpha=0.2) & p\_boot & 4 & 0 & 0 & 0.244 & 0.976 & 0 & 0 & 0 & 0 \\
+adaptive\_rag\_tests & qwen2.5-1.5b|max\_entropy lang\_thr (alpha=0.2) & mcnemar\_p & 4 & 0 & 0 & 0.344 & 1.000 & 0 & 0 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}

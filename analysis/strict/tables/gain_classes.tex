@@ -1,0 +1,48 @@
+\begin{table}[t]
+\centering
+\small
+\caption{gain classes}
+\label{tab:gain_classes}
+\begin{tabular}{llrrrrrr}
+\toprule
+lang & subset & n & helps & hurts & wasted & useless & model \\
+\midrule
+en & all & 802 & 0.234 & 0.072 & 0.156 & 0.537 & qwen2.5-7b \\
+hi & all & 802 & 0.264 & 0.011 & 0.020 & 0.704 & qwen2.5-7b \\
+te & all & 802 & 0.150 & 0.006 & 0.007 & 0.837 & qwen2.5-7b \\
+bn & all & 802 & 0.234 & 0.010 & 0.029 & 0.727 & qwen2.5-7b \\
+en & parallel & 302 & 0.268 & 0.063 & 0.132 & 0.536 & qwen2.5-7b \\
+en & native & 500 & 0.214 & 0.078 & 0.170 & 0.538 & qwen2.5-7b \\
+hi & parallel & 302 & 0.106 & 0.013 & 0.023 & 0.858 & qwen2.5-7b \\
+hi & native & 500 & 0.360 & 0.010 & 0.018 & 0.612 & qwen2.5-7b \\
+te & parallel & 302 & 0.043 & 0.013 & 0.003 & 0.940 & qwen2.5-7b \\
+te & native & 500 & 0.214 & 0.002 & 0.010 & 0.774 & qwen2.5-7b \\
+bn & parallel & 302 & 0.096 & 0.017 & 0.013 & 0.874 & qwen2.5-7b \\
+bn & native & 500 & 0.318 & 0.006 & 0.038 & 0.638 & qwen2.5-7b \\
+en & all & 802 & 0.213 & 0.077 & 0.200 & 0.510 & llama3.1-8b \\
+hi & all & 802 & 0.274 & 0.041 & 0.076 & 0.608 & llama3.1-8b \\
+te & all & 802 & 0.208 & 0.045 & 0.040 & 0.707 & llama3.1-8b \\
+bn & all & 802 & 0.233 & 0.027 & 0.092 & 0.647 & llama3.1-8b \\
+en & parallel & 302 & 0.281 & 0.053 & 0.179 & 0.487 & llama3.1-8b \\
+en & native & 500 & 0.172 & 0.092 & 0.212 & 0.524 & llama3.1-8b \\
+hi & parallel & 302 & 0.073 & 0.046 & 0.083 & 0.798 & llama3.1-8b \\
+hi & native & 500 & 0.396 & 0.038 & 0.072 & 0.494 & llama3.1-8b \\
+te & parallel & 302 & 0.063 & 0.070 & 0.040 & 0.828 & llama3.1-8b \\
+te & native & 500 & 0.296 & 0.030 & 0.040 & 0.634 & llama3.1-8b \\
+bn & parallel & 302 & 0.083 & 0.036 & 0.063 & 0.818 & llama3.1-8b \\
+bn & native & 500 & 0.324 & 0.022 & 0.110 & 0.544 & llama3.1-8b \\
+en & all & 802 & 0.239 & 0.042 & 0.070 & 0.648 & qwen2.5-1.5b \\
+hi & all & 802 & 0.150 & 0.002 & 0.001 & 0.847 & qwen2.5-1.5b \\
+te & all & 802 & 0.076 & 0.001 & 0.000 & 0.923 & qwen2.5-1.5b \\
+bn & all & 802 & 0.157 & 0.002 & 0.004 & 0.837 & qwen2.5-1.5b \\
+en & parallel & 302 & 0.281 & 0.036 & 0.060 & 0.623 & qwen2.5-1.5b \\
+en & native & 500 & 0.214 & 0.046 & 0.076 & 0.664 & qwen2.5-1.5b \\
+hi & parallel & 302 & 0.086 & 0.007 & 0.000 & 0.907 & qwen2.5-1.5b \\
+hi & native & 500 & 0.188 & 0.000 & 0.002 & 0.810 & qwen2.5-1.5b \\
+te & parallel & 302 & 0.010 & 0.000 & 0.000 & 0.990 & qwen2.5-1.5b \\
+te & native & 500 & 0.116 & 0.002 & 0.000 & 0.882 & qwen2.5-1.5b \\
+bn & parallel & 302 & 0.066 & 0.003 & 0.000 & 0.930 & qwen2.5-1.5b \\
+bn & native & 500 & 0.212 & 0.002 & 0.006 & 0.780 & qwen2.5-1.5b \\
+\bottomrule
+\end{tabular}
+\end{table}

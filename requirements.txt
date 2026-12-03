@@ -1,0 +1,15 @@
+mlx-lm
+pyserini
+openai<2  # pyserini 1.6 builds an OpenAI client at import; openai>=2 rejects the empty key
+datasets
+numpy
+pandas
+scikit-learn
+scipy
+sentence-transformers
+pyyaml
+tqdm
+matplotlib
+filelock
+pytest
+indic-transliteration  # analyst: script-robust answer matching (src/evaluate.py)

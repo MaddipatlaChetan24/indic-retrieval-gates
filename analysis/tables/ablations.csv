@@ -1,0 +1,181 @@
+base,lang,variant,dropped,roc_auc,delta_roc_auc,budget_auc,delta_budget_auc,dropped_cost,model
+gate_en,en,gate_en,(none),0.6441441441441441,0.0,0.3259933774834437,0.0,,qwen2.5-7b
+gate_en,en,gate_en_gbt,(gbt),0.5967283072546231,-0.047415836889521,0.3124172185430464,-0.01357615894039732,,qwen2.5-7b
+gate_en,en,gate_en_no_logit,logit,0.6230440967283073,-0.02110004741583682,0.3124172185430464,-0.01357615894039732,free (closed-book logprobs),qwen2.5-7b
+gate_en,en,gate_en_no_probe,probe,0.661688003793267,0.01754385964912286,0.3299668874172185,0.003973509933774821,free (closed-book hidden state),qwen2.5-7b
+gate_en,en,gate_en_no_bm25,bm25,0.6107159791370318,-0.03342816500711232,0.3289735099337749,0.0029801324503311855,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves),qwen2.5-7b
+gate_en,en,gate_en_no_question,question,0.6979611190137506,0.05381697486960646,0.33625827814569537,0.010264900662251664,free (question text only),qwen2.5-7b
+gate_en,en,gate_en_no_bm25+question,bm25+question,0.7043622569938359,0.06021811284969181,0.34619205298013245,0.020198675496688745,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves); free (question text only),qwen2.5-7b
+gate_en,hi,gate_en,(none),0.5807560137457045,0.0,0.2802980132450331,0.0,,qwen2.5-7b
+gate_en,hi,gate_en_gbt,(gbt),0.6275295914471172,0.04677357770141266,0.2882450331125828,0.007947019867549698,,qwen2.5-7b
+gate_en,hi,gate_en_no_logit,logit,0.6053837342497137,0.024627720504009187,0.2855960264900662,0.005298013245033095,free (closed-book logprobs),qwen2.5-7b
+gate_en,hi,gate_en_no_probe,probe,0.5862924780450554,0.005536464299350841,0.2812913907284768,0.0009933774834436915,free (closed-book hidden state),qwen2.5-7b
+gate_en,hi,gate_en_no_bm25,bm25,0.5582283314242077,-0.022527682321496822,0.27400662251655633,-0.006291390728476787,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves),qwen2.5-7b
+gate_en,hi,gate_en_no_question,question,0.6143566246659029,0.03360061092019839,0.28758278145695365,0.007284768211920534,free (question text only),qwen2.5-7b
+gate_en,hi,gate_en_no_bm25+question,bm25+question,0.562619320351279,-0.018136693394425474,0.2759933774834437,-0.004304635761589404,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves); free (question text only),qwen2.5-7b
+gate_en,te,gate_en,(none),0.6255252100840336,0.0,0.1587748344370861,0.0,,qwen2.5-7b
+gate_en,te,gate_en_gbt,(gbt),0.5625,-0.06302521008403361,0.14884105960264898,-0.009933774834437109,,qwen2.5-7b
+gate_en,te,gate_en_no_logit,logit,0.6517857142857143,0.02626050420168069,0.1597682119205298,0.0009933774834437192,free (closed-book logprobs),qwen2.5-7b
+gate_en,te,gate_en_no_probe,probe,0.6213235294117647,-0.004201680672268893,0.15910596026490068,0.00033112582781458233,free (closed-book hidden state),qwen2.5-7b
+gate_en,te,gate_en_no_bm25,bm25,0.5288865546218487,-0.09663865546218486,0.14652317880794702,-0.012251655629139074,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves),qwen2.5-7b
+gate_en,te,gate_en_no_question,question,0.6218487394957983,-0.003676470588235281,0.15347682119205297,-0.005298013245033123,free (question text only),qwen2.5-7b
+gate_en,te,gate_en_no_bm25+question,bm25+question,0.49080882352941174,-0.13471638655462187,0.14089403973509934,-0.017880794701986752,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves); free (question text only),qwen2.5-7b
+gate_en,bn,gate_en,(none),0.6009009009009009,0.0,0.26158940397350994,0.0,,qwen2.5-7b
+gate_en,bn,gate_en_gbt,(gbt),0.6587837837837839,0.05788288288288301,0.2675496688741722,0.00596026490066226,,qwen2.5-7b
+gate_en,bn,gate_en_no_logit,logit,0.5479729729729729,-0.052927927927928,0.25231788079470197,-0.009271523178807972,free (closed-book logprobs),qwen2.5-7b
+gate_en,bn,gate_en_no_probe,probe,0.6024774774774775,0.001576576576576616,0.26258278145695363,0.0009933774834436915,free (closed-book hidden state),qwen2.5-7b
+gate_en,bn,gate_en_no_bm25,bm25,0.5351351351351352,-0.06576576576576565,0.24768211920529798,-0.013907284768211958,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves),qwen2.5-7b
+gate_en,bn,gate_en_no_question,question,0.6123873873873874,0.011486486486486536,0.2586092715231788,-0.00298013245033113,free (question text only),qwen2.5-7b
+gate_en,bn,gate_en_no_bm25+question,bm25+question,0.6389639639639639,0.03806306306306306,0.2609271523178808,-0.0006622516556291647,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves); free (question text only),qwen2.5-7b
+gate_lang,en,gate_lang,(none),0.6441441441441441,0.0,0.3259933774834437,0.0,,qwen2.5-7b
+gate_lang,en,gate_lang_gbt,(gbt),0.5967283072546231,-0.047415836889521,0.3124172185430464,-0.01357615894039732,,qwen2.5-7b
+gate_lang,en,gate_lang_no_logit,logit,0.6230440967283073,-0.02110004741583682,0.3124172185430464,-0.01357615894039732,free (closed-book logprobs),qwen2.5-7b
+gate_lang,en,gate_lang_no_probe,probe,0.661688003793267,0.01754385964912286,0.3299668874172185,0.003973509933774821,free (closed-book hidden state),qwen2.5-7b
+gate_lang,en,gate_lang_no_xling,xling,,,,,+1 LM call (answer to the English translation of the question; + MT of the question),qwen2.5-7b
+gate_lang,en,gate_lang_no_bm25,bm25,0.6107159791370318,-0.03342816500711232,0.3289735099337749,0.0029801324503311855,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves),qwen2.5-7b
+gate_lang,en,gate_lang_no_question,question,0.6979611190137506,0.05381697486960646,0.33625827814569537,0.010264900662251664,free (question text only),qwen2.5-7b
+gate_lang,en,gate_lang_no_bm25+question,bm25+question,0.7043622569938359,0.06021811284969181,0.34619205298013245,0.020198675496688745,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves); free (question text only),qwen2.5-7b
+gate_lang,hi,gate_lang,(none),0.5927835051546392,0.0,0.2793046357615894,0.0,,qwen2.5-7b
+gate_lang,hi,gate_lang_gbt,(gbt),0.5198549064528446,-0.07292859870179458,0.2607615894039735,-0.018543046357615944,,qwen2.5-7b
+gate_lang,hi,gate_lang_no_logit,logit,0.6292478045055365,0.036464299350897345,0.2905629139072848,0.011258278145695355,free (closed-book logprobs),qwen2.5-7b
+gate_lang,hi,gate_lang_no_probe,probe,0.5935471554028254,0.0007636502481862539,0.27831125827814573,-0.0009933774834436915,free (closed-book hidden state),qwen2.5-7b
+gate_lang,hi,gate_lang_no_xling,xling,0.5792287132493318,-0.013554791905307395,0.27764900662251657,-0.0016556291390728561,+1 LM call (answer to the English translation of the question; + MT of the question),qwen2.5-7b
+gate_lang,hi,gate_lang_no_bm25,bm25,0.535700649102711,-0.0570828560519282,0.2640728476821192,-0.015231788079470232,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves),qwen2.5-7b
+gate_lang,hi,gate_lang_no_question,question,0.5973654066437573,0.004581901489118079,0.27996688741721854,0.0006622516556291091,free (question text only),qwen2.5-7b
+gate_lang,hi,gate_lang_no_bm25+question,bm25+question,0.5154639175257731,-0.07731958762886604,0.2587748344370861,-0.020529801324503327,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves); free (question text only),qwen2.5-7b
+gate_lang,te,gate_lang,(none),0.6294642857142857,0.0,0.1577814569536424,0.0,,qwen2.5-7b
+gate_lang,te,gate_lang_gbt,(gbt),0.6615021008403361,0.03203781512605042,0.16672185430463576,0.008940397350993362,,qwen2.5-7b
+gate_lang,te,gate_lang_no_logit,logit,0.6276260504201681,-0.0018382352941176405,0.1584437086092715,0.0006622516556291091,free (closed-book logprobs),qwen2.5-7b
+gate_lang,te,gate_lang_no_probe,probe,0.6381302521008403,0.008665966386554591,0.15745033112582782,-0.00033112582781458233,free (closed-book hidden state),qwen2.5-7b
+gate_lang,te,gate_lang_no_xling,xling,0.6307773109243697,0.001313025210084029,0.15745033112582782,-0.00033112582781458233,+1 LM call (answer to the English translation of the question; + MT of the question),qwen2.5-7b
+gate_lang,te,gate_lang_no_bm25,bm25,0.529936974789916,-0.09952731092436973,0.14387417218543044,-0.013907284768211958,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves),qwen2.5-7b
+gate_lang,te,gate_lang_no_question,question,0.6092436974789917,-0.020220588235294046,0.15115894039735098,-0.0066225165562914245,free (question text only),qwen2.5-7b
+gate_lang,te,gate_lang_no_bm25+question,bm25+question,0.4944852941176471,-0.13497899159663862,0.1369205298013245,-0.02086092715231791,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves); free (question text only),qwen2.5-7b
+gate_lang,bn,gate_lang,(none),0.6373873873873874,0.0,0.26721854304635756,0.0,,qwen2.5-7b
+gate_lang,bn,gate_lang_gbt,(gbt),0.604054054054054,-0.03333333333333344,0.2526490066225166,-0.014569536423840956,,qwen2.5-7b
+gate_lang,bn,gate_lang_no_logit,logit,0.6524774774774774,0.015090090090089991,0.27119205298013244,0.003973509933774877,free (closed-book logprobs),qwen2.5-7b
+gate_lang,bn,gate_lang_no_probe,probe,0.638063063063063,0.0006756756756756133,0.26721854304635756,0.0,free (closed-book hidden state),qwen2.5-7b
+gate_lang,bn,gate_lang_no_xling,xling,0.6173423423423423,-0.020045045045045118,0.26225165562913905,-0.004966887417218513,+1 LM call (answer to the English translation of the question; + MT of the question),qwen2.5-7b
+gate_lang,bn,gate_lang_no_bm25,bm25,0.6139639639639639,-0.023423423423423517,0.26490066225165565,-0.0023178807947019098,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves),qwen2.5-7b
+gate_lang,bn,gate_lang_no_question,question,0.6409909909909909,0.0036036036036034558,0.26523178807947023,-0.0019867549668873274,free (question text only),qwen2.5-7b
+gate_lang,bn,gate_lang_no_bm25+question,bm25+question,0.6096846846846846,-0.02770270270270281,0.26125827814569536,-0.005960264900662204,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves); free (question text only),qwen2.5-7b
+gate_en,en,gate_en,(none),0.6455384615384615,0.0,0.34139072847682117,0.0,,llama3.1-8b
+gate_en,en,gate_en_gbt,(gbt),0.6033846153846154,-0.0421538461538461,0.3337748344370861,-0.0076158940397350605,,llama3.1-8b
+gate_en,en,gate_en_no_logit,logit,0.6476923076923077,0.002153846153846173,0.33675496688741724,-0.004635761589403931,free (closed-book logprobs),llama3.1-8b
+gate_en,en,gate_en_no_probe,probe,0.6418461538461538,-0.0036923076923076614,0.34139072847682117,0.0,free (closed-book hidden state),llama3.1-8b
+gate_en,en,gate_en_no_bm25,bm25,0.5852307692307692,-0.060307692307692284,0.33476821192052986,-0.0066225165562913135,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves),llama3.1-8b
+gate_en,en,gate_en_no_question,question,0.6735384615384615,0.028000000000000025,0.3453642384105961,0.0039735099337749324,free (question text only),llama3.1-8b
+gate_en,en,gate_en_no_bm25+question,bm25+question,0.64,-0.005538461538461492,0.34403973509933783,0.0026490066225166586,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves); free (question text only),llama3.1-8b
+gate_en,hi,gate_en,(none),0.672532362459547,0.0,0.35281456953642387,0.0,,llama3.1-8b
+gate_en,hi,gate_en_gbt,(gbt),0.600121359223301,-0.07241100323624594,0.33327814569536424,-0.019536423841059636,,llama3.1-8b
+gate_en,hi,gate_en_no_logit,logit,0.6432038834951456,-0.029328478964401383,0.3451986754966887,-0.0076158940397351715,free (closed-book logprobs),llama3.1-8b
+gate_en,hi,gate_en_no_probe,probe,0.6745550161812297,0.0020226537216827545,0.35281456953642387,0.0,free (closed-book hidden state),llama3.1-8b
+gate_en,hi,gate_en_no_bm25,bm25,0.6642394822006472,-0.008292880258899737,0.3491721854304635,-0.00364238410596035,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves),llama3.1-8b
+gate_en,hi,gate_en_no_question,question,0.6830501618122977,0.010517799352750767,0.35645695364238417,0.0036423841059602946,free (question text only),llama3.1-8b
+gate_en,hi,gate_en_no_bm25+question,bm25+question,0.6314724919093851,-0.0410598705501618,0.34552980132450334,-0.007284768211920534,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves); free (question text only),llama3.1-8b
+gate_en,te,gate_en,(none),0.7468599033816425,0.0,0.2748344370860927,0.0,,llama3.1-8b
+gate_en,te,gate_en_gbt,(gbt),0.6867149758454106,-0.06014492753623191,0.26125827814569536,-0.01357615894039732,,llama3.1-8b
+gate_en,te,gate_en_no_logit,logit,0.7374396135265701,-0.009420289855072483,0.26986754966887416,-0.004966887417218513,free (closed-book logprobs),llama3.1-8b
+gate_en,te,gate_en_no_probe,probe,0.75,0.0031400966183574575,0.27516556291390726,0.00033112582781458233,free (closed-book hidden state),llama3.1-8b
+gate_en,te,gate_en_no_bm25,bm25,0.6144927536231884,-0.1323671497584541,0.2539735099337749,-0.0208609271523178,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves),llama3.1-8b
+gate_en,te,gate_en_no_question,question,0.7526570048309179,0.005797101449275366,0.27218543046357613,-0.0026490066225165476,free (question text only),llama3.1-8b
+gate_en,te,gate_en_no_bm25+question,bm25+question,0.6248792270531401,-0.1219806763285024,0.25728476821192053,-0.017549668874172142,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves); free (question text only),llama3.1-8b
+gate_en,bn,gate_en,(none),0.5635372214319583,0.0,0.3417218543046358,0.0,,llama3.1-8b
+gate_en,bn,gate_en_gbt,(gbt),0.6344238975817923,0.07088667614983402,0.3516556291390729,0.009933774834437081,,llama3.1-8b
+gate_en,bn,gate_en_no_logit,logit,0.5417259364627786,-0.021811284969179723,0.33741721854304635,-0.004304635761589459,free (closed-book logprobs),llama3.1-8b
+gate_en,bn,gate_en_no_probe,probe,0.568515884305358,0.004978662873399764,0.3420529801324504,0.00033112582781458233,free (closed-book hidden state),llama3.1-8b
+gate_en,bn,gate_en_no_bm25,bm25,0.47392128971076336,-0.08961593172119492,0.32185430463576165,-0.019867549668874163,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves),llama3.1-8b
+gate_en,bn,gate_en_no_question,question,0.6002844950213372,0.036747273589378904,0.3483443708609271,0.0066225165562913135,free (question text only),llama3.1-8b
+gate_en,bn,gate_en_no_bm25+question,bm25+question,0.5229966808914177,-0.04054054054054057,0.33642384105960266,-0.005298013245033151,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves); free (question text only),llama3.1-8b
+gate_lang,en,gate_lang,(none),0.6455384615384615,0.0,0.34139072847682117,0.0,,llama3.1-8b
+gate_lang,en,gate_lang_gbt,(gbt),0.6033846153846154,-0.0421538461538461,0.3337748344370861,-0.0076158940397350605,,llama3.1-8b
+gate_lang,en,gate_lang_no_logit,logit,0.6476923076923077,0.002153846153846173,0.33675496688741724,-0.004635761589403931,free (closed-book logprobs),llama3.1-8b
+gate_lang,en,gate_lang_no_probe,probe,0.6418461538461538,-0.0036923076923076614,0.34139072847682117,0.0,free (closed-book hidden state),llama3.1-8b
+gate_lang,en,gate_lang_no_xling,xling,,,,,+1 LM call (answer to the English translation of the question; + MT of the question),llama3.1-8b
+gate_lang,en,gate_lang_no_bm25,bm25,0.5852307692307692,-0.060307692307692284,0.33476821192052986,-0.0066225165562913135,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves),llama3.1-8b
+gate_lang,en,gate_lang_no_question,question,0.6735384615384615,0.028000000000000025,0.3453642384105961,0.0039735099337749324,free (question text only),llama3.1-8b
+gate_lang,en,gate_lang_no_bm25+question,bm25+question,0.64,-0.005538461538461492,0.34403973509933783,0.0026490066225166586,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves); free (question text only),llama3.1-8b
+gate_lang,hi,gate_lang,(none),0.6852750809061489,0.0,0.34784768211920525,0.0,,llama3.1-8b
+gate_lang,hi,gate_lang_gbt,(gbt),0.669093851132686,-0.016181229773462813,0.34155629139072846,-0.006291390728476787,,llama3.1-8b
+gate_lang,hi,gate_lang_no_logit,logit,0.6682847896440129,-0.016990291262135915,0.3445364238410596,-0.0033112582781456568,free (closed-book logprobs),llama3.1-8b
+gate_lang,hi,gate_lang_no_probe,probe,0.673948220064725,-0.01132686084142387,0.3455298013245033,-0.0023178807947019653,free (closed-book hidden state),llama3.1-8b
+gate_lang,hi,gate_lang_no_xling,xling,0.6915453074433656,0.006270226537216761,0.34784768211920525,0.0,+1 LM call (answer to the English translation of the question; + MT of the question),llama3.1-8b
+gate_lang,hi,gate_lang_no_bm25,bm25,0.6458333333333333,-0.0394417475728156,0.3365894039735099,-0.011258278145695355,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves),llama3.1-8b
+gate_lang,hi,gate_lang_no_question,question,0.6731391585760518,-0.012135922330097082,0.3471854304635762,-0.0006622516556290536,free (question text only),llama3.1-8b
+gate_lang,hi,gate_lang_no_bm25+question,bm25+question,0.5970873786407767,-0.0881877022653722,0.3276490066225166,-0.020198675496688634,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves); free (question text only),llama3.1-8b
+gate_lang,te,gate_lang,(none),0.7702898550724636,0.0,0.2735099337748344,0.0,,llama3.1-8b
+gate_lang,te,gate_lang_gbt,(gbt),0.7413043478260869,-0.02898550724637672,0.2649006622516556,-0.008609271523178808,,llama3.1-8b
+gate_lang,te,gate_lang_no_logit,logit,0.7384057971014492,-0.03188405797101446,0.26821192052980136,-0.00529801324503304,free (closed-book logprobs),llama3.1-8b
+gate_lang,te,gate_lang_no_probe,probe,0.7693236714975845,-0.0009661835748790981,0.2728476821192053,-0.0006622516556291091,free (closed-book hidden state),llama3.1-8b
+gate_lang,te,gate_lang_no_xling,xling,0.7707729468599033,0.0004830917874396601,0.2731788079470199,-0.0003311258278145268,+1 LM call (answer to the English translation of the question; + MT of the question),llama3.1-8b
+gate_lang,te,gate_lang_no_bm25,bm25,0.6384057971014494,-0.1318840579710142,0.25,-0.0235099337748344,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves),llama3.1-8b
+gate_lang,te,gate_lang_no_question,question,0.7582125603864734,-0.01207729468599017,0.2725165562913907,-0.0009933774834436915,free (question text only),llama3.1-8b
+gate_lang,te,gate_lang_no_bm25+question,bm25+question,0.6427536231884058,-0.12753623188405783,0.2589403973509934,-0.014569536423841012,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves); free (question text only),llama3.1-8b
+gate_lang,bn,gate_lang,(none),0.6839734471313419,0.0,0.36125827814569533,0.0,,llama3.1-8b
+gate_lang,bn,gate_lang_gbt,(gbt),0.6846846846846847,0.0007112375533427917,0.356953642384106,-0.004304635761589348,,llama3.1-8b
+gate_lang,bn,gate_lang_no_logit,logit,0.6695116168800379,-0.014461830251303986,0.35894039735099337,-0.0023178807947019653,free (closed-book logprobs),llama3.1-8b
+gate_lang,bn,gate_lang_no_probe,probe,0.6818397344713134,-0.002133712660028486,0.3619205298013245,0.0006622516556291647,free (closed-book hidden state),llama3.1-8b
+gate_lang,bn,gate_lang_no_xling,xling,0.6593172119487909,-0.024656235182551,0.354635761589404,-0.0066225165562913135,+1 LM call (answer to the English translation of the question; + MT of the question),llama3.1-8b
+gate_lang,bn,gate_lang_no_bm25,bm25,0.6984352773826459,0.014461830251303986,0.36258278145695366,0.0013245033112583293,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves),llama3.1-8b
+gate_lang,bn,gate_lang_no_question,question,0.6967757230915126,0.012802275960170695,0.3632450331125827,0.001986754966887383,free (question text only),llama3.1-8b
+gate_lang,bn,gate_lang_no_bm25+question,bm25+question,0.6789947842579422,-0.004978662873399653,0.35927152317880795,-0.001986754966887383,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves); free (question text only),llama3.1-8b
+gate_en,en,gate_en,(none),0.5567204301075268,0.0,0.2245033112582781,0.0,,qwen2.5-1.5b
+gate_en,en,gate_en_gbt,(gbt),0.6201612903225807,0.0634408602150539,0.23642384105960262,0.01192052980132452,,qwen2.5-1.5b
+gate_en,en,gate_en_no_logit,logit,0.5408602150537635,-0.015860215053763338,0.21821192052980132,-0.006291390728476787,free (closed-book logprobs),qwen2.5-1.5b
+gate_en,en,gate_en_no_probe,probe,0.5594086021505376,0.0026881720430107503,0.22582781456953643,0.0013245033112583293,free (closed-book hidden state),qwen2.5-1.5b
+gate_en,en,gate_en_no_bm25,bm25,0.5521505376344086,-0.004569892473118231,0.2274834437086093,0.0029801324503311855,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves),qwen2.5-1.5b
+gate_en,en,gate_en_no_question,question,0.5994623655913978,0.04274193548387095,0.23311258278145694,0.008609271523178835,free (question text only),qwen2.5-1.5b
+gate_en,en,gate_en_no_bm25+question,bm25+question,0.6502688172043011,0.09354838709677427,0.2486754966887417,0.024172185430463594,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves); free (question text only),qwen2.5-1.5b
+gate_en,hi,gate_en,(none),0.5736551030668677,0.0,0.14519867549668872,0.0,,qwen2.5-1.5b
+gate_en,hi,gate_en_gbt,(gbt),0.5857214680744093,0.012066365007541546,0.14420529801324503,-0.0009933774834436915,,qwen2.5-1.5b
+gate_en,hi,gate_en_no_logit,logit,0.5910005027652087,0.017345399698340924,0.1468543046357616,0.001655629139072884,free (closed-book logprobs),qwen2.5-1.5b
+gate_en,hi,gate_en_no_probe,probe,0.5723981900452488,-0.0012569130216188995,0.14453642384105958,-0.0006622516556291369,free (closed-book hidden state),qwen2.5-1.5b
+gate_en,hi,gate_en_no_bm25,bm25,0.4286073403720463,-0.14504776269482145,0.12003311258278145,-0.025165562913907272,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves),qwen2.5-1.5b
+gate_en,hi,gate_en_no_question,question,0.5811965811965812,0.007541478129713508,0.144205298013245,-0.0009933774834437192,free (question text only),qwen2.5-1.5b
+gate_en,hi,gate_en_no_bm25+question,bm25+question,0.414027149321267,-0.15962795374560074,0.11705298013245032,-0.0281456953642384,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves); free (question text only),qwen2.5-1.5b
+gate_en,te,gate_en,(none),0.47661870503597126,0.0,0.04470198675496688,0.0,,qwen2.5-1.5b
+gate_en,te,gate_en_gbt,(gbt),0.526378896882494,0.049760191846522694,0.04834437086092715,0.003642384105960267,,qwen2.5-1.5b
+gate_en,te,gate_en_no_logit,logit,0.45803357314148685,-0.018585131894484408,0.043708609271523174,-0.0009933774834437054,free (closed-book logprobs),qwen2.5-1.5b
+gate_en,te,gate_en_no_probe,probe,0.4772182254196643,0.0005995203836930418,0.04470198675496688,0.0,free (closed-book hidden state),qwen2.5-1.5b
+gate_en,te,gate_en_no_bm25,bm25,0.525779376498801,0.049160671462829764,0.04834437086092715,0.003642384105960267,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves),qwen2.5-1.5b
+gate_en,te,gate_en_no_question,question,0.4922062350119904,0.015587529976019143,0.0456953642384106,0.0009933774834437192,free (question text only),qwen2.5-1.5b
+gate_en,te,gate_en_no_bm25+question,bm25+question,0.539568345323741,0.06294964028776973,0.04933774834437085,0.004635761589403972,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves); free (question text only),qwen2.5-1.5b
+gate_en,bn,gate_en,(none),0.5555555555555555,0.0,0.11556291390728475,0.0,,qwen2.5-1.5b
+gate_en,bn,gate_en_gbt,(gbt),0.581242532855436,0.025686977299880565,0.12152317880794701,0.00596026490066226,,qwen2.5-1.5b
+gate_en,bn,gate_en_no_logit,logit,0.5379330943847073,-0.017622461170848203,0.11324503311258276,-0.002317880794701993,free (closed-book logprobs),qwen2.5-1.5b
+gate_en,bn,gate_en_no_probe,probe,0.5603345280764636,0.004778972520908087,0.1162251655629139,0.0006622516556291508,free (closed-book hidden state),qwen2.5-1.5b
+gate_en,bn,gate_en_no_bm25,bm25,0.4163679808841099,-0.13918757467144555,0.09503311258278144,-0.020529801324503313,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves),qwen2.5-1.5b
+gate_en,bn,gate_en_no_question,question,0.5940860215053764,0.0385304659498209,0.12152317880794702,0.005960264900662274,free (question text only),qwen2.5-1.5b
+gate_en,bn,gate_en_no_bm25+question,bm25+question,0.5848267622461172,0.029271206690561713,0.11986754966887417,0.004304635761589418,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves); free (question text only),qwen2.5-1.5b
+gate_lang,en,gate_lang,(none),0.5567204301075268,0.0,0.2245033112582781,0.0,,qwen2.5-1.5b
+gate_lang,en,gate_lang_gbt,(gbt),0.6201612903225807,0.0634408602150539,0.23642384105960262,0.01192052980132452,,qwen2.5-1.5b
+gate_lang,en,gate_lang_no_logit,logit,0.5408602150537635,-0.015860215053763338,0.21821192052980132,-0.006291390728476787,free (closed-book logprobs),qwen2.5-1.5b
+gate_lang,en,gate_lang_no_probe,probe,0.5594086021505376,0.0026881720430107503,0.22582781456953643,0.0013245033112583293,free (closed-book hidden state),qwen2.5-1.5b
+gate_lang,en,gate_lang_no_xling,xling,,,,,+1 LM call (answer to the English translation of the question; + MT of the question),qwen2.5-1.5b
+gate_lang,en,gate_lang_no_bm25,bm25,0.5521505376344086,-0.004569892473118231,0.2274834437086093,0.0029801324503311855,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves),qwen2.5-1.5b
+gate_lang,en,gate_lang_no_question,question,0.5994623655913978,0.04274193548387095,0.23311258278145694,0.008609271523178835,free (question text only),qwen2.5-1.5b
+gate_lang,en,gate_lang_no_bm25+question,bm25+question,0.6502688172043011,0.09354838709677427,0.2486754966887417,0.024172185430463594,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves); free (question text only),qwen2.5-1.5b
+gate_lang,hi,gate_lang,(none),0.5643539467068879,0.0,0.13758278145695366,0.0,,qwen2.5-1.5b
+gate_lang,hi,gate_lang_gbt,(gbt),0.5708898944193062,0.006535947712418277,0.13658940397350994,-0.0009933774834437192,,qwen2.5-1.5b
+gate_lang,hi,gate_lang_no_logit,logit,0.5138260432378079,-0.05052790346907998,0.12897350993377482,-0.008609271523178835,free (closed-book logprobs),qwen2.5-1.5b
+gate_lang,hi,gate_lang_no_probe,probe,0.5633484162895928,-0.0010055304172951196,0.13658940397350994,-0.0009933774834437192,free (closed-book hidden state),qwen2.5-1.5b
+gate_lang,hi,gate_lang_no_xling,xling,0.5761689291101056,0.011814982403217766,0.1432119205298013,0.00562913907284765,+1 LM call (answer to the English translation of the question; + MT of the question),qwen2.5-1.5b
+gate_lang,hi,gate_lang_no_bm25,bm25,0.548265460030166,-0.016088486676721914,0.13228476821192053,-0.005298013245033123,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves),qwen2.5-1.5b
+gate_lang,hi,gate_lang_no_question,question,0.599798893916541,0.03544494720965308,0.1435430463576159,0.005960264900662232,free (question text only),qwen2.5-1.5b
+gate_lang,hi,gate_lang_no_bm25+question,bm25+question,0.5681246857717446,0.0037707390648566985,0.13327814569536423,-0.0043046357615894315,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves); free (question text only),qwen2.5-1.5b
+gate_lang,te,gate_lang,(none),0.4958033573141486,0.0,0.04602649006622517,0.0,,qwen2.5-1.5b
+gate_lang,te,gate_lang_gbt,(gbt),0.4958033573141487,1.1102230246251565e-16,0.046026490066225154,-1.3877787807814457e-17,,qwen2.5-1.5b
+gate_lang,te,gate_lang_no_logit,logit,0.4910071942446043,-0.004796163069544279,0.045364238410596024,-0.0006622516556291438,free (closed-book logprobs),qwen2.5-1.5b
+gate_lang,te,gate_lang_no_probe,probe,0.5,0.004196642685851404,0.046357615894039736,0.00033112582781456845,free (closed-book hidden state),qwen2.5-1.5b
+gate_lang,te,gate_lang_no_xling,xling,0.5233812949640289,0.027577937649880258,0.048344370860927154,0.002317880794701986,+1 LM call (answer to the English translation of the question; + MT of the question),qwen2.5-1.5b
+gate_lang,te,gate_lang_no_bm25,bm25,0.4868105515587531,-0.008992805755395517,0.04536423841059602,-0.0006622516556291508,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves),qwen2.5-1.5b
+gate_lang,te,gate_lang_no_question,question,0.447242206235012,-0.04856115107913661,0.04271523178807947,-0.0033112582781456984,free (question text only),qwen2.5-1.5b
+gate_lang,te,gate_lang_no_bm25+question,bm25+question,0.39388489208633093,-0.10191846522781767,0.038410596026490065,-0.007615894039735102,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves); free (question text only),qwen2.5-1.5b
+gate_lang,bn,gate_lang,(none),0.6254480286738351,0.0,0.12317880794701985,0.0,,qwen2.5-1.5b
+gate_lang,bn,gate_lang_gbt,(gbt),0.562126642771804,-0.06332138590203107,0.1162251655629139,-0.006953642384105951,,qwen2.5-1.5b
+gate_lang,bn,gate_lang_no_logit,logit,0.6532258064516129,0.02777777777777779,0.1278145695364238,0.004635761589403958,free (closed-book logprobs),qwen2.5-1.5b
+gate_lang,bn,gate_lang_no_probe,probe,0.635005973715651,0.009557945041815952,0.1258278145695364,0.0026490066225165476,free (closed-book hidden state),qwen2.5-1.5b
+gate_lang,bn,gate_lang_no_xling,xling,0.6260454002389486,0.0005973715651135247,0.12284768211920528,-0.00033112582781456845,+1 LM call (answer to the English translation of the question; + MT of the question),qwen2.5-1.5b
+gate_lang,bn,gate_lang_no_bm25,bm25,0.5185185185185186,-0.10692951015531649,0.11092715231788079,-0.01225165562913906,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves),qwen2.5-1.5b
+gate_lang,bn,gate_lang_no_question,question,0.6460573476702509,0.020609318996415826,0.12947019867549667,0.0062913907284768145,free (question text only),qwen2.5-1.5b
+gate_lang,bn,gate_lang_no_bm25+question,bm25+question,0.5289725209080047,-0.09647550776583036,0.1129139072847682,-0.01026490066225165,+1 BM25 search for every question (no LM call; passages reused if the gate retrieves); free (question text only),qwen2.5-1.5b

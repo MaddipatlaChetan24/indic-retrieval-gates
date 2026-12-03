@@ -1,0 +1,228 @@
+\begin{table}[t]
+\centering
+\small
+\caption{AUC(Indic) minus AUC(English), both targets, 10,000 bootstrap resamples}
+\label{tab:rq1_diff_all}
+\begin{tabular}{llrrrrrrrrrrrrrrr}
+\toprule
+model & subset & signal & target & lang & bootstrap & n\_boot & n\_lang & n\_pos\_lang & n\_en & n\_pos\_en & auc\_lang & auc\_en & diff & lo & hi & p\_boot \\
+\midrule
+qwen2.5-7b & all & max\_entropy & helps & hi & independent per language & 10000 & 802 & 224 & 802 & 198 & 0.510 & 0.612 & -0.102 & -0.163 & -0.040 & 0.002 \\
+qwen2.5-7b & all & max\_entropy & helps & te & independent per language & 10000 & 802 & 152 & 802 & 198 & 0.474 & 0.612 & -0.138 & -0.200 & -0.075 & 0.000 \\
+qwen2.5-7b & all & max\_entropy & helps & bn & independent per language & 10000 & 802 & 200 & 802 & 198 & 0.569 & 0.612 & -0.043 & -0.104 & 0.018 & 0.172 \\
+qwen2.5-7b & native & max\_entropy & helps & hi & independent per language & 10000 & 500 & 181 & 500 & 109 & 0.525 & 0.616 & -0.091 & -0.168 & -0.011 & 0.024 \\
+qwen2.5-7b & native & max\_entropy & helps & te & independent per language & 10000 & 500 & 137 & 500 & 109 & 0.475 & 0.616 & -0.141 & -0.220 & -0.059 & 0.001 \\
+qwen2.5-7b & native & max\_entropy & helps & bn & independent per language & 10000 & 500 & 163 & 500 & 109 & 0.624 & 0.616 & 0.009 & -0.068 & 0.087 & 0.819 \\
+qwen2.5-7b & parallel & max\_entropy & helps & hi & paired by parallel item & 10000 & 302 & 43 & 302 & 89 & 0.503 & 0.601 & -0.098 & -0.210 & 0.017 & 0.097 \\
+qwen2.5-7b & parallel & max\_entropy & helps & te & paired by parallel item & 10000 & 302 & 15 & 302 & 89 & 0.499 & 0.601 & -0.102 & -0.271 & 0.069 & 0.234 \\
+qwen2.5-7b & parallel & max\_entropy & helps & bn & paired by parallel item & 10000 & 302 & 37 & 302 & 89 & 0.438 & 0.601 & -0.163 & -0.278 & -0.050 & 0.008 \\
+qwen2.5-7b & all & max\_entropy & cb\_wrong & hi & independent per language & 10000 & 802 & 739 & 802 & 614 & 0.702 & 0.761 & -0.059 & -0.143 & 0.022 & 0.160 \\
+qwen2.5-7b & all & max\_entropy & cb\_wrong & te & independent per language & 10000 & 802 & 764 & 802 & 614 & 0.691 & 0.761 & -0.070 & -0.194 & 0.045 & 0.253 \\
+qwen2.5-7b & all & max\_entropy & cb\_wrong & bn & independent per language & 10000 & 802 & 723 & 802 & 614 & 0.638 & 0.761 & -0.123 & -0.206 & -0.042 & 0.004 \\
+qwen2.5-7b & native & max\_entropy & cb\_wrong & hi & independent per language & 10000 & 500 & 466 & 500 & 375 & 0.710 & 0.747 & -0.037 & -0.147 & 0.070 & 0.525 \\
+qwen2.5-7b & native & max\_entropy & cb\_wrong & te & independent per language & 10000 & 500 & 483 & 500 & 375 & 0.776 & 0.747 & 0.029 & -0.142 & 0.177 & 0.693 \\
+qwen2.5-7b & native & max\_entropy & cb\_wrong & bn & independent per language & 10000 & 500 & 450 & 500 & 375 & 0.649 & 0.747 & -0.098 & -0.206 & 0.010 & 0.076 \\
+qwen2.5-7b & parallel & max\_entropy & cb\_wrong & hi & paired by parallel item & 10000 & 302 & 273 & 302 & 239 & 0.698 & 0.793 & -0.095 & -0.231 & 0.034 & 0.154 \\
+qwen2.5-7b & parallel & max\_entropy & cb\_wrong & te & paired by parallel item & 10000 & 302 & 281 & 302 & 239 & 0.625 & 0.793 & -0.168 & -0.334 & -0.010 & 0.038 \\
+qwen2.5-7b & parallel & max\_entropy & cb\_wrong & bn & paired by parallel item & 10000 & 302 & 273 & 302 & 239 & 0.624 & 0.793 & -0.168 & -0.305 & -0.041 & 0.009 \\
+qwen2.5-7b & all & mean\_entropy & helps & hi & independent per language & 10000 & 802 & 224 & 802 & 198 & 0.480 & 0.629 & -0.149 & -0.211 & -0.088 & 0.000 \\
+qwen2.5-7b & all & mean\_entropy & helps & te & independent per language & 10000 & 802 & 152 & 802 & 198 & 0.518 & 0.629 & -0.111 & -0.173 & -0.047 & 0.001 \\
+qwen2.5-7b & all & mean\_entropy & helps & bn & independent per language & 10000 & 802 & 200 & 802 & 198 & 0.580 & 0.629 & -0.049 & -0.110 & 0.013 & 0.112 \\
+qwen2.5-7b & native & mean\_entropy & helps & hi & independent per language & 10000 & 500 & 181 & 500 & 109 & 0.508 & 0.618 & -0.110 & -0.188 & -0.032 & 0.005 \\
+qwen2.5-7b & native & mean\_entropy & helps & te & independent per language & 10000 & 500 & 137 & 500 & 109 & 0.499 & 0.618 & -0.120 & -0.202 & -0.038 & 0.004 \\
+qwen2.5-7b & native & mean\_entropy & helps & bn & independent per language & 10000 & 500 & 163 & 500 & 109 & 0.642 & 0.618 & 0.023 & -0.055 & 0.102 & 0.541 \\
+qwen2.5-7b & parallel & mean\_entropy & helps & hi & paired by parallel item & 10000 & 302 & 43 & 302 & 89 & 0.454 & 0.640 & -0.186 & -0.302 & -0.067 & 0.002 \\
+qwen2.5-7b & parallel & mean\_entropy & helps & te & paired by parallel item & 10000 & 302 & 15 & 302 & 89 & 0.432 & 0.640 & -0.208 & -0.358 & -0.052 & 0.011 \\
+qwen2.5-7b & parallel & mean\_entropy & helps & bn & paired by parallel item & 10000 & 302 & 37 & 302 & 89 & 0.449 & 0.640 & -0.191 & -0.301 & -0.084 & 0.001 \\
+qwen2.5-7b & all & mean\_entropy & cb\_wrong & hi & independent per language & 10000 & 802 & 739 & 802 & 614 & 0.705 & 0.759 & -0.054 & -0.135 & 0.027 & 0.197 \\
+qwen2.5-7b & all & mean\_entropy & cb\_wrong & te & independent per language & 10000 & 802 & 764 & 802 & 614 & 0.670 & 0.759 & -0.089 & -0.214 & 0.030 & 0.147 \\
+qwen2.5-7b & all & mean\_entropy & cb\_wrong & bn & independent per language & 10000 & 802 & 723 & 802 & 614 & 0.650 & 0.759 & -0.108 & -0.187 & -0.032 & 0.005 \\
+qwen2.5-7b & native & mean\_entropy & cb\_wrong & hi & independent per language & 10000 & 500 & 466 & 500 & 375 & 0.689 & 0.732 & -0.043 & -0.163 & 0.072 & 0.490 \\
+qwen2.5-7b & native & mean\_entropy & cb\_wrong & te & independent per language & 10000 & 500 & 483 & 500 & 375 & 0.779 & 0.732 & 0.047 & -0.117 & 0.187 & 0.529 \\
+qwen2.5-7b & native & mean\_entropy & cb\_wrong & bn & independent per language & 10000 & 500 & 450 & 500 & 375 & 0.657 & 0.732 & -0.075 & -0.174 & 0.023 & 0.135 \\
+qwen2.5-7b & parallel & mean\_entropy & cb\_wrong & hi & paired by parallel item & 10000 & 302 & 273 & 302 & 239 & 0.735 & 0.807 & -0.072 & -0.190 & 0.037 & 0.209 \\
+qwen2.5-7b & parallel & mean\_entropy & cb\_wrong & te & paired by parallel item & 10000 & 302 & 281 & 302 & 239 & 0.576 & 0.807 & -0.231 & -0.406 & -0.061 & 0.006 \\
+qwen2.5-7b & parallel & mean\_entropy & cb\_wrong & bn & paired by parallel item & 10000 & 302 & 273 & 302 & 239 & 0.643 & 0.807 & -0.164 & -0.291 & -0.047 & 0.005 \\
+qwen2.5-7b & all & perplexity & helps & hi & independent per language & 10000 & 802 & 224 & 802 & 198 & 0.486 & 0.635 & -0.149 & -0.210 & -0.088 & 0.000 \\
+qwen2.5-7b & all & perplexity & helps & te & independent per language & 10000 & 802 & 152 & 802 & 198 & 0.543 & 0.635 & -0.092 & -0.157 & -0.027 & 0.004 \\
+qwen2.5-7b & all & perplexity & helps & bn & independent per language & 10000 & 802 & 200 & 802 & 198 & 0.581 & 0.635 & -0.054 & -0.115 & 0.008 & 0.087 \\
+qwen2.5-7b & native & perplexity & helps & hi & independent per language & 10000 & 500 & 181 & 500 & 109 & 0.519 & 0.619 & -0.100 & -0.177 & -0.021 & 0.015 \\
+qwen2.5-7b & native & perplexity & helps & te & independent per language & 10000 & 500 & 137 & 500 & 109 & 0.514 & 0.619 & -0.105 & -0.187 & -0.022 & 0.013 \\
+qwen2.5-7b & native & perplexity & helps & bn & independent per language & 10000 & 500 & 163 & 500 & 109 & 0.649 & 0.619 & 0.030 & -0.049 & 0.108 & 0.434 \\
+qwen2.5-7b & parallel & perplexity & helps & hi & paired by parallel item & 10000 & 302 & 43 & 302 & 89 & 0.441 & 0.647 & -0.206 & -0.317 & -0.090 & 0.001 \\
+qwen2.5-7b & parallel & perplexity & helps & te & paired by parallel item & 10000 & 302 & 15 & 302 & 89 & 0.420 & 0.647 & -0.227 & -0.370 & -0.074 & 0.006 \\
+qwen2.5-7b & parallel & perplexity & helps & bn & paired by parallel item & 10000 & 302 & 37 & 302 & 89 & 0.440 & 0.647 & -0.207 & -0.317 & -0.098 & 0.001 \\
+qwen2.5-7b & all & perplexity & cb\_wrong & hi & independent per language & 10000 & 802 & 739 & 802 & 614 & 0.741 & 0.764 & -0.023 & -0.103 & 0.057 & 0.593 \\
+qwen2.5-7b & all & perplexity & cb\_wrong & te & independent per language & 10000 & 802 & 764 & 802 & 614 & 0.703 & 0.764 & -0.061 & -0.181 & 0.053 & 0.304 \\
+qwen2.5-7b & all & perplexity & cb\_wrong & bn & independent per language & 10000 & 802 & 723 & 802 & 614 & 0.697 & 0.764 & -0.067 & -0.142 & 0.006 & 0.074 \\
+qwen2.5-7b & native & perplexity & cb\_wrong & hi & independent per language & 10000 & 500 & 466 & 500 & 375 & 0.714 & 0.726 & -0.012 & -0.133 & 0.103 & 0.866 \\
+qwen2.5-7b & native & perplexity & cb\_wrong & te & independent per language & 10000 & 500 & 483 & 500 & 375 & 0.811 & 0.726 & 0.085 & -0.075 & 0.216 & 0.271 \\
+qwen2.5-7b & native & perplexity & cb\_wrong & bn & independent per language & 10000 & 500 & 450 & 500 & 375 & 0.700 & 0.726 & -0.026 & -0.123 & 0.068 & 0.617 \\
+qwen2.5-7b & parallel & perplexity & cb\_wrong & hi & paired by parallel item & 10000 & 302 & 273 & 302 & 239 & 0.779 & 0.824 & -0.045 & -0.155 & 0.061 & 0.411 \\
+qwen2.5-7b & parallel & perplexity & cb\_wrong & te & paired by parallel item & 10000 & 302 & 281 & 302 & 239 & 0.579 & 0.824 & -0.245 & -0.426 & -0.067 & 0.005 \\
+qwen2.5-7b & parallel & perplexity & cb\_wrong & bn & paired by parallel item & 10000 & 302 & 273 & 302 & 239 & 0.696 & 0.824 & -0.128 & -0.244 & -0.021 & 0.018 \\
+qwen2.5-7b & all & probe\_en & helps & hi & independent per language & 10000 & 802 & 224 & 802 & 198 & 0.515 & 0.607 & -0.092 & -0.155 & -0.028 & 0.004 \\
+qwen2.5-7b & all & probe\_en & helps & te & independent per language & 10000 & 802 & 152 & 802 & 198 & 0.546 & 0.607 & -0.060 & -0.127 & 0.007 & 0.074 \\
+qwen2.5-7b & all & probe\_en & helps & bn & independent per language & 10000 & 802 & 200 & 802 & 198 & 0.518 & 0.607 & -0.089 & -0.155 & -0.023 & 0.006 \\
+qwen2.5-7b & native & probe\_en & helps & hi & independent per language & 10000 & 500 & 181 & 500 & 109 & 0.546 & 0.597 & -0.051 & -0.128 & 0.027 & 0.212 \\
+qwen2.5-7b & native & probe\_en & helps & te & independent per language & 10000 & 500 & 137 & 500 & 109 & 0.524 & 0.597 & -0.073 & -0.154 & 0.011 & 0.088 \\
+qwen2.5-7b & native & probe\_en & helps & bn & independent per language & 10000 & 500 & 163 & 500 & 109 & 0.562 & 0.597 & -0.035 & -0.115 & 0.047 & 0.396 \\
+qwen2.5-7b & parallel & probe\_en & helps & hi & paired by parallel item & 10000 & 302 & 43 & 302 & 89 & 0.441 & 0.578 & -0.137 & -0.249 & -0.023 & 0.019 \\
+qwen2.5-7b & parallel & probe\_en & helps & te & paired by parallel item & 10000 & 302 & 15 & 302 & 89 & 0.434 & 0.578 & -0.145 & -0.290 & 0.001 & 0.051 \\
+qwen2.5-7b & parallel & probe\_en & helps & bn & paired by parallel item & 10000 & 302 & 37 & 302 & 89 & 0.479 & 0.578 & -0.100 & -0.226 & 0.029 & 0.138 \\
+qwen2.5-7b & all & probe\_en & cb\_wrong & hi & independent per language & 10000 & 802 & 739 & 802 & 614 & 0.668 & 0.703 & -0.034 & -0.123 & 0.051 & 0.437 \\
+qwen2.5-7b & all & probe\_en & cb\_wrong & te & independent per language & 10000 & 802 & 764 & 802 & 614 & 0.816 & 0.703 & 0.113 & 0.028 & 0.195 & 0.010 \\
+qwen2.5-7b & all & probe\_en & cb\_wrong & bn & independent per language & 10000 & 802 & 723 & 802 & 614 & 0.681 & 0.703 & -0.021 & -0.090 & 0.047 & 0.537 \\
+qwen2.5-7b & native & probe\_en & cb\_wrong & hi & independent per language & 10000 & 500 & 466 & 500 & 375 & 0.674 & 0.679 & -0.005 & -0.127 & 0.112 & 0.956 \\
+qwen2.5-7b & native & probe\_en & cb\_wrong & te & independent per language & 10000 & 500 & 483 & 500 & 375 & 0.878 & 0.679 & 0.199 & 0.110 & 0.284 & 0.000 \\
+qwen2.5-7b & native & probe\_en & cb\_wrong & bn & independent per language & 10000 & 500 & 450 & 500 & 375 & 0.640 & 0.679 & -0.039 & -0.130 & 0.052 & 0.412 \\
+qwen2.5-7b & parallel & probe\_en & cb\_wrong & hi & paired by parallel item & 10000 & 302 & 273 & 302 & 239 & 0.665 & 0.758 & -0.093 & -0.197 & 0.008 & 0.070 \\
+qwen2.5-7b & parallel & probe\_en & cb\_wrong & te & paired by parallel item & 10000 & 302 & 281 & 302 & 239 & 0.749 & 0.758 & -0.009 & -0.150 & 0.119 & 0.922 \\
+qwen2.5-7b & parallel & probe\_en & cb\_wrong & bn & paired by parallel item & 10000 & 302 & 273 & 302 & 239 & 0.754 & 0.758 & -0.004 & -0.097 & 0.086 & 0.957 \\
+llama3.1-8b & all & max\_entropy & helps & hi & independent per language & 10000 & 802 & 233 & 802 & 170 & 0.542 & 0.646 & -0.104 & -0.165 & -0.044 & 0.002 \\
+llama3.1-8b & all & max\_entropy & helps & te & independent per language & 10000 & 802 & 182 & 802 & 170 & 0.607 & 0.646 & -0.039 & -0.105 & 0.026 & 0.239 \\
+llama3.1-8b & all & max\_entropy & helps & bn & independent per language & 10000 & 802 & 193 & 802 & 170 & 0.618 & 0.646 & -0.028 & -0.090 & 0.032 & 0.378 \\
+llama3.1-8b & native & max\_entropy & helps & hi & independent per language & 10000 & 500 & 203 & 500 & 87 & 0.569 & 0.602 & -0.033 & -0.114 & 0.047 & 0.417 \\
+llama3.1-8b & native & max\_entropy & helps & te & independent per language & 10000 & 500 & 165 & 500 & 87 & 0.554 & 0.602 & -0.048 & -0.132 & 0.032 & 0.236 \\
+llama3.1-8b & native & max\_entropy & helps & bn & independent per language & 10000 & 500 & 158 & 500 & 87 & 0.698 & 0.602 & 0.096 & 0.016 & 0.176 & 0.019 \\
+llama3.1-8b & parallel & max\_entropy & helps & hi & paired by parallel item & 10000 & 302 & 30 & 302 & 83 & 0.520 & 0.687 & -0.167 & -0.284 & -0.051 & 0.006 \\
+llama3.1-8b & parallel & max\_entropy & helps & te & paired by parallel item & 10000 & 302 & 17 & 302 & 83 & 0.521 & 0.687 & -0.166 & -0.303 & -0.025 & 0.021 \\
+llama3.1-8b & parallel & max\_entropy & helps & bn & paired by parallel item & 10000 & 302 & 35 & 302 & 83 & 0.444 & 0.687 & -0.243 & -0.347 & -0.136 & 0.000 \\
+llama3.1-8b & all & max\_entropy & cb\_wrong & hi & independent per language & 10000 & 802 & 688 & 802 & 568 & 0.840 & 0.804 & 0.036 & -0.014 & 0.086 & 0.174 \\
+llama3.1-8b & all & max\_entropy & cb\_wrong & te & independent per language & 10000 & 802 & 710 & 802 & 568 & 0.899 & 0.804 & 0.095 & 0.047 & 0.141 & 0.000 \\
+llama3.1-8b & all & max\_entropy & cb\_wrong & bn & independent per language & 10000 & 802 & 674 & 802 & 568 & 0.839 & 0.804 & 0.035 & -0.014 & 0.084 & 0.171 \\
+llama3.1-8b & native & max\_entropy & cb\_wrong & hi & independent per language & 10000 & 500 & 440 & 500 & 346 & 0.819 & 0.780 & 0.039 & -0.033 & 0.109 & 0.285 \\
+llama3.1-8b & native & max\_entropy & cb\_wrong & te & independent per language & 10000 & 500 & 457 & 500 & 346 & 0.899 & 0.780 & 0.119 & 0.052 & 0.185 & 0.001 \\
+llama3.1-8b & native & max\_entropy & cb\_wrong & bn & independent per language & 10000 & 500 & 411 & 500 & 346 & 0.825 & 0.780 & 0.045 & -0.024 & 0.111 & 0.190 \\
+llama3.1-8b & parallel & max\_entropy & cb\_wrong & hi & paired by parallel item & 10000 & 302 & 248 & 302 & 222 & 0.869 & 0.846 & 0.023 & -0.040 & 0.083 & 0.452 \\
+llama3.1-8b & parallel & max\_entropy & cb\_wrong & te & paired by parallel item & 10000 & 302 & 253 & 302 & 222 & 0.891 & 0.846 & 0.045 & -0.015 & 0.102 & 0.140 \\
+llama3.1-8b & parallel & max\_entropy & cb\_wrong & bn & paired by parallel item & 10000 & 302 & 263 & 302 & 222 & 0.870 & 0.846 & 0.024 & -0.029 & 0.077 & 0.353 \\
+llama3.1-8b & all & mean\_entropy & helps & hi & independent per language & 10000 & 802 & 233 & 802 & 170 & 0.567 & 0.667 & -0.100 & -0.160 & -0.042 & 0.002 \\
+llama3.1-8b & all & mean\_entropy & helps & te & independent per language & 10000 & 802 & 182 & 802 & 170 & 0.626 & 0.667 & -0.042 & -0.105 & 0.021 & 0.196 \\
+llama3.1-8b & all & mean\_entropy & helps & bn & independent per language & 10000 & 802 & 193 & 802 & 170 & 0.600 & 0.667 & -0.067 & -0.127 & -0.006 & 0.032 \\
+llama3.1-8b & native & mean\_entropy & helps & hi & independent per language & 10000 & 500 & 203 & 500 & 87 & 0.606 & 0.625 & -0.019 & -0.097 & 0.060 & 0.636 \\
+llama3.1-8b & native & mean\_entropy & helps & te & independent per language & 10000 & 500 & 165 & 500 & 87 & 0.619 & 0.625 & -0.006 & -0.088 & 0.072 & 0.872 \\
+llama3.1-8b & native & mean\_entropy & helps & bn & independent per language & 10000 & 500 & 158 & 500 & 87 & 0.664 & 0.625 & 0.039 & -0.042 & 0.118 & 0.350 \\
+llama3.1-8b & parallel & mean\_entropy & helps & hi & paired by parallel item & 10000 & 302 & 30 & 302 & 83 & 0.577 & 0.683 & -0.107 & -0.233 & 0.014 & 0.085 \\
+llama3.1-8b & parallel & mean\_entropy & helps & te & paired by parallel item & 10000 & 302 & 17 & 302 & 83 & 0.514 & 0.683 & -0.170 & -0.321 & -0.024 & 0.024 \\
+llama3.1-8b & parallel & mean\_entropy & helps & bn & paired by parallel item & 10000 & 302 & 35 & 302 & 83 & 0.508 & 0.683 & -0.175 & -0.275 & -0.074 & 0.001 \\
+llama3.1-8b & all & mean\_entropy & cb\_wrong & hi & independent per language & 10000 & 802 & 688 & 802 & 568 & 0.840 & 0.809 & 0.030 & -0.020 & 0.079 & 0.233 \\
+llama3.1-8b & all & mean\_entropy & cb\_wrong & te & independent per language & 10000 & 802 & 710 & 802 & 568 & 0.852 & 0.809 & 0.043 & -0.014 & 0.098 & 0.140 \\
+llama3.1-8b & all & mean\_entropy & cb\_wrong & bn & independent per language & 10000 & 802 & 674 & 802 & 568 & 0.837 & 0.809 & 0.028 & -0.024 & 0.079 & 0.292 \\
+llama3.1-8b & native & mean\_entropy & cb\_wrong & hi & independent per language & 10000 & 500 & 440 & 500 & 346 & 0.826 & 0.783 & 0.043 & -0.029 & 0.112 & 0.225 \\
+llama3.1-8b & native & mean\_entropy & cb\_wrong & te & independent per language & 10000 & 500 & 457 & 500 & 346 & 0.839 & 0.783 & 0.056 & -0.028 & 0.137 & 0.187 \\
+llama3.1-8b & native & mean\_entropy & cb\_wrong & bn & independent per language & 10000 & 500 & 411 & 500 & 346 & 0.824 & 0.783 & 0.040 & -0.029 & 0.109 & 0.246 \\
+llama3.1-8b & parallel & mean\_entropy & cb\_wrong & hi & paired by parallel item & 10000 & 302 & 248 & 302 & 222 & 0.866 & 0.848 & 0.018 & -0.042 & 0.076 & 0.533 \\
+llama3.1-8b & parallel & mean\_entropy & cb\_wrong & te & paired by parallel item & 10000 & 302 & 253 & 302 & 222 & 0.857 & 0.848 & 0.010 & -0.064 & 0.080 & 0.762 \\
+llama3.1-8b & parallel & mean\_entropy & cb\_wrong & bn & paired by parallel item & 10000 & 302 & 263 & 302 & 222 & 0.866 & 0.848 & 0.018 & -0.059 & 0.089 & 0.605 \\
+llama3.1-8b & all & perplexity & helps & hi & independent per language & 10000 & 802 & 233 & 802 & 170 & 0.558 & 0.672 & -0.114 & -0.174 & -0.055 & 0.000 \\
+llama3.1-8b & all & perplexity & helps & te & independent per language & 10000 & 802 & 182 & 802 & 170 & 0.628 & 0.672 & -0.043 & -0.107 & 0.020 & 0.178 \\
+llama3.1-8b & all & perplexity & helps & bn & independent per language & 10000 & 802 & 193 & 802 & 170 & 0.594 & 0.672 & -0.078 & -0.138 & -0.018 & 0.013 \\
+llama3.1-8b & native & perplexity & helps & hi & independent per language & 10000 & 500 & 203 & 500 & 87 & 0.598 & 0.618 & -0.020 & -0.098 & 0.058 & 0.608 \\
+llama3.1-8b & native & perplexity & helps & te & independent per language & 10000 & 500 & 165 & 500 & 87 & 0.622 & 0.618 & 0.004 & -0.077 & 0.081 & 0.928 \\
+llama3.1-8b & native & perplexity & helps & bn & independent per language & 10000 & 500 & 158 & 500 & 87 & 0.659 & 0.618 & 0.041 & -0.038 & 0.120 & 0.309 \\
+llama3.1-8b & parallel & perplexity & helps & hi & paired by parallel item & 10000 & 302 & 30 & 302 & 83 & 0.563 & 0.702 & -0.139 & -0.258 & -0.023 & 0.022 \\
+llama3.1-8b & parallel & perplexity & helps & te & paired by parallel item & 10000 & 302 & 17 & 302 & 83 & 0.510 & 0.702 & -0.192 & -0.341 & -0.044 & 0.012 \\
+llama3.1-8b & parallel & perplexity & helps & bn & paired by parallel item & 10000 & 302 & 35 & 302 & 83 & 0.495 & 0.702 & -0.207 & -0.306 & -0.105 & 0.000 \\
+llama3.1-8b & all & perplexity & cb\_wrong & hi & independent per language & 10000 & 802 & 688 & 802 & 568 & 0.847 & 0.803 & 0.044 & -0.006 & 0.092 & 0.081 \\
+llama3.1-8b & all & perplexity & cb\_wrong & te & independent per language & 10000 & 802 & 710 & 802 & 568 & 0.865 & 0.803 & 0.062 & 0.007 & 0.114 & 0.026 \\
+llama3.1-8b & all & perplexity & cb\_wrong & bn & independent per language & 10000 & 802 & 674 & 802 & 568 & 0.838 & 0.803 & 0.035 & -0.017 & 0.086 & 0.180 \\
+llama3.1-8b & native & perplexity & cb\_wrong & hi & independent per language & 10000 & 500 & 440 & 500 & 346 & 0.836 & 0.776 & 0.060 & -0.011 & 0.127 & 0.096 \\
+llama3.1-8b & native & perplexity & cb\_wrong & te & independent per language & 10000 & 500 & 457 & 500 & 346 & 0.859 & 0.776 & 0.083 & 0.002 & 0.159 & 0.045 \\
+llama3.1-8b & native & perplexity & cb\_wrong & bn & independent per language & 10000 & 500 & 411 & 500 & 346 & 0.821 & 0.776 & 0.045 & -0.024 & 0.114 & 0.200 \\
+llama3.1-8b & parallel & perplexity & cb\_wrong & hi & paired by parallel item & 10000 & 302 & 248 & 302 & 222 & 0.871 & 0.842 & 0.029 & -0.032 & 0.089 & 0.348 \\
+llama3.1-8b & parallel & perplexity & cb\_wrong & te & paired by parallel item & 10000 & 302 & 253 & 302 & 222 & 0.858 & 0.842 & 0.016 & -0.056 & 0.085 & 0.633 \\
+llama3.1-8b & parallel & perplexity & cb\_wrong & bn & paired by parallel item & 10000 & 302 & 263 & 302 & 222 & 0.872 & 0.842 & 0.030 & -0.042 & 0.096 & 0.387 \\
+llama3.1-8b & all & probe\_en & helps & hi & independent per language & 10000 & 802 & 233 & 802 & 170 & 0.502 & 0.653 & -0.150 & -0.213 & -0.086 & 0.000 \\
+llama3.1-8b & all & probe\_en & helps & te & independent per language & 10000 & 802 & 182 & 802 & 170 & 0.612 & 0.653 & -0.041 & -0.107 & 0.024 & 0.220 \\
+llama3.1-8b & all & probe\_en & helps & bn & independent per language & 10000 & 802 & 193 & 802 & 170 & 0.527 & 0.653 & -0.125 & -0.193 & -0.059 & 0.000 \\
+llama3.1-8b & native & probe\_en & helps & hi & independent per language & 10000 & 500 & 203 & 500 & 87 & 0.578 & 0.578 & 0.000 & -0.081 & 0.083 & 0.993 \\
+llama3.1-8b & native & probe\_en & helps & te & independent per language & 10000 & 500 & 165 & 500 & 87 & 0.582 & 0.578 & 0.004 & -0.075 & 0.082 & 0.937 \\
+llama3.1-8b & native & probe\_en & helps & bn & independent per language & 10000 & 500 & 158 & 500 & 87 & 0.595 & 0.578 & 0.018 & -0.063 & 0.098 & 0.676 \\
+llama3.1-8b & parallel & probe\_en & helps & hi & paired by parallel item & 10000 & 302 & 30 & 302 & 83 & 0.463 & 0.695 & -0.232 & -0.350 & -0.113 & 0.000 \\
+llama3.1-8b & parallel & probe\_en & helps & te & paired by parallel item & 10000 & 302 & 17 & 302 & 83 & 0.502 & 0.695 & -0.193 & -0.355 & -0.038 & 0.016 \\
+llama3.1-8b & parallel & probe\_en & helps & bn & paired by parallel item & 10000 & 302 & 35 & 302 & 83 & 0.480 & 0.695 & -0.215 & -0.328 & -0.100 & 0.000 \\
+llama3.1-8b & all & probe\_en & cb\_wrong & hi & independent per language & 10000 & 802 & 688 & 802 & 568 & 0.750 & 0.690 & 0.061 & -0.003 & 0.123 & 0.062 \\
+llama3.1-8b & all & probe\_en & cb\_wrong & te & independent per language & 10000 & 802 & 710 & 802 & 568 & 0.848 & 0.690 & 0.158 & 0.106 & 0.211 & 0.000 \\
+llama3.1-8b & all & probe\_en & cb\_wrong & bn & independent per language & 10000 & 802 & 674 & 802 & 568 & 0.789 & 0.690 & 0.100 & 0.041 & 0.156 & 0.001 \\
+llama3.1-8b & native & probe\_en & cb\_wrong & hi & independent per language & 10000 & 500 & 440 & 500 & 346 & 0.719 & 0.625 & 0.094 & 0.006 & 0.178 & 0.036 \\
+llama3.1-8b & native & probe\_en & cb\_wrong & te & independent per language & 10000 & 500 & 457 & 500 & 346 & 0.879 & 0.625 & 0.254 & 0.185 & 0.322 & 0.000 \\
+llama3.1-8b & native & probe\_en & cb\_wrong & bn & independent per language & 10000 & 500 & 411 & 500 & 346 & 0.762 & 0.625 & 0.137 & 0.057 & 0.212 & 0.001 \\
+llama3.1-8b & parallel & probe\_en & cb\_wrong & hi & paired by parallel item & 10000 & 302 & 248 & 302 & 222 & 0.804 & 0.793 & 0.011 & -0.069 & 0.090 & 0.783 \\
+llama3.1-8b & parallel & probe\_en & cb\_wrong & te & paired by parallel item & 10000 & 302 & 253 & 302 & 222 & 0.803 & 0.793 & 0.010 & -0.072 & 0.091 & 0.800 \\
+llama3.1-8b & parallel & probe\_en & cb\_wrong & bn & paired by parallel item & 10000 & 302 & 263 & 302 & 222 & 0.843 & 0.793 & 0.050 & -0.026 & 0.126 & 0.197 \\
+qwen2.5-1.5b & all & max\_entropy & helps & hi & independent per language & 10000 & 802 & 145 & 802 & 202 & 0.455 & 0.538 & -0.083 & -0.152 & -0.015 & 0.017 \\
+qwen2.5-1.5b & all & max\_entropy & helps & te & independent per language & 10000 & 802 & 68 & 802 & 202 & 0.433 & 0.538 & -0.105 & -0.184 & -0.024 & 0.011 \\
+qwen2.5-1.5b & all & max\_entropy & helps & bn & independent per language & 10000 & 802 & 141 & 802 & 202 & 0.543 & 0.538 & 0.005 & -0.064 & 0.072 & 0.892 \\
+qwen2.5-1.5b & native & max\_entropy & helps & hi & independent per language & 10000 & 500 & 108 & 500 & 109 & 0.443 & 0.555 & -0.113 & -0.199 & -0.026 & 0.011 \\
+qwen2.5-1.5b & native & max\_entropy & helps & te & independent per language & 10000 & 500 & 62 & 500 & 109 & 0.451 & 0.555 & -0.104 & -0.202 & -0.006 & 0.037 \\
+qwen2.5-1.5b & native & max\_entropy & helps & bn & independent per language & 10000 & 500 & 114 & 500 & 109 & 0.554 & 0.555 & -0.001 & -0.087 & 0.081 & 0.978 \\
+qwen2.5-1.5b & parallel & max\_entropy & helps & hi & paired by parallel item & 10000 & 302 & 37 & 302 & 93 & 0.494 & 0.539 & -0.045 & -0.171 & 0.079 & 0.472 \\
+qwen2.5-1.5b & parallel & max\_entropy & helps & te & paired by parallel item & 10000 & 302 & 6 & 302 & 93 & 0.621 & 0.539 & 0.082 & -0.059 & 0.220 & 0.223 \\
+qwen2.5-1.5b & parallel & max\_entropy & helps & bn & paired by parallel item & 10000 & 302 & 27 & 302 & 93 & 0.514 & 0.539 & -0.024 & -0.150 & 0.101 & 0.708 \\
+qwen2.5-1.5b & all & max\_entropy & cb\_wrong & hi & independent per language & 10000 & 802 & 788 & 802 & 709 & 0.662 & 0.802 & -0.139 & -0.300 & 0.014 & 0.074 \\
+qwen2.5-1.5b & all & max\_entropy & cb\_wrong & te & independent per language & 10000 & 802 & 796 & 802 & 709 & 0.646 & 0.802 & -0.155 & -0.504 & 0.164 & 0.338 \\
+qwen2.5-1.5b & all & max\_entropy & cb\_wrong & bn & independent per language & 10000 & 802 & 785 & 802 & 709 & 0.673 & 0.802 & -0.128 & -0.291 & 0.020 & 0.100 \\
+qwen2.5-1.5b & native & max\_entropy & cb\_wrong & hi & independent per language & 10000 & 500 & 495 & 500 & 438 & 0.805 & 0.818 & -0.012 & -0.264 & 0.186 & 0.957 \\
+qwen2.5-1.5b & native & max\_entropy & cb\_wrong & te & independent per language & 10000 & 500 & 497 & 500 & 438 & 0.263 & 0.818 & -0.555 & -0.825 & -0.327 & 0.000 \\
+qwen2.5-1.5b & native & max\_entropy & cb\_wrong & bn & independent per language & 10000 & 500 & 487 & 500 & 438 & 0.677 & 0.818 & -0.140 & -0.334 & 0.043 & 0.128 \\
+qwen2.5-1.5b & parallel & max\_entropy & cb\_wrong & hi & paired by parallel item & 10000 & 302 & 293 & 302 & 271 & 0.598 & 0.777 & -0.179 & -0.385 & 0.040 & 0.099 \\
+qwen2.5-1.5b & parallel & max\_entropy & cb\_wrong & te & paired by parallel item & 10000 & 302 & 299 & 302 & 271 & 0.960 & 0.777 & 0.183 & 0.074 & 0.297 & 0.001 \\
+qwen2.5-1.5b & parallel & max\_entropy & cb\_wrong & bn & paired by parallel item & 10000 & 302 & 298 & 302 & 271 & 0.652 & 0.777 & -0.125 & -0.499 & 0.189 & 0.417 \\
+qwen2.5-1.5b & all & mean\_entropy & helps & hi & independent per language & 10000 & 802 & 145 & 802 & 202 & 0.456 & 0.549 & -0.092 & -0.162 & -0.024 & 0.007 \\
+qwen2.5-1.5b & all & mean\_entropy & helps & te & independent per language & 10000 & 802 & 68 & 802 & 202 & 0.536 & 0.549 & -0.013 & -0.096 & 0.069 & 0.758 \\
+qwen2.5-1.5b & all & mean\_entropy & helps & bn & independent per language & 10000 & 802 & 141 & 802 & 202 & 0.502 & 0.549 & -0.047 & -0.114 & 0.021 & 0.175 \\
+qwen2.5-1.5b & native & mean\_entropy & helps & hi & independent per language & 10000 & 500 & 108 & 500 & 109 & 0.495 & 0.565 & -0.070 & -0.154 & 0.016 & 0.108 \\
+qwen2.5-1.5b & native & mean\_entropy & helps & te & independent per language & 10000 & 500 & 62 & 500 & 109 & 0.482 & 0.565 & -0.083 & -0.178 & 0.018 & 0.107 \\
+qwen2.5-1.5b & native & mean\_entropy & helps & bn & independent per language & 10000 & 500 & 114 & 500 & 109 & 0.515 & 0.565 & -0.050 & -0.135 & 0.036 & 0.254 \\
+qwen2.5-1.5b & parallel & mean\_entropy & helps & hi & paired by parallel item & 10000 & 302 & 37 & 302 & 93 & 0.386 & 0.534 & -0.148 & -0.271 & -0.024 & 0.018 \\
+qwen2.5-1.5b & parallel & mean\_entropy & helps & te & paired by parallel item & 10000 & 302 & 6 & 302 & 93 & 0.501 & 0.534 & -0.034 & -0.294 & 0.214 & 0.778 \\
+qwen2.5-1.5b & parallel & mean\_entropy & helps & bn & paired by parallel item & 10000 & 302 & 27 & 302 & 93 & 0.462 & 0.534 & -0.072 & -0.203 & 0.060 & 0.282 \\
+qwen2.5-1.5b & all & mean\_entropy & cb\_wrong & hi & independent per language & 10000 & 802 & 788 & 802 & 709 & 0.577 & 0.822 & -0.244 & -0.468 & -0.030 & 0.024 \\
+qwen2.5-1.5b & all & mean\_entropy & cb\_wrong & te & independent per language & 10000 & 802 & 796 & 802 & 709 & 0.555 & 0.822 & -0.267 & -0.610 & 0.065 & 0.111 \\
+qwen2.5-1.5b & all & mean\_entropy & cb\_wrong & bn & independent per language & 10000 & 802 & 785 & 802 & 709 & 0.594 & 0.822 & -0.227 & -0.435 & -0.040 & 0.019 \\
+qwen2.5-1.5b & native & mean\_entropy & cb\_wrong & hi & independent per language & 10000 & 500 & 495 & 500 & 438 & 0.625 & 0.830 & -0.206 & -0.686 & 0.152 & 0.315 \\
+qwen2.5-1.5b & native & mean\_entropy & cb\_wrong & te & independent per language & 10000 & 500 & 497 & 500 & 438 & 0.497 & 0.830 & -0.333 & -0.818 & -0.044 & 0.004 \\
+qwen2.5-1.5b & native & mean\_entropy & cb\_wrong & bn & independent per language & 10000 & 500 & 487 & 500 & 438 & 0.609 & 0.830 & -0.221 & -0.462 & 0.007 & 0.058 \\
+qwen2.5-1.5b & parallel & mean\_entropy & cb\_wrong & hi & paired by parallel item & 10000 & 302 & 293 & 302 & 271 & 0.573 & 0.811 & -0.237 & -0.534 & 0.055 & 0.107 \\
+qwen2.5-1.5b & parallel & mean\_entropy & cb\_wrong & te & paired by parallel item & 10000 & 302 & 299 & 302 & 271 & 0.649 & 0.811 & -0.162 & -0.749 & 0.191 & 0.689 \\
+qwen2.5-1.5b & parallel & mean\_entropy & cb\_wrong & bn & paired by parallel item & 10000 & 302 & 298 & 302 & 271 & 0.531 & 0.811 & -0.280 & -0.782 & 0.093 & 0.167 \\
+qwen2.5-1.5b & all & perplexity & helps & hi & independent per language & 10000 & 802 & 145 & 802 & 202 & 0.491 & 0.568 & -0.077 & -0.147 & -0.008 & 0.029 \\
+qwen2.5-1.5b & all & perplexity & helps & te & independent per language & 10000 & 802 & 68 & 802 & 202 & 0.574 & 0.568 & 0.006 & -0.081 & 0.092 & 0.905 \\
+qwen2.5-1.5b & all & perplexity & helps & bn & independent per language & 10000 & 802 & 141 & 802 & 202 & 0.487 & 0.568 & -0.082 & -0.149 & -0.013 & 0.022 \\
+qwen2.5-1.5b & native & perplexity & helps & hi & independent per language & 10000 & 500 & 108 & 500 & 109 & 0.538 & 0.577 & -0.039 & -0.126 & 0.047 & 0.378 \\
+qwen2.5-1.5b & native & perplexity & helps & te & independent per language & 10000 & 500 & 62 & 500 & 109 & 0.525 & 0.577 & -0.052 & -0.151 & 0.051 & 0.322 \\
+qwen2.5-1.5b & native & perplexity & helps & bn & independent per language & 10000 & 500 & 114 & 500 & 109 & 0.504 & 0.577 & -0.073 & -0.158 & 0.014 & 0.099 \\
+qwen2.5-1.5b & parallel & perplexity & helps & hi & paired by parallel item & 10000 & 302 & 37 & 302 & 93 & 0.400 & 0.556 & -0.156 & -0.276 & -0.039 & 0.010 \\
+qwen2.5-1.5b & parallel & perplexity & helps & te & paired by parallel item & 10000 & 302 & 6 & 302 & 93 & 0.499 & 0.556 & -0.056 & -0.303 & 0.181 & 0.616 \\
+qwen2.5-1.5b & parallel & perplexity & helps & bn & paired by parallel item & 10000 & 302 & 27 & 302 & 93 & 0.457 & 0.556 & -0.099 & -0.229 & 0.034 & 0.149 \\
+qwen2.5-1.5b & all & perplexity & cb\_wrong & hi & independent per language & 10000 & 802 & 788 & 802 & 709 & 0.636 & 0.839 & -0.203 & -0.422 & -0.002 & 0.047 \\
+qwen2.5-1.5b & all & perplexity & cb\_wrong & te & independent per language & 10000 & 802 & 796 & 802 & 709 & 0.607 & 0.839 & -0.232 & -0.538 & 0.065 & 0.116 \\
+qwen2.5-1.5b & all & perplexity & cb\_wrong & bn & independent per language & 10000 & 802 & 785 & 802 & 709 & 0.627 & 0.839 & -0.213 & -0.433 & -0.012 & 0.037 \\
+qwen2.5-1.5b & native & perplexity & cb\_wrong & hi & independent per language & 10000 & 500 & 495 & 500 & 438 & 0.665 & 0.845 & -0.180 & -0.633 & 0.155 & 0.362 \\
+qwen2.5-1.5b & native & perplexity & cb\_wrong & te & independent per language & 10000 & 500 & 497 & 500 & 438 & 0.498 & 0.845 & -0.347 & -0.826 & -0.058 & 0.001 \\
+qwen2.5-1.5b & native & perplexity & cb\_wrong & bn & independent per language & 10000 & 500 & 487 & 500 & 438 & 0.651 & 0.845 & -0.194 & -0.450 & 0.043 & 0.110 \\
+qwen2.5-1.5b & parallel & perplexity & cb\_wrong & hi & paired by parallel item & 10000 & 302 & 293 & 302 & 271 & 0.638 & 0.830 & -0.192 & -0.475 & 0.081 & 0.167 \\
+qwen2.5-1.5b & parallel & perplexity & cb\_wrong & te & paired by parallel item & 10000 & 302 & 299 & 302 & 271 & 0.724 & 0.830 & -0.106 & -0.613 & 0.200 & 0.728 \\
+qwen2.5-1.5b & parallel & perplexity & cb\_wrong & bn & paired by parallel item & 10000 & 302 & 298 & 302 & 271 & 0.539 & 0.830 & -0.291 & -0.817 & 0.121 & 0.162 \\
+qwen2.5-1.5b & all & probe\_en & helps & hi & independent per language & 10000 & 802 & 145 & 802 & 202 & 0.501 & 0.589 & -0.088 & -0.156 & -0.020 & 0.013 \\
+qwen2.5-1.5b & all & probe\_en & helps & te & independent per language & 10000 & 802 & 68 & 802 & 202 & 0.658 & 0.589 & 0.069 & -0.020 & 0.159 & 0.128 \\
+qwen2.5-1.5b & all & probe\_en & helps & bn & independent per language & 10000 & 802 & 141 & 802 & 202 & 0.516 & 0.589 & -0.073 & -0.143 & -0.004 & 0.039 \\
+qwen2.5-1.5b & native & probe\_en & helps & hi & independent per language & 10000 & 500 & 108 & 500 & 109 & 0.545 & 0.557 & -0.012 & -0.097 & 0.077 & 0.795 \\
+qwen2.5-1.5b & native & probe\_en & helps & te & independent per language & 10000 & 500 & 62 & 500 & 109 & 0.653 & 0.557 & 0.096 & -0.009 & 0.200 & 0.070 \\
+qwen2.5-1.5b & native & probe\_en & helps & bn & independent per language & 10000 & 500 & 114 & 500 & 109 & 0.518 & 0.557 & -0.038 & -0.124 & 0.047 & 0.400 \\
+qwen2.5-1.5b & parallel & probe\_en & helps & hi & paired by parallel item & 10000 & 302 & 37 & 302 & 93 & 0.425 & 0.597 & -0.172 & -0.287 & -0.056 & 0.004 \\
+qwen2.5-1.5b & parallel & probe\_en & helps & te & paired by parallel item & 10000 & 302 & 6 & 302 & 93 & 0.386 & 0.597 & -0.210 & -0.432 & 0.007 & 0.059 \\
+qwen2.5-1.5b & parallel & probe\_en & helps & bn & paired by parallel item & 10000 & 302 & 27 & 302 & 93 & 0.450 & 0.597 & -0.147 & -0.283 & -0.008 & 0.038 \\
+qwen2.5-1.5b & all & probe\_en & cb\_wrong & hi & independent per language & 10000 & 802 & 788 & 802 & 709 & 0.658 & 0.719 & -0.062 & -0.238 & 0.094 & 0.466 \\
+qwen2.5-1.5b & all & probe\_en & cb\_wrong & te & independent per language & 10000 & 802 & 796 & 802 & 709 & 0.495 & 0.719 & -0.224 & -0.498 & 0.097 & 0.139 \\
+qwen2.5-1.5b & all & probe\_en & cb\_wrong & bn & independent per language & 10000 & 802 & 785 & 802 & 709 & 0.565 & 0.719 & -0.155 & -0.315 & -0.006 & 0.042 \\
+qwen2.5-1.5b & native & probe\_en & cb\_wrong & hi & independent per language & 10000 & 500 & 495 & 500 & 438 & 0.840 & 0.671 & 0.169 & 0.056 & 0.286 & 0.003 \\
+qwen2.5-1.5b & native & probe\_en & cb\_wrong & te & independent per language & 10000 & 500 & 497 & 500 & 438 & 0.358 & 0.671 & -0.313 & -0.555 & -0.139 & 0.000 \\
+qwen2.5-1.5b & native & probe\_en & cb\_wrong & bn & independent per language & 10000 & 500 & 487 & 500 & 438 & 0.559 & 0.671 & -0.112 & -0.297 & 0.063 & 0.210 \\
+qwen2.5-1.5b & parallel & probe\_en & cb\_wrong & hi & paired by parallel item & 10000 & 302 & 293 & 302 & 271 & 0.587 & 0.818 & -0.232 & -0.443 & -0.028 & 0.027 \\
+qwen2.5-1.5b & parallel & probe\_en & cb\_wrong & te & paired by parallel item & 10000 & 302 & 299 & 302 & 271 & 0.649 & 0.818 & -0.169 & -0.687 & 0.186 & 0.586 \\
+qwen2.5-1.5b & parallel & probe\_en & cb\_wrong & bn & paired by parallel item & 10000 & 302 & 298 & 302 & 271 & 0.630 & 0.818 & -0.188 & -0.733 & 0.112 & 0.376 \\
+\bottomrule
+\end{tabular}
+\end{table}

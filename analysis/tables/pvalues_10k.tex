@@ -1,0 +1,729 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Bootstrap p-values with 1,000 and 10,000 resamples}
+\label{tab:pvalues_10k}
+\begin{tabular}{llrrrrrrrrrrr}
+\toprule
+model & test & lang & alpha & a & b & estimate & lo\_10k & hi\_10k & p\_1k & p\_10k & n\_boot\_10k & sig\_changes\_at\_05 \\
+\midrule
+qwen2.5-7b & paired\_tests (acc diff) & en & 0.100 & en\_gate+lang\_thr & en\_only & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & en & 0.100 & full\_lang & en\_only & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & en & 0.100 & full\_lang & en\_gate+lang\_thr & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & en & 0.100 & pooled+mondrian & pooled+global & 0.007 & 0.000 & 0.020 & 0.736 & 0.730 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & en & 0.100 & twopart\_lang & full\_lang & 0.000 & -0.020 & 0.020 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & en & 0.100 & twopart\_lang & lang\_thr:max\_entropy & -0.013 & -0.040 & 0.013 & 0.468 & 0.470 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & en & 0.100 & twopart\_lang\_top5 & full\_lang & 0.007 & -0.026 & 0.040 & 0.910 & 0.865 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & hi & 0.100 & en\_gate+lang\_thr & en\_only & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & hi & 0.100 & full\_lang & en\_only & -0.033 & -0.066 & 0.000 & 0.084 & 0.068 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & hi & 0.100 & full\_lang & en\_gate+lang\_thr & -0.033 & -0.066 & 0.000 & 0.084 & 0.068 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & hi & 0.100 & pooled+mondrian & pooled+global & -0.007 & -0.020 & 0.000 & 0.716 & 0.726 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & hi & 0.100 & twopart\_lang & full\_lang & 0.013 & -0.026 & 0.053 & 0.648 & 0.645 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & hi & 0.100 & twopart\_lang & lang\_thr:max\_entropy & -0.026 & -0.066 & 0.007 & 0.200 & 0.199 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & hi & 0.100 & twopart\_lang\_top5 & full\_lang & 0.020 & -0.020 & 0.060 & 0.424 & 0.404 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & te & 0.100 & en\_gate+lang\_thr & en\_only & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & te & 0.100 & full\_lang & en\_only & 0.000 & -0.020 & 0.020 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & te & 0.100 & full\_lang & en\_gate+lang\_thr & 0.000 & -0.020 & 0.020 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & te & 0.100 & pooled+mondrian & pooled+global & 0.026 & -0.007 & 0.066 & 0.220 & 0.203 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & te & 0.100 & twopart\_lang & full\_lang & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & te & 0.100 & twopart\_lang & lang\_thr:max\_entropy & 0.020 & -0.020 & 0.060 & 0.430 & 0.400 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & te & 0.100 & twopart\_lang\_top5 & full\_lang & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & bn & 0.100 & en\_gate+lang\_thr & en\_only & -0.026 & -0.060 & 0.000 & 0.146 & 0.124 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & bn & 0.100 & full\_lang & en\_only & -0.020 & -0.053 & 0.007 & 0.232 & 0.246 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & bn & 0.100 & full\_lang & en\_gate+lang\_thr & 0.007 & -0.020 & 0.040 & 0.830 & 0.830 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & bn & 0.100 & pooled+mondrian & pooled+global & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & bn & 0.100 & twopart\_lang & full\_lang & 0.020 & 0.000 & 0.046 & 0.100 & 0.100 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & bn & 0.100 & twopart\_lang & lang\_thr:max\_entropy & 0.013 & -0.020 & 0.046 & 0.502 & 0.550 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & bn & 0.100 & twopart\_lang\_top5 & full\_lang & -0.026 & -0.060 & 0.000 & 0.114 & 0.129 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & en & 0.200 & en\_gate+lang\_thr & en\_only & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & en & 0.200 & full\_lang & en\_only & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & en & 0.200 & full\_lang & en\_gate+lang\_thr & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & en & 0.200 & pooled+mondrian & pooled+global & -0.013 & -0.033 & 0.000 & 0.296 & 0.263 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & en & 0.200 & twopart\_lang & full\_lang & 0.020 & -0.013 & 0.053 & 0.322 & 0.345 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & en & 0.200 & twopart\_lang & lang\_thr:max\_entropy & -0.033 & -0.066 & 0.000 & 0.092 & 0.067 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & en & 0.200 & twopart\_lang\_top5 & full\_lang & 0.013 & -0.026 & 0.060 & 0.648 & 0.638 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & hi & 0.200 & en\_gate+lang\_thr & en\_only & 0.066 & 0.026 & 0.113 & 0.002 & 0.002 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & hi & 0.200 & full\_lang & en\_only & 0.060 & -0.007 & 0.126 & 0.086 & 0.085 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & hi & 0.200 & full\_lang & en\_gate+lang\_thr & -0.007 & -0.060 & 0.046 & 0.916 & 0.916 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & hi & 0.200 & pooled+mondrian & pooled+global & -0.020 & -0.053 & 0.007 & 0.224 & 0.234 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & hi & 0.200 & twopart\_lang & full\_lang & -0.013 & -0.060 & 0.033 & 0.660 & 0.655 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & hi & 0.200 & twopart\_lang & lang\_thr:max\_entropy & -0.079 & -0.132 & -0.033 & 0.002 & 0.001 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & hi & 0.200 & twopart\_lang\_top5 & full\_lang & 0.033 & -0.007 & 0.073 & 0.128 & 0.116 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & te & 0.200 & en\_gate+lang\_thr & en\_only & 0.000 & -0.026 & 0.026 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & te & 0.200 & full\_lang & en\_only & 0.000 & -0.026 & 0.026 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & te & 0.200 & full\_lang & en\_gate+lang\_thr & 0.000 & -0.020 & 0.020 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & te & 0.200 & pooled+mondrian & pooled+global & 0.066 & 0.026 & 0.113 & 0.000 & 0.002 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & te & 0.200 & twopart\_lang & full\_lang & 0.000 & -0.020 & 0.020 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & te & 0.200 & twopart\_lang & lang\_thr:max\_entropy & 0.020 & -0.020 & 0.060 & 0.416 & 0.405 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & te & 0.200 & twopart\_lang\_top5 & full\_lang & -0.026 & -0.060 & 0.000 & 0.138 & 0.124 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & bn & 0.200 & en\_gate+lang\_thr & en\_only & 0.000 & -0.020 & 0.020 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & bn & 0.200 & full\_lang & en\_only & 0.026 & -0.020 & 0.073 & 0.300 & 0.315 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & bn & 0.200 & full\_lang & en\_gate+lang\_thr & 0.026 & -0.013 & 0.066 & 0.232 & 0.264 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & bn & 0.200 & pooled+mondrian & pooled+global & -0.013 & -0.040 & 0.013 & 0.456 & 0.438 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & bn & 0.200 & twopart\_lang & full\_lang & 0.007 & -0.026 & 0.040 & 0.838 & 0.849 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & bn & 0.200 & twopart\_lang & lang\_thr:max\_entropy & -0.020 & -0.066 & 0.020 & 0.458 & 0.447 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & bn & 0.200 & twopart\_lang\_top5 & full\_lang & -0.046 & -0.093 & 0.000 & 0.072 & 0.081 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & en & 0.300 & en\_gate+lang\_thr & en\_only & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & en & 0.300 & full\_lang & en\_only & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & en & 0.300 & full\_lang & en\_gate+lang\_thr & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & en & 0.300 & pooled+mondrian & pooled+global & -0.007 & -0.033 & 0.013 & 0.768 & 0.798 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & en & 0.300 & twopart\_lang & full\_lang & 0.033 & -0.007 & 0.073 & 0.128 & 0.117 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & en & 0.300 & twopart\_lang & lang\_thr:max\_entropy & -0.066 & -0.113 & -0.026 & 0.002 & 0.001 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & en & 0.300 & twopart\_lang\_top5 & full\_lang & 0.040 & -0.007 & 0.086 & 0.130 & 0.130 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & hi & 0.300 & en\_gate+lang\_thr & en\_only & 0.099 & 0.053 & 0.152 & 0.000 & 0.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & hi & 0.300 & full\_lang & en\_only & 0.099 & 0.033 & 0.166 & 0.000 & 0.003 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & hi & 0.300 & full\_lang & en\_gate+lang\_thr & 0.000 & -0.053 & 0.053 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & hi & 0.300 & pooled+mondrian & pooled+global & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & hi & 0.300 & twopart\_lang & full\_lang & 0.000 & -0.040 & 0.033 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & hi & 0.300 & twopart\_lang & lang\_thr:max\_entropy & -0.099 & -0.159 & -0.046 & 0.000 & 0.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & hi & 0.300 & twopart\_lang\_top5 & full\_lang & 0.086 & 0.046 & 0.132 & 0.000 & 0.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & te & 0.300 & en\_gate+lang\_thr & en\_only & 0.020 & 0.000 & 0.046 & 0.088 & 0.092 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & te & 0.300 & full\_lang & en\_only & 0.033 & -0.007 & 0.073 & 0.098 & 0.119 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & te & 0.300 & full\_lang & en\_gate+lang\_thr & 0.013 & -0.020 & 0.053 & 0.538 & 0.604 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & te & 0.300 & pooled+mondrian & pooled+global & 0.040 & 0.007 & 0.079 & 0.032 & 0.039 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & te & 0.300 & twopart\_lang & full\_lang & 0.000 & -0.020 & 0.020 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & te & 0.300 & twopart\_lang & lang\_thr:max\_entropy & 0.026 & -0.020 & 0.073 & 0.314 & 0.297 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & te & 0.300 & twopart\_lang\_top5 & full\_lang & -0.020 & -0.053 & 0.013 & 0.360 & 0.348 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & bn & 0.300 & en\_gate+lang\_thr & en\_only & 0.007 & -0.013 & 0.026 & 0.800 & 0.792 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & bn & 0.300 & full\_lang & en\_only & 0.033 & -0.013 & 0.086 & 0.228 & 0.237 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & bn & 0.300 & full\_lang & en\_gate+lang\_thr & 0.026 & -0.020 & 0.079 & 0.344 & 0.352 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & bn & 0.300 & pooled+mondrian & pooled+global & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & bn & 0.300 & twopart\_lang & full\_lang & -0.013 & -0.053 & 0.020 & 0.592 & 0.596 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & bn & 0.300 & twopart\_lang & lang\_thr:max\_entropy & -0.026 & -0.073 & 0.020 & 0.362 & 0.348 & 10000 & False \\
+qwen2.5-7b & paired\_tests (acc diff) & bn & 0.300 & twopart\_lang\_top5 & full\_lang & -0.046 & -0.093 & 0.000 & 0.052 & 0.055 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & en & -- & gate\_lang & max\_entropy & -0.024 & -0.050 & 0.002 & 0.088 & 0.074 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & en & -- & gate\_en & max\_entropy & -0.024 & -0.050 & 0.002 & 0.066 & 0.072 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & en & -- & gate\_lang & gate\_en & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & en & -- & gate\_pooled & gate\_en & -0.010 & -0.027 & 0.006 & 0.220 & 0.212 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & en & -- & probe\_en & max\_entropy & -0.022 & -0.050 & 0.005 & 0.108 & 0.117 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & en & -- & gate\_lang & gate\_lang\_no\_bm25 & -0.003 & -0.017 & 0.013 & 0.870 & 0.835 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & en & -- & gate\_lang & gate\_lang\_no\_question & -0.010 & -0.032 & 0.010 & 0.308 & 0.348 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & en & -- & gate\_lang & gate\_lang\_no\_bm25+question & -0.020 & -0.043 & 0.003 & 0.068 & 0.089 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & en & -- & twopart\_lang & gate\_lang & 0.009 & -0.007 & 0.026 & 0.266 & 0.269 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & en & -- & twopart\_lang & max\_entropy & -0.015 & -0.041 & 0.013 & 0.360 & 0.349 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & en & -- & twopart\_lang\_top5 & gate\_lang & 0.008 & -0.015 & 0.030 & 0.502 & 0.498 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & hi & -- & gate\_lang & max\_entropy & 0.006 & -0.026 & 0.040 & 0.692 & 0.671 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & hi & -- & gate\_en & max\_entropy & 0.007 & -0.024 & 0.039 & 0.576 & 0.635 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & hi & -- & gate\_lang & gate\_en & -0.001 & -0.029 & 0.028 & 0.968 & 0.959 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & hi & -- & gate\_pooled & gate\_en & 0.015 & -0.002 & 0.030 & 0.088 & 0.102 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & hi & -- & probe\_en & max\_entropy & -0.005 & -0.039 & 0.028 & 0.720 & 0.805 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & hi & -- & gate\_lang & gate\_lang\_no\_xling & 0.002 & -0.004 & 0.007 & 0.540 & 0.540 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & hi & -- & gate\_lang & gate\_lang\_no\_bm25 & 0.015 & -0.005 & 0.038 & 0.152 & 0.145 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & hi & -- & gate\_lang & gate\_lang\_no\_question & -0.001 & -0.007 & 0.007 & 0.984 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & hi & -- & gate\_lang & gate\_lang\_no\_bm25+question & 0.021 & -0.001 & 0.044 & 0.050 & 0.063 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & hi & -- & twopart\_lang & gate\_lang & 0.013 & -0.002 & 0.029 & 0.128 & 0.109 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & hi & -- & twopart\_lang & max\_entropy & 0.019 & -0.009 & 0.048 & 0.168 & 0.174 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & hi & -- & twopart\_lang\_top5 & gate\_lang & 0.015 & -0.008 & 0.037 & 0.180 & 0.212 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & te & -- & gate\_lang & max\_entropy & 0.022 & -0.007 & 0.051 & 0.170 & 0.144 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & te & -- & gate\_en & max\_entropy & 0.023 & -0.004 & 0.050 & 0.118 & 0.110 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & te & -- & gate\_lang & gate\_en & -0.001 & -0.019 & 0.020 & 0.982 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & te & -- & gate\_pooled & gate\_en & 0.003 & -0.010 & 0.018 & 0.544 & 0.598 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & te & -- & probe\_en & max\_entropy & 0.003 & -0.021 & 0.029 & 0.694 & 0.773 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & te & -- & gate\_lang & gate\_lang\_no\_xling & 0.000 & -0.001 & 0.001 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & te & -- & gate\_lang & gate\_lang\_no\_bm25 & 0.014 & -0.007 & 0.036 & 0.208 & 0.205 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & te & -- & gate\_lang & gate\_lang\_no\_question & 0.007 & -0.004 & 0.016 & 0.194 & 0.237 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & te & -- & gate\_lang & gate\_lang\_no\_bm25+question & 0.021 & -0.002 & 0.044 & 0.066 & 0.070 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & te & -- & twopart\_lang & gate\_lang & 0.004 & -0.002 & 0.011 & 0.198 & 0.185 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & te & -- & twopart\_lang & max\_entropy & 0.025 & -0.004 & 0.056 & 0.084 & 0.093 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & te & -- & twopart\_lang\_top5 & gate\_lang & 0.002 & -0.014 & 0.017 & 0.842 & 0.902 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & bn & -- & gate\_lang & max\_entropy & 0.001 & -0.026 & 0.032 & 0.912 & 0.926 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & bn & -- & gate\_en & max\_entropy & -0.005 & -0.027 & 0.019 & 0.710 & 0.698 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & bn & -- & gate\_lang & gate\_en & 0.006 & -0.014 & 0.028 & 0.518 & 0.549 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & bn & -- & gate\_pooled & gate\_en & 0.003 & -0.014 & 0.023 & 0.642 & 0.653 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & bn & -- & probe\_en & max\_entropy & -0.022 & -0.054 & 0.010 & 0.162 & 0.183 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & bn & -- & gate\_lang & gate\_lang\_no\_xling & 0.005 & -0.006 & 0.016 & 0.396 & 0.380 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & bn & -- & gate\_lang & gate\_lang\_no\_bm25 & 0.002 & -0.019 & 0.024 & 0.798 & 0.820 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & bn & -- & gate\_lang & gate\_lang\_no\_question & 0.002 & -0.011 & 0.014 & 0.818 & 0.817 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & bn & -- & gate\_lang & gate\_lang\_no\_bm25+question & 0.006 & -0.018 & 0.033 & 0.560 & 0.574 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & bn & -- & twopart\_lang & gate\_lang & -0.001 & -0.016 & 0.012 & 0.820 & 0.866 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & bn & -- & twopart\_lang & max\_entropy & -0.000 & -0.027 & 0.030 & 0.982 & 0.976 & 10000 & False \\
+qwen2.5-7b & paired\_auc\_tests (budget-AUC diff) & bn & -- & twopart\_lang\_top5 & gate\_lang & -0.012 & -0.031 & 0.006 & 0.220 & 0.213 & 10000 & False \\
+qwen2.5-7b & baseline\_tests (acc diff) & en & 0.200 & dragin & always\_rag & -0.026 & -0.099 & 0.046 & 0.506 & 0.514 & 10000 & False \\
+qwen2.5-7b & baseline\_tests (acc diff) & en & 0.200 & dragin & max\_entropy@matched\_budget & -0.033 & -0.073 & 0.007 & 0.140 & 0.116 & 10000 & False \\
+qwen2.5-7b & baseline\_tests (acc diff) & en & 0.200 & dragin & LAG full\_lang (alpha=0.2) & -0.007 & -0.066 & 0.053 & 0.940 & 0.924 & 10000 & False \\
+qwen2.5-7b & baseline\_tests (acc diff) & en & 0.200 & flare & always\_rag & -0.007 & -0.073 & 0.060 & 0.892 & 0.902 & 10000 & False \\
+qwen2.5-7b & baseline\_tests (acc diff) & en & 0.200 & flare & max\_entropy@matched\_budget & -0.046 & -0.099 & 0.007 & 0.118 & 0.104 & 10000 & False \\
+qwen2.5-7b & baseline\_tests (acc diff) & en & 0.200 & flare & LAG full\_lang (alpha=0.2) & 0.013 & -0.046 & 0.073 & 0.710 & 0.749 & 10000 & False \\
+qwen2.5-7b & baseline\_tests (acc diff) & hi & 0.200 & dragin & always\_rag & -0.086 & -0.146 & -0.026 & 0.010 & 0.006 & 10000 & False \\
+qwen2.5-7b & baseline\_tests (acc diff) & hi & 0.200 & dragin & max\_entropy@matched\_budget & 0.007 & -0.046 & 0.060 & 0.842 & 0.900 & 10000 & False \\
+qwen2.5-7b & baseline\_tests (acc diff) & hi & 0.200 & dragin & LAG full\_lang (alpha=0.2) & -0.026 & -0.093 & 0.040 & 0.542 & 0.491 & 10000 & False \\
+qwen2.5-7b & baseline\_tests (acc diff) & hi & 0.200 & flare & always\_rag & -0.033 & -0.086 & 0.013 & 0.228 & 0.237 & 10000 & False \\
+qwen2.5-7b & baseline\_tests (acc diff) & hi & 0.200 & flare & max\_entropy@matched\_budget & -0.040 & -0.086 & 0.000 & 0.110 & 0.099 & 10000 & False \\
+qwen2.5-7b & baseline\_tests (acc diff) & hi & 0.200 & flare & LAG full\_lang (alpha=0.2) & 0.026 & -0.040 & 0.093 & 0.482 & 0.496 & 10000 & False \\
+qwen2.5-7b & baseline\_tests (acc diff) & te & 0.200 & dragin & always\_rag & -0.053 & -0.113 & 0.007 & 0.094 & 0.112 & 10000 & False \\
+qwen2.5-7b & baseline\_tests (acc diff) & te & 0.200 & dragin & max\_entropy@matched\_budget & -0.007 & -0.060 & 0.046 & 0.824 & 0.901 & 10000 & False \\
+qwen2.5-7b & baseline\_tests (acc diff) & te & 0.200 & dragin & LAG full\_lang (alpha=0.2) & -0.053 & -0.106 & 0.000 & 0.076 & 0.078 & 10000 & False \\
+qwen2.5-7b & baseline\_tests (acc diff) & te & 0.200 & flare & always\_rag & -0.046 & -0.106 & 0.007 & 0.118 & 0.135 & 10000 & False \\
+qwen2.5-7b & baseline\_tests (acc diff) & te & 0.200 & flare & max\_entropy@matched\_budget & -0.053 & -0.099 & -0.007 & 0.018 & 0.031 & 10000 & False \\
+qwen2.5-7b & baseline\_tests (acc diff) & te & 0.200 & flare & LAG full\_lang (alpha=0.2) & -0.046 & -0.099 & 0.000 & 0.070 & 0.086 & 10000 & False \\
+qwen2.5-7b & baseline\_tests (acc diff) & bn & 0.200 & dragin & always\_rag & -0.053 & -0.106 & 0.000 & 0.086 & 0.073 & 10000 & False \\
+qwen2.5-7b & baseline\_tests (acc diff) & bn & 0.200 & dragin & max\_entropy@matched\_budget & -0.020 & -0.060 & 0.020 & 0.390 & 0.389 & 10000 & False \\
+qwen2.5-7b & baseline\_tests (acc diff) & bn & 0.200 & dragin & LAG full\_lang (alpha=0.2) & -0.026 & -0.086 & 0.033 & 0.448 & 0.435 & 10000 & False \\
+qwen2.5-7b & baseline\_tests (acc diff) & bn & 0.200 & flare & always\_rag & 0.007 & -0.046 & 0.060 & 0.854 & 0.892 & 10000 & False \\
+qwen2.5-7b & baseline\_tests (acc diff) & bn & 0.200 & flare & max\_entropy@matched\_budget & 0.007 & -0.040 & 0.053 & 0.876 & 0.883 & 10000 & False \\
+qwen2.5-7b & baseline\_tests (acc diff) & bn & 0.200 & flare & LAG full\_lang (alpha=0.2) & 0.033 & -0.013 & 0.079 & 0.210 & 0.203 & 10000 & False \\
+qwen2.5-7b & adaptive\_rag\_tests (acc diff) & en & 0.200 & adaptive\_rag & always\_rag & -0.013 & -0.053 & 0.026 & 0.586 & 0.594 & 10000 & False \\
+qwen2.5-7b & adaptive\_rag\_tests (acc diff) & en & 0.200 & adaptive\_rag & max\_entropy@matched\_budget & -0.053 & -0.099 & -0.013 & 0.018 & 0.020 & 10000 & False \\
+qwen2.5-7b & adaptive\_rag\_tests (acc diff) & en & 0.200 & adaptive\_rag & LAG full\_lang (alpha=0.2) & 0.007 & -0.046 & 0.060 & 0.872 & 0.898 & 10000 & False \\
+qwen2.5-7b & adaptive\_rag\_tests (acc diff) & en & 0.200 & adaptive\_rag & max\_entropy lang\_thr (alpha=0.2) & -0.046 & -0.093 & 0.000 & 0.068 & 0.064 & 10000 & False \\
+qwen2.5-7b & adaptive\_rag\_tests (acc diff) & hi & 0.200 & adaptive\_rag & always\_rag & -0.079 & -0.132 & -0.033 & 0.000 & 0.000 & 10000 & False \\
+qwen2.5-7b & adaptive\_rag\_tests (acc diff) & hi & 0.200 & adaptive\_rag & max\_entropy@matched\_budget & -0.046 & -0.106 & 0.007 & 0.144 & 0.129 & 10000 & False \\
+qwen2.5-7b & adaptive\_rag\_tests (acc diff) & hi & 0.200 & adaptive\_rag & LAG full\_lang (alpha=0.2) & -0.020 & -0.073 & 0.033 & 0.550 & 0.536 & 10000 & False \\
+qwen2.5-7b & adaptive\_rag\_tests (acc diff) & hi & 0.200 & adaptive\_rag & max\_entropy lang\_thr (alpha=0.2) & -0.086 & -0.139 & -0.040 & 0.000 & 0.000 & 10000 & False \\
+qwen2.5-7b & adaptive\_rag\_tests (acc diff) & te & 0.200 & adaptive\_rag & always\_rag & -0.013 & -0.053 & 0.020 & 0.592 & 0.582 & 10000 & False \\
+qwen2.5-7b & adaptive\_rag\_tests (acc diff) & te & 0.200 & adaptive\_rag & max\_entropy@matched\_budget & 0.000 & -0.040 & 0.033 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-7b & adaptive\_rag\_tests (acc diff) & te & 0.200 & adaptive\_rag & LAG full\_lang (alpha=0.2) & -0.013 & -0.053 & 0.026 & 0.680 & 0.628 & 10000 & False \\
+qwen2.5-7b & adaptive\_rag\_tests (acc diff) & te & 0.200 & adaptive\_rag & max\_entropy lang\_thr (alpha=0.2) & 0.007 & -0.020 & 0.033 & 0.888 & 0.843 & 10000 & False \\
+qwen2.5-7b & adaptive\_rag\_tests (acc diff) & bn & 0.200 & adaptive\_rag & always\_rag & -0.046 & -0.099 & 0.000 & 0.080 & 0.086 & 10000 & False \\
+qwen2.5-7b & adaptive\_rag\_tests (acc diff) & bn & 0.200 & adaptive\_rag & max\_entropy@matched\_budget & -0.046 & -0.093 & -0.007 & 0.026 & 0.038 & 10000 & False \\
+qwen2.5-7b & adaptive\_rag\_tests (acc diff) & bn & 0.200 & adaptive\_rag & LAG full\_lang (alpha=0.2) & -0.020 & -0.073 & 0.040 & 0.562 & 0.566 & 10000 & False \\
+qwen2.5-7b & adaptive\_rag\_tests (acc diff) & bn & 0.200 & adaptive\_rag & max\_entropy lang\_thr (alpha=0.2) & -0.046 & -0.093 & 0.000 & 0.066 & 0.061 & 10000 & False \\
+qwen2.5-7b & adaptive\_rag budget-AUC diff vs max entropy & en & -- & base\_adaptive\_rag & max\_entropy & -0.016 & -0.044 & 0.010 & 0.260 & 0.242 & 10000 & False \\
+qwen2.5-7b & adaptive\_rag budget-AUC diff vs max entropy & hi & -- & base\_adaptive\_rag & max\_entropy & -0.023 & -0.058 & 0.011 & 0.168 & 0.200 & 10000 & False \\
+qwen2.5-7b & adaptive\_rag budget-AUC diff vs max entropy & te & -- & base\_adaptive\_rag & max\_entropy & -0.001 & -0.024 & 0.022 & 0.980 & 0.938 & 10000 & False \\
+qwen2.5-7b & adaptive\_rag budget-AUC diff vs max entropy & bn & -- & base\_adaptive\_rag & max\_entropy & -0.018 & -0.046 & 0.010 & 0.178 & 0.197 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / all & hi & -- & max\_entropy & en & -0.102 & -0.163 & -0.040 & 0.000 & 0.002 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / all & te & -- & max\_entropy & en & -0.138 & -0.200 & -0.075 & 0.000 & 0.000 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / all & bn & -- & max\_entropy & en & -0.043 & -0.104 & 0.018 & 0.172 & 0.172 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / native & hi & -- & max\_entropy & en & -0.091 & -0.168 & -0.011 & 0.016 & 0.024 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / native & te & -- & max\_entropy & en & -0.141 & -0.220 & -0.059 & 0.000 & 0.001 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / native & bn & -- & max\_entropy & en & 0.009 & -0.068 & 0.087 & 0.810 & 0.819 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / parallel & hi & -- & max\_entropy & en & -0.098 & -0.210 & 0.017 & 0.094 & 0.097 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / parallel & te & -- & max\_entropy & en & -0.102 & -0.271 & 0.069 & 0.238 & 0.234 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / parallel & bn & -- & max\_entropy & en & -0.163 & -0.278 & -0.050 & 0.006 & 0.008 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / all & hi & -- & max\_entropy & en & -0.059 & -0.143 & 0.022 & 0.144 & 0.160 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / all & te & -- & max\_entropy & en & -0.070 & -0.194 & 0.045 & 0.236 & 0.253 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / all & bn & -- & max\_entropy & en & -0.123 & -0.206 & -0.042 & 0.002 & 0.004 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / native & hi & -- & max\_entropy & en & -0.037 & -0.147 & 0.070 & 0.538 & 0.525 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / native & te & -- & max\_entropy & en & 0.029 & -0.142 & 0.177 & 0.680 & 0.693 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / native & bn & -- & max\_entropy & en & -0.098 & -0.206 & 0.010 & 0.080 & 0.076 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & hi & -- & max\_entropy & en & -0.095 & -0.231 & 0.034 & 0.160 & 0.154 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & te & -- & max\_entropy & en & -0.168 & -0.334 & -0.010 & 0.042 & 0.038 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & bn & -- & max\_entropy & en & -0.168 & -0.305 & -0.041 & 0.008 & 0.009 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / all & hi & -- & mean\_entropy & en & -0.149 & -0.211 & -0.088 & 0.000 & 0.000 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / all & te & -- & mean\_entropy & en & -0.111 & -0.173 & -0.047 & 0.000 & 0.001 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / all & bn & -- & mean\_entropy & en & -0.049 & -0.110 & 0.013 & 0.104 & 0.112 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / native & hi & -- & mean\_entropy & en & -0.110 & -0.188 & -0.032 & 0.006 & 0.005 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / native & te & -- & mean\_entropy & en & -0.120 & -0.202 & -0.038 & 0.000 & 0.004 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / native & bn & -- & mean\_entropy & en & 0.023 & -0.055 & 0.102 & 0.574 & 0.541 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / parallel & hi & -- & mean\_entropy & en & -0.186 & -0.302 & -0.067 & 0.000 & 0.002 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / parallel & te & -- & mean\_entropy & en & -0.208 & -0.358 & -0.052 & 0.010 & 0.011 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / parallel & bn & -- & mean\_entropy & en & -0.191 & -0.301 & -0.084 & 0.002 & 0.001 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / all & hi & -- & mean\_entropy & en & -0.054 & -0.135 & 0.027 & 0.216 & 0.197 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / all & te & -- & mean\_entropy & en & -0.089 & -0.214 & 0.030 & 0.142 & 0.147 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / all & bn & -- & mean\_entropy & en & -0.108 & -0.187 & -0.032 & 0.010 & 0.005 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / native & hi & -- & mean\_entropy & en & -0.043 & -0.163 & 0.072 & 0.494 & 0.490 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / native & te & -- & mean\_entropy & en & 0.047 & -0.117 & 0.187 & 0.550 & 0.529 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / native & bn & -- & mean\_entropy & en & -0.075 & -0.174 & 0.023 & 0.134 & 0.135 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & hi & -- & mean\_entropy & en & -0.072 & -0.190 & 0.037 & 0.222 & 0.209 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & te & -- & mean\_entropy & en & -0.231 & -0.406 & -0.061 & 0.010 & 0.006 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & bn & -- & mean\_entropy & en & -0.164 & -0.291 & -0.047 & 0.006 & 0.005 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / all & hi & -- & perplexity & en & -0.149 & -0.210 & -0.088 & 0.000 & 0.000 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / all & te & -- & perplexity & en & -0.092 & -0.157 & -0.027 & 0.008 & 0.004 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / all & bn & -- & perplexity & en & -0.054 & -0.115 & 0.008 & 0.076 & 0.087 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / native & hi & -- & perplexity & en & -0.100 & -0.177 & -0.021 & 0.012 & 0.015 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / native & te & -- & perplexity & en & -0.105 & -0.187 & -0.022 & 0.004 & 0.013 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / native & bn & -- & perplexity & en & 0.030 & -0.049 & 0.108 & 0.432 & 0.434 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / parallel & hi & -- & perplexity & en & -0.206 & -0.317 & -0.090 & 0.000 & 0.001 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / parallel & te & -- & perplexity & en & -0.227 & -0.370 & -0.074 & 0.006 & 0.006 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / parallel & bn & -- & perplexity & en & -0.207 & -0.317 & -0.098 & 0.000 & 0.001 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / all & hi & -- & perplexity & en & -0.023 & -0.103 & 0.057 & 0.592 & 0.593 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / all & te & -- & perplexity & en & -0.061 & -0.181 & 0.053 & 0.296 & 0.304 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / all & bn & -- & perplexity & en & -0.067 & -0.142 & 0.006 & 0.100 & 0.074 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / native & hi & -- & perplexity & en & -0.012 & -0.133 & 0.103 & 0.858 & 0.866 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / native & te & -- & perplexity & en & 0.085 & -0.075 & 0.216 & 0.262 & 0.271 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / native & bn & -- & perplexity & en & -0.026 & -0.123 & 0.068 & 0.658 & 0.617 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & hi & -- & perplexity & en & -0.045 & -0.155 & 0.061 & 0.406 & 0.411 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & te & -- & perplexity & en & -0.245 & -0.426 & -0.067 & 0.006 & 0.005 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & bn & -- & perplexity & en & -0.128 & -0.244 & -0.021 & 0.012 & 0.018 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / all & hi & -- & probe\_en & en & -0.092 & -0.155 & -0.028 & 0.008 & 0.004 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / all & te & -- & probe\_en & en & -0.060 & -0.127 & 0.007 & 0.062 & 0.074 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / all & bn & -- & probe\_en & en & -0.089 & -0.155 & -0.023 & 0.006 & 0.006 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / native & hi & -- & probe\_en & en & -0.051 & -0.128 & 0.027 & 0.214 & 0.212 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / native & te & -- & probe\_en & en & -0.073 & -0.154 & 0.011 & 0.094 & 0.088 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / native & bn & -- & probe\_en & en & -0.035 & -0.115 & 0.047 & 0.402 & 0.396 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / parallel & hi & -- & probe\_en & en & -0.137 & -0.249 & -0.023 & 0.004 & 0.019 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / parallel & te & -- & probe\_en & en & -0.145 & -0.290 & 0.001 & 0.054 & 0.051 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) helps / parallel & bn & -- & probe\_en & en & -0.100 & -0.226 & 0.029 & 0.130 & 0.138 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / all & hi & -- & probe\_en & en & -0.034 & -0.123 & 0.051 & 0.432 & 0.437 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / all & te & -- & probe\_en & en & 0.113 & 0.028 & 0.195 & 0.010 & 0.010 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / all & bn & -- & probe\_en & en & -0.021 & -0.090 & 0.047 & 0.554 & 0.537 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / native & hi & -- & probe\_en & en & -0.005 & -0.127 & 0.112 & 0.944 & 0.956 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / native & te & -- & probe\_en & en & 0.199 & 0.110 & 0.284 & 0.000 & 0.000 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / native & bn & -- & probe\_en & en & -0.039 & -0.130 & 0.052 & 0.358 & 0.412 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & hi & -- & probe\_en & en & -0.093 & -0.197 & 0.008 & 0.056 & 0.070 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & te & -- & probe\_en & en & -0.009 & -0.150 & 0.119 & 0.924 & 0.922 & 10000 & False \\
+qwen2.5-7b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & bn & -- & probe\_en & en & -0.004 & -0.097 & 0.086 & 0.942 & 0.957 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & en & 0.100 & en\_gate+lang\_thr & en\_only & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & en & 0.100 & full\_lang & en\_only & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & en & 0.100 & full\_lang & en\_gate+lang\_thr & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & en & 0.100 & pooled+mondrian & pooled+global & -0.007 & -0.033 & 0.013 & 0.796 & 0.788 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & en & 0.100 & twopart\_lang & full\_lang & 0.000 & -0.020 & 0.020 & 1.000 & 1.000 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & en & 0.100 & twopart\_lang & lang\_thr:max\_entropy & -0.013 & -0.046 & 0.020 & 0.552 & 0.536 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & en & 0.100 & twopart\_lang\_top5 & full\_lang & 0.000 & -0.020 & 0.020 & 1.000 & 1.000 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & hi & 0.100 & en\_gate+lang\_thr & en\_only & 0.007 & 0.000 & 0.020 & 0.778 & 0.745 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & hi & 0.100 & full\_lang & en\_only & -0.013 & -0.040 & 0.013 & 0.470 & 0.460 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & hi & 0.100 & full\_lang & en\_gate+lang\_thr & -0.020 & -0.053 & 0.007 & 0.252 & 0.248 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & hi & 0.100 & pooled+mondrian & pooled+global & 0.013 & -0.013 & 0.040 & 0.452 & 0.450 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & hi & 0.100 & twopart\_lang & full\_lang & 0.013 & 0.000 & 0.033 & 0.302 & 0.267 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & hi & 0.100 & twopart\_lang & lang\_thr:max\_entropy & 0.013 & -0.013 & 0.040 & 0.436 & 0.451 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & hi & 0.100 & twopart\_lang\_top5 & full\_lang & 0.007 & 0.000 & 0.020 & 0.730 & 0.723 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & te & 0.100 & en\_gate+lang\_thr & en\_only & 0.013 & 0.000 & 0.033 & 0.288 & 0.272 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & te & 0.100 & full\_lang & en\_only & 0.000 & -0.020 & 0.020 & 1.000 & 1.000 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & te & 0.100 & full\_lang & en\_gate+lang\_thr & -0.013 & -0.040 & 0.013 & 0.458 & 0.441 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & te & 0.100 & pooled+mondrian & pooled+global & -0.007 & -0.033 & 0.020 & 0.850 & 0.827 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & te & 0.100 & twopart\_lang & full\_lang & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & te & 0.100 & twopart\_lang & lang\_thr:max\_entropy & -0.007 & -0.040 & 0.026 & 0.858 & 0.853 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & te & 0.100 & twopart\_lang\_top5 & full\_lang & 0.020 & 0.000 & 0.046 & 0.104 & 0.096 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & bn & 0.100 & en\_gate+lang\_thr & en\_only & 0.007 & 0.000 & 0.020 & 0.770 & 0.729 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & bn & 0.100 & full\_lang & en\_only & 0.020 & -0.007 & 0.053 & 0.220 & 0.234 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & bn & 0.100 & full\_lang & en\_gate+lang\_thr & 0.013 & -0.013 & 0.040 & 0.430 & 0.440 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & bn & 0.100 & pooled+mondrian & pooled+global & 0.007 & 0.000 & 0.020 & 0.718 & 0.740 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & bn & 0.100 & twopart\_lang & full\_lang & -0.007 & -0.033 & 0.013 & 0.758 & 0.768 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & bn & 0.100 & twopart\_lang & lang\_thr:max\_entropy & -0.007 & -0.040 & 0.020 & 0.830 & 0.828 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & bn & 0.100 & twopart\_lang\_top5 & full\_lang & -0.020 & -0.046 & 0.000 & 0.102 & 0.095 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & en & 0.200 & en\_gate+lang\_thr & en\_only & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & en & 0.200 & full\_lang & en\_only & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & en & 0.200 & full\_lang & en\_gate+lang\_thr & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & en & 0.200 & pooled+mondrian & pooled+global & 0.007 & -0.033 & 0.046 & 0.846 & 0.863 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & en & 0.200 & twopart\_lang & full\_lang & -0.007 & -0.040 & 0.026 & 0.874 & 0.878 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & en & 0.200 & twopart\_lang & lang\_thr:max\_entropy & -0.020 & -0.060 & 0.020 & 0.400 & 0.408 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & en & 0.200 & twopart\_lang\_top5 & full\_lang & 0.007 & -0.040 & 0.046 & 0.882 & 0.863 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & hi & 0.200 & en\_gate+lang\_thr & en\_only & 0.020 & -0.007 & 0.046 & 0.312 & 0.238 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & hi & 0.200 & full\_lang & en\_only & -0.026 & -0.066 & 0.007 & 0.196 & 0.196 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & hi & 0.200 & full\_lang & en\_gate+lang\_thr & -0.046 & -0.086 & -0.013 & 0.014 & 0.014 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & hi & 0.200 & pooled+mondrian & pooled+global & -0.020 & -0.046 & 0.000 & 0.120 & 0.100 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & hi & 0.200 & twopart\_lang & full\_lang & 0.000 & -0.033 & 0.033 & 1.000 & 1.000 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & hi & 0.200 & twopart\_lang & lang\_thr:max\_entropy & -0.033 & -0.073 & 0.007 & 0.112 & 0.116 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & hi & 0.200 & twopart\_lang\_top5 & full\_lang & 0.007 & -0.026 & 0.040 & 0.870 & 0.834 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & te & 0.200 & en\_gate+lang\_thr & en\_only & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & te & 0.200 & full\_lang & en\_only & 0.000 & -0.040 & 0.040 & 1.000 & 1.000 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & te & 0.200 & full\_lang & en\_gate+lang\_thr & 0.000 & -0.040 & 0.040 & 1.000 & 1.000 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & te & 0.200 & pooled+mondrian & pooled+global & 0.007 & 0.000 & 0.020 & 0.752 & 0.753 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & te & 0.200 & twopart\_lang & full\_lang & 0.020 & -0.013 & 0.053 & 0.352 & 0.339 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & te & 0.200 & twopart\_lang & lang\_thr:max\_entropy & 0.020 & -0.020 & 0.060 & 0.368 & 0.393 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & te & 0.200 & twopart\_lang\_top5 & full\_lang & 0.013 & -0.026 & 0.053 & 0.664 & 0.636 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & bn & 0.200 & en\_gate+lang\_thr & en\_only & 0.026 & -0.007 & 0.060 & 0.132 & 0.130 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & bn & 0.200 & full\_lang & en\_only & 0.040 & -0.007 & 0.086 & 0.104 & 0.101 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & bn & 0.200 & full\_lang & en\_gate+lang\_thr & 0.013 & -0.020 & 0.053 & 0.550 & 0.590 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & bn & 0.200 & pooled+mondrian & pooled+global & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & bn & 0.200 & twopart\_lang & full\_lang & 0.000 & -0.026 & 0.026 & 1.000 & 1.000 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & bn & 0.200 & twopart\_lang & lang\_thr:max\_entropy & -0.033 & -0.066 & -0.007 & 0.018 & 0.012 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & bn & 0.200 & twopart\_lang\_top5 & full\_lang & -0.013 & -0.046 & 0.020 & 0.502 & 0.551 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & en & 0.300 & en\_gate+lang\_thr & en\_only & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & en & 0.300 & full\_lang & en\_only & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & en & 0.300 & full\_lang & en\_gate+lang\_thr & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & en & 0.300 & pooled+mondrian & pooled+global & 0.020 & -0.007 & 0.053 & 0.272 & 0.244 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & en & 0.300 & twopart\_lang & full\_lang & -0.007 & -0.040 & 0.020 & 0.856 & 0.847 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & en & 0.300 & twopart\_lang & lang\_thr:max\_entropy & 0.000 & -0.046 & 0.046 & 1.000 & 1.000 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & en & 0.300 & twopart\_lang\_top5 & full\_lang & 0.007 & -0.013 & 0.033 & 0.748 & 0.775 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & hi & 0.300 & en\_gate+lang\_thr & en\_only & -0.013 & -0.033 & 0.000 & 0.256 & 0.268 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & hi & 0.300 & full\_lang & en\_only & 0.007 & -0.040 & 0.053 & 0.942 & 0.894 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & hi & 0.300 & full\_lang & en\_gate+lang\_thr & 0.020 & -0.026 & 0.066 & 0.506 & 0.481 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & hi & 0.300 & pooled+mondrian & pooled+global & -0.040 & -0.073 & -0.013 & 0.012 & 0.005 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & hi & 0.300 & twopart\_lang & full\_lang & 0.000 & -0.040 & 0.040 & 1.000 & 1.000 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & hi & 0.300 & twopart\_lang & lang\_thr:max\_entropy & -0.020 & -0.066 & 0.026 & 0.476 & 0.485 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & hi & 0.300 & twopart\_lang\_top5 & full\_lang & -0.007 & -0.046 & 0.040 & 0.880 & 0.889 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & te & 0.300 & en\_gate+lang\_thr & en\_only & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & te & 0.300 & full\_lang & en\_only & 0.007 & -0.040 & 0.053 & 0.888 & 0.907 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & te & 0.300 & full\_lang & en\_gate+lang\_thr & 0.007 & -0.040 & 0.053 & 0.888 & 0.907 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & te & 0.300 & pooled+mondrian & pooled+global & 0.033 & 0.007 & 0.066 & 0.012 & 0.014 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & te & 0.300 & twopart\_lang & full\_lang & 0.026 & -0.007 & 0.066 & 0.198 & 0.209 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & te & 0.300 & twopart\_lang & lang\_thr:max\_entropy & 0.053 & 0.013 & 0.093 & 0.008 & 0.009 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & te & 0.300 & twopart\_lang\_top5 & full\_lang & 0.007 & -0.040 & 0.053 & 0.938 & 0.891 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & bn & 0.300 & en\_gate+lang\_thr & en\_only & 0.020 & -0.007 & 0.053 & 0.244 & 0.242 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & bn & 0.300 & full\_lang & en\_only & 0.060 & 0.013 & 0.113 & 0.032 & 0.022 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & bn & 0.300 & full\_lang & en\_gate+lang\_thr & 0.040 & -0.013 & 0.093 & 0.174 & 0.168 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & bn & 0.300 & pooled+mondrian & pooled+global & 0.013 & 0.000 & 0.033 & 0.296 & 0.263 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & bn & 0.300 & twopart\_lang & full\_lang & 0.013 & -0.020 & 0.046 & 0.570 & 0.541 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & bn & 0.300 & twopart\_lang & lang\_thr:max\_entropy & 0.000 & -0.040 & 0.040 & 1.000 & 1.000 & 10000 & False \\
+llama3.1-8b & paired\_tests (acc diff) & bn & 0.300 & twopart\_lang\_top5 & full\_lang & -0.013 & -0.060 & 0.033 & 0.664 & 0.668 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & en & -- & gate\_lang & max\_entropy & 0.007 & -0.017 & 0.029 & 0.590 & 0.571 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & en & -- & gate\_en & max\_entropy & 0.007 & -0.016 & 0.029 & 0.578 & 0.569 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & en & -- & gate\_lang & gate\_en & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & en & -- & gate\_pooled & gate\_en & 0.001 & -0.012 & 0.013 & 0.900 & 0.891 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & en & -- & probe\_en & max\_entropy & 0.006 & -0.014 & 0.029 & 0.560 & 0.529 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & en & -- & gate\_lang & gate\_lang\_no\_bm25 & 0.007 & -0.011 & 0.023 & 0.430 & 0.450 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & en & -- & gate\_lang & gate\_lang\_no\_question & -0.004 & -0.018 & 0.007 & 0.538 & 0.534 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & en & -- & gate\_lang & gate\_lang\_no\_bm25+question & -0.003 & -0.024 & 0.016 & 0.726 & 0.713 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & en & -- & twopart\_lang & gate\_lang & 0.005 & -0.007 & 0.017 & 0.424 & 0.421 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & en & -- & twopart\_lang & max\_entropy & 0.012 & -0.011 & 0.033 & 0.290 & 0.303 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & en & -- & twopart\_lang\_top5 & gate\_lang & 0.004 & -0.010 & 0.017 & 0.614 & 0.622 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & hi & -- & gate\_lang & max\_entropy & 0.019 & -0.008 & 0.047 & 0.180 & 0.161 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & hi & -- & gate\_en & max\_entropy & 0.024 & 0.000 & 0.047 & 0.052 & 0.047 & 10000 & True \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & hi & -- & gate\_lang & gate\_en & -0.005 & -0.028 & 0.017 & 0.732 & 0.711 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & hi & -- & gate\_pooled & gate\_en & 0.005 & -0.010 & 0.021 & 0.502 & 0.499 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & hi & -- & probe\_en & max\_entropy & -0.008 & -0.032 & 0.017 & 0.584 & 0.579 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & hi & -- & gate\_lang & gate\_lang\_no\_xling & 0.000 & -0.009 & 0.008 & 0.996 & 0.992 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & hi & -- & gate\_lang & gate\_lang\_no\_bm25 & 0.011 & -0.002 & 0.025 & 0.126 & 0.110 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & hi & -- & gate\_lang & gate\_lang\_no\_question & 0.001 & -0.011 & 0.013 & 0.816 & 0.851 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & hi & -- & gate\_lang & gate\_lang\_no\_bm25+question & 0.020 & -0.005 & 0.044 & 0.134 & 0.114 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & hi & -- & twopart\_lang & gate\_lang & 0.003 & -0.011 & 0.017 & 0.732 & 0.726 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & hi & -- & twopart\_lang & max\_entropy & 0.022 & -0.005 & 0.049 & 0.138 & 0.112 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & hi & -- & twopart\_lang\_top5 & gate\_lang & -0.009 & -0.026 & 0.008 & 0.238 & 0.259 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & te & -- & gate\_lang & max\_entropy & 0.021 & -0.007 & 0.047 & 0.156 & 0.141 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & te & -- & gate\_en & max\_entropy & 0.022 & -0.003 & 0.045 & 0.102 & 0.082 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & te & -- & gate\_lang & gate\_en & -0.001 & -0.023 & 0.020 & 0.882 & 0.926 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & te & -- & gate\_pooled & gate\_en & 0.000 & -0.011 & 0.011 & 0.970 & 0.992 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & te & -- & probe\_en & max\_entropy & 0.001 & -0.015 & 0.017 & 0.974 & 0.993 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & te & -- & gate\_lang & gate\_lang\_no\_xling & 0.000 & -0.002 & 0.002 & 1.000 & 1.000 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & te & -- & gate\_lang & gate\_lang\_no\_bm25 & 0.024 & 0.007 & 0.042 & 0.006 & 0.003 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & te & -- & gate\_lang & gate\_lang\_no\_question & 0.001 & -0.017 & 0.017 & 0.980 & 0.988 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & te & -- & gate\_lang & gate\_lang\_no\_bm25+question & 0.015 & -0.009 & 0.036 & 0.256 & 0.240 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & te & -- & twopart\_lang & gate\_lang & 0.001 & -0.017 & 0.020 & 0.914 & 0.909 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & te & -- & twopart\_lang & max\_entropy & 0.021 & 0.000 & 0.043 & 0.044 & 0.050 & 10000 & True \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & te & -- & twopart\_lang\_top5 & gate\_lang & -0.006 & -0.030 & 0.019 & 0.602 & 0.617 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & bn & -- & gate\_lang & max\_entropy & 0.009 & -0.008 & 0.025 & 0.352 & 0.346 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & bn & -- & gate\_en & max\_entropy & -0.011 & -0.033 & 0.009 & 0.266 & 0.267 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & bn & -- & gate\_lang & gate\_en & 0.020 & 0.003 & 0.037 & 0.020 & 0.023 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & bn & -- & gate\_pooled & gate\_en & 0.013 & 0.000 & 0.026 & 0.050 & 0.046 & 10000 & True \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & bn & -- & probe\_en & max\_entropy & -0.031 & -0.056 & -0.006 & 0.016 & 0.016 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & bn & -- & gate\_lang & gate\_lang\_no\_xling & 0.007 & -0.001 & 0.014 & 0.106 & 0.094 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & bn & -- & gate\_lang & gate\_lang\_no\_bm25 & -0.001 & -0.014 & 0.011 & 0.796 & 0.808 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & bn & -- & gate\_lang & gate\_lang\_no\_question & -0.002 & -0.009 & 0.003 & 0.390 & 0.399 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & bn & -- & gate\_lang & gate\_lang\_no\_bm25+question & 0.002 & -0.014 & 0.018 & 0.878 & 0.837 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & bn & -- & twopart\_lang & gate\_lang & 0.001 & -0.010 & 0.012 & 0.958 & 0.963 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & bn & -- & twopart\_lang & max\_entropy & 0.009 & -0.011 & 0.028 & 0.396 & 0.393 & 10000 & False \\
+llama3.1-8b & paired\_auc\_tests (budget-AUC diff) & bn & -- & twopart\_lang\_top5 & gate\_lang & -0.006 & -0.016 & 0.006 & 0.306 & 0.327 & 10000 & False \\
+llama3.1-8b & baseline\_tests (acc diff) & en & 0.200 & dragin & always\_rag & 0.020 & -0.033 & 0.073 & 0.554 & 0.542 & 10000 & False \\
+llama3.1-8b & baseline\_tests (acc diff) & en & 0.200 & dragin & max\_entropy@matched\_budget & 0.040 & 0.007 & 0.079 & 0.036 & 0.036 & 10000 & False \\
+llama3.1-8b & baseline\_tests (acc diff) & en & 0.200 & dragin & LAG full\_lang (alpha=0.2) & 0.026 & -0.020 & 0.073 & 0.350 & 0.357 & 10000 & False \\
+llama3.1-8b & baseline\_tests (acc diff) & en & 0.200 & flare & always\_rag & 0.040 & -0.020 & 0.099 & 0.204 & 0.211 & 10000 & False \\
+llama3.1-8b & baseline\_tests (acc diff) & en & 0.200 & flare & max\_entropy@matched\_budget & 0.026 & -0.026 & 0.079 & 0.340 & 0.373 & 10000 & False \\
+llama3.1-8b & baseline\_tests (acc diff) & en & 0.200 & flare & LAG full\_lang (alpha=0.2) & 0.046 & -0.007 & 0.106 & 0.126 & 0.133 & 10000 & False \\
+llama3.1-8b & baseline\_tests (acc diff) & hi & 0.200 & dragin & always\_rag & -0.007 & -0.060 & 0.046 & 0.984 & 0.901 & 10000 & False \\
+llama3.1-8b & baseline\_tests (acc diff) & hi & 0.200 & dragin & max\_entropy@matched\_budget & -0.013 & -0.053 & 0.026 & 0.660 & 0.637 & 10000 & False \\
+llama3.1-8b & baseline\_tests (acc diff) & hi & 0.200 & dragin & LAG full\_lang (alpha=0.2) & 0.020 & -0.033 & 0.073 & 0.546 & 0.546 & 10000 & False \\
+llama3.1-8b & baseline\_tests (acc diff) & hi & 0.200 & flare & always\_rag & 0.020 & -0.020 & 0.060 & 0.420 & 0.398 & 10000 & False \\
+llama3.1-8b & baseline\_tests (acc diff) & hi & 0.200 & flare & max\_entropy@matched\_budget & 0.020 & -0.020 & 0.060 & 0.406 & 0.401 & 10000 & False \\
+llama3.1-8b & baseline\_tests (acc diff) & hi & 0.200 & flare & LAG full\_lang (alpha=0.2) & 0.046 & 0.000 & 0.099 & 0.070 & 0.083 & 10000 & False \\
+llama3.1-8b & baseline\_tests (acc diff) & te & 0.200 & dragin & always\_rag & -0.079 & -0.146 & -0.013 & 0.020 & 0.027 & 10000 & False \\
+llama3.1-8b & baseline\_tests (acc diff) & te & 0.200 & dragin & max\_entropy@matched\_budget & -0.020 & -0.073 & 0.033 & 0.540 & 0.559 & 10000 & False \\
+llama3.1-8b & baseline\_tests (acc diff) & te & 0.200 & dragin & LAG full\_lang (alpha=0.2) & -0.073 & -0.132 & -0.013 & 0.024 & 0.025 & 10000 & False \\
+llama3.1-8b & baseline\_tests (acc diff) & te & 0.200 & flare & always\_rag & -0.079 & -0.152 & -0.007 & 0.028 & 0.038 & 10000 & False \\
+llama3.1-8b & baseline\_tests (acc diff) & te & 0.200 & flare & max\_entropy@matched\_budget & -0.086 & -0.159 & -0.013 & 0.014 & 0.023 & 10000 & False \\
+llama3.1-8b & baseline\_tests (acc diff) & te & 0.200 & flare & LAG full\_lang (alpha=0.2) & -0.073 & -0.139 & -0.007 & 0.030 & 0.038 & 10000 & False \\
+llama3.1-8b & baseline\_tests (acc diff) & bn & 0.200 & dragin & always\_rag & -0.139 & -0.212 & -0.066 & 0.000 & 0.000 & 10000 & False \\
+llama3.1-8b & baseline\_tests (acc diff) & bn & 0.200 & dragin & max\_entropy@matched\_budget & -0.020 & -0.066 & 0.026 & 0.514 & 0.486 & 10000 & False \\
+llama3.1-8b & baseline\_tests (acc diff) & bn & 0.200 & dragin & LAG full\_lang (alpha=0.2) & -0.126 & -0.199 & -0.060 & 0.000 & 0.001 & 10000 & False \\
+llama3.1-8b & baseline\_tests (acc diff) & bn & 0.200 & flare & always\_rag & -0.060 & -0.126 & 0.007 & 0.080 & 0.079 & 10000 & False \\
+llama3.1-8b & baseline\_tests (acc diff) & bn & 0.200 & flare & max\_entropy@matched\_budget & -0.073 & -0.132 & -0.013 & 0.018 & 0.023 & 10000 & False \\
+llama3.1-8b & baseline\_tests (acc diff) & bn & 0.200 & flare & LAG full\_lang (alpha=0.2) & -0.046 & -0.113 & 0.020 & 0.218 & 0.188 & 10000 & False \\
+llama3.1-8b & adaptive\_rag\_tests (acc diff) & en & 0.200 & adaptive\_rag & always\_rag & 0.033 & 0.000 & 0.066 & 0.056 & 0.065 & 10000 & False \\
+llama3.1-8b & adaptive\_rag\_tests (acc diff) & en & 0.200 & adaptive\_rag & max\_entropy@matched\_budget & 0.020 & -0.013 & 0.053 & 0.308 & 0.326 & 10000 & False \\
+llama3.1-8b & adaptive\_rag\_tests (acc diff) & en & 0.200 & adaptive\_rag & LAG full\_lang (alpha=0.2) & 0.040 & 0.007 & 0.079 & 0.032 & 0.032 & 10000 & False \\
+llama3.1-8b & adaptive\_rag\_tests (acc diff) & en & 0.200 & adaptive\_rag & max\_entropy lang\_thr (alpha=0.2) & 0.026 & 0.000 & 0.060 & 0.124 & 0.129 & 10000 & False \\
+llama3.1-8b & adaptive\_rag\_tests (acc diff) & hi & 0.200 & adaptive\_rag & always\_rag & -0.007 & -0.040 & 0.026 & 0.862 & 0.854 & 10000 & False \\
+llama3.1-8b & adaptive\_rag\_tests (acc diff) & hi & 0.200 & adaptive\_rag & max\_entropy@matched\_budget & -0.007 & -0.040 & 0.026 & 0.824 & 0.834 & 10000 & False \\
+llama3.1-8b & adaptive\_rag\_tests (acc diff) & hi & 0.200 & adaptive\_rag & LAG full\_lang (alpha=0.2) & 0.020 & -0.033 & 0.073 & 0.534 & 0.510 & 10000 & False \\
+llama3.1-8b & adaptive\_rag\_tests (acc diff) & hi & 0.200 & adaptive\_rag & max\_entropy lang\_thr (alpha=0.2) & -0.013 & -0.053 & 0.026 & 0.604 & 0.576 & 10000 & False \\
+llama3.1-8b & adaptive\_rag\_tests (acc diff) & te & 0.200 & adaptive\_rag & always\_rag & 0.007 & -0.033 & 0.046 & 0.854 & 0.861 & 10000 & False \\
+llama3.1-8b & adaptive\_rag\_tests (acc diff) & te & 0.200 & adaptive\_rag & max\_entropy@matched\_budget & 0.020 & -0.013 & 0.053 & 0.302 & 0.323 & 10000 & False \\
+llama3.1-8b & adaptive\_rag\_tests (acc diff) & te & 0.200 & adaptive\_rag & LAG full\_lang (alpha=0.2) & 0.013 & -0.033 & 0.060 & 0.694 & 0.671 & 10000 & False \\
+llama3.1-8b & adaptive\_rag\_tests (acc diff) & te & 0.200 & adaptive\_rag & max\_entropy lang\_thr (alpha=0.2) & 0.013 & -0.020 & 0.046 & 0.502 & 0.528 & 10000 & False \\
+llama3.1-8b & adaptive\_rag\_tests (acc diff) & bn & 0.200 & adaptive\_rag & always\_rag & -0.026 & -0.060 & 0.000 & 0.132 & 0.129 & 10000 & False \\
+llama3.1-8b & adaptive\_rag\_tests (acc diff) & bn & 0.200 & adaptive\_rag & max\_entropy@matched\_budget & -0.040 & -0.079 & -0.007 & 0.030 & 0.032 & 10000 & False \\
+llama3.1-8b & adaptive\_rag\_tests (acc diff) & bn & 0.200 & adaptive\_rag & LAG full\_lang (alpha=0.2) & -0.013 & -0.066 & 0.040 & 0.656 & 0.712 & 10000 & False \\
+llama3.1-8b & adaptive\_rag\_tests (acc diff) & bn & 0.200 & adaptive\_rag & max\_entropy lang\_thr (alpha=0.2) & -0.046 & -0.093 & -0.007 & 0.034 & 0.042 & 10000 & False \\
+llama3.1-8b & adaptive\_rag budget-AUC diff vs max entropy & en & -- & base\_adaptive\_rag & max\_entropy & 0.018 & -0.006 & 0.043 & 0.120 & 0.137 & 10000 & False \\
+llama3.1-8b & adaptive\_rag budget-AUC diff vs max entropy & hi & -- & base\_adaptive\_rag & max\_entropy & -0.001 & -0.024 & 0.023 & 0.972 & 1.000 & 10000 & False \\
+llama3.1-8b & adaptive\_rag budget-AUC diff vs max entropy & te & -- & base\_adaptive\_rag & max\_entropy & 0.001 & -0.017 & 0.019 & 0.944 & 0.890 & 10000 & False \\
+llama3.1-8b & adaptive\_rag budget-AUC diff vs max entropy & bn & -- & base\_adaptive\_rag & max\_entropy & -0.035 & -0.065 & -0.009 & 0.014 & 0.010 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / all & hi & -- & max\_entropy & en & -0.104 & -0.165 & -0.044 & 0.002 & 0.002 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / all & te & -- & max\_entropy & en & -0.039 & -0.105 & 0.026 & 0.234 & 0.239 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / all & bn & -- & max\_entropy & en & -0.028 & -0.090 & 0.032 & 0.364 & 0.378 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / native & hi & -- & max\_entropy & en & -0.033 & -0.114 & 0.047 & 0.406 & 0.417 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / native & te & -- & max\_entropy & en & -0.048 & -0.132 & 0.032 & 0.246 & 0.236 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / native & bn & -- & max\_entropy & en & 0.096 & 0.016 & 0.176 & 0.014 & 0.019 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / parallel & hi & -- & max\_entropy & en & -0.167 & -0.284 & -0.051 & 0.002 & 0.006 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / parallel & te & -- & max\_entropy & en & -0.166 & -0.303 & -0.025 & 0.036 & 0.021 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / parallel & bn & -- & max\_entropy & en & -0.243 & -0.347 & -0.136 & 0.000 & 0.000 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / all & hi & -- & max\_entropy & en & 0.036 & -0.014 & 0.086 & 0.150 & 0.174 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / all & te & -- & max\_entropy & en & 0.095 & 0.047 & 0.141 & 0.000 & 0.000 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / all & bn & -- & max\_entropy & en & 0.035 & -0.014 & 0.084 & 0.166 & 0.171 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / native & hi & -- & max\_entropy & en & 0.039 & -0.033 & 0.109 & 0.292 & 0.285 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / native & te & -- & max\_entropy & en & 0.119 & 0.052 & 0.185 & 0.000 & 0.001 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / native & bn & -- & max\_entropy & en & 0.045 & -0.024 & 0.111 & 0.184 & 0.190 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & hi & -- & max\_entropy & en & 0.023 & -0.040 & 0.083 & 0.456 & 0.452 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & te & -- & max\_entropy & en & 0.045 & -0.015 & 0.102 & 0.124 & 0.140 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & bn & -- & max\_entropy & en & 0.024 & -0.029 & 0.077 & 0.390 & 0.353 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / all & hi & -- & mean\_entropy & en & -0.100 & -0.160 & -0.042 & 0.002 & 0.002 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / all & te & -- & mean\_entropy & en & -0.042 & -0.105 & 0.021 & 0.204 & 0.196 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / all & bn & -- & mean\_entropy & en & -0.067 & -0.127 & -0.006 & 0.028 & 0.032 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / native & hi & -- & mean\_entropy & en & -0.019 & -0.097 & 0.060 & 0.648 & 0.636 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / native & te & -- & mean\_entropy & en & -0.006 & -0.088 & 0.072 & 0.874 & 0.872 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / native & bn & -- & mean\_entropy & en & 0.039 & -0.042 & 0.118 & 0.340 & 0.350 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / parallel & hi & -- & mean\_entropy & en & -0.107 & -0.233 & 0.014 & 0.090 & 0.085 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / parallel & te & -- & mean\_entropy & en & -0.170 & -0.321 & -0.024 & 0.024 & 0.024 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / parallel & bn & -- & mean\_entropy & en & -0.175 & -0.275 & -0.074 & 0.000 & 0.001 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / all & hi & -- & mean\_entropy & en & 0.030 & -0.020 & 0.079 & 0.248 & 0.233 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / all & te & -- & mean\_entropy & en & 0.043 & -0.014 & 0.098 & 0.144 & 0.140 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / all & bn & -- & mean\_entropy & en & 0.028 & -0.024 & 0.079 & 0.272 & 0.292 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / native & hi & -- & mean\_entropy & en & 0.043 & -0.029 & 0.112 & 0.218 & 0.225 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / native & te & -- & mean\_entropy & en & 0.056 & -0.028 & 0.137 & 0.204 & 0.187 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / native & bn & -- & mean\_entropy & en & 0.040 & -0.029 & 0.109 & 0.240 & 0.246 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & hi & -- & mean\_entropy & en & 0.018 & -0.042 & 0.076 & 0.522 & 0.533 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & te & -- & mean\_entropy & en & 0.010 & -0.064 & 0.080 & 0.786 & 0.762 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & bn & -- & mean\_entropy & en & 0.018 & -0.059 & 0.089 & 0.642 & 0.605 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / all & hi & -- & perplexity & en & -0.114 & -0.174 & -0.055 & 0.000 & 0.000 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / all & te & -- & perplexity & en & -0.043 & -0.107 & 0.020 & 0.194 & 0.178 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / all & bn & -- & perplexity & en & -0.078 & -0.138 & -0.018 & 0.010 & 0.013 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / native & hi & -- & perplexity & en & -0.020 & -0.098 & 0.058 & 0.638 & 0.608 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / native & te & -- & perplexity & en & 0.004 & -0.077 & 0.081 & 0.924 & 0.928 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / native & bn & -- & perplexity & en & 0.041 & -0.038 & 0.120 & 0.288 & 0.309 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / parallel & hi & -- & perplexity & en & -0.139 & -0.258 & -0.023 & 0.018 & 0.022 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / parallel & te & -- & perplexity & en & -0.192 & -0.341 & -0.044 & 0.010 & 0.012 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / parallel & bn & -- & perplexity & en & -0.207 & -0.306 & -0.105 & 0.000 & 0.000 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / all & hi & -- & perplexity & en & 0.044 & -0.006 & 0.092 & 0.074 & 0.081 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / all & te & -- & perplexity & en & 0.062 & 0.007 & 0.114 & 0.036 & 0.026 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / all & bn & -- & perplexity & en & 0.035 & -0.017 & 0.086 & 0.178 & 0.180 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / native & hi & -- & perplexity & en & 0.060 & -0.011 & 0.127 & 0.096 & 0.096 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / native & te & -- & perplexity & en & 0.083 & 0.002 & 0.159 & 0.040 & 0.045 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / native & bn & -- & perplexity & en & 0.045 & -0.024 & 0.114 & 0.202 & 0.200 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & hi & -- & perplexity & en & 0.029 & -0.032 & 0.089 & 0.324 & 0.348 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & te & -- & perplexity & en & 0.016 & -0.056 & 0.085 & 0.666 & 0.633 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & bn & -- & perplexity & en & 0.030 & -0.042 & 0.096 & 0.416 & 0.387 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / all & hi & -- & probe\_en & en & -0.150 & -0.213 & -0.086 & 0.000 & 0.000 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / all & te & -- & probe\_en & en & -0.041 & -0.107 & 0.024 & 0.214 & 0.220 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / all & bn & -- & probe\_en & en & -0.125 & -0.193 & -0.059 & 0.000 & 0.000 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / native & hi & -- & probe\_en & en & 0.000 & -0.081 & 0.083 & 0.970 & 0.993 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / native & te & -- & probe\_en & en & 0.004 & -0.075 & 0.082 & 0.968 & 0.937 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / native & bn & -- & probe\_en & en & 0.018 & -0.063 & 0.098 & 0.676 & 0.676 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / parallel & hi & -- & probe\_en & en & -0.232 & -0.350 & -0.113 & 0.000 & 0.000 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / parallel & te & -- & probe\_en & en & -0.193 & -0.355 & -0.038 & 0.012 & 0.016 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) helps / parallel & bn & -- & probe\_en & en & -0.215 & -0.328 & -0.100 & 0.002 & 0.000 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / all & hi & -- & probe\_en & en & 0.061 & -0.003 & 0.123 & 0.068 & 0.062 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / all & te & -- & probe\_en & en & 0.158 & 0.106 & 0.211 & 0.000 & 0.000 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / all & bn & -- & probe\_en & en & 0.100 & 0.041 & 0.156 & 0.000 & 0.001 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / native & hi & -- & probe\_en & en & 0.094 & 0.006 & 0.178 & 0.044 & 0.036 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / native & te & -- & probe\_en & en & 0.254 & 0.185 & 0.322 & 0.000 & 0.000 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / native & bn & -- & probe\_en & en & 0.137 & 0.057 & 0.212 & 0.000 & 0.001 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & hi & -- & probe\_en & en & 0.011 & -0.069 & 0.090 & 0.842 & 0.783 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & te & -- & probe\_en & en & 0.010 & -0.072 & 0.091 & 0.798 & 0.800 & 10000 & False \\
+llama3.1-8b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & bn & -- & probe\_en & en & 0.050 & -0.026 & 0.126 & 0.206 & 0.197 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & en & 0.100 & en\_gate+lang\_thr & en\_only & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & en & 0.100 & full\_lang & en\_only & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & en & 0.100 & full\_lang & en\_gate+lang\_thr & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & en & 0.100 & pooled+mondrian & pooled+global & -0.007 & -0.033 & 0.013 & 0.782 & 0.793 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & en & 0.100 & twopart\_lang & full\_lang & 0.007 & -0.013 & 0.033 & 0.790 & 0.782 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & en & 0.100 & twopart\_lang & lang\_thr:max\_entropy & -0.007 & -0.033 & 0.020 & 0.842 & 0.837 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & en & 0.100 & twopart\_lang\_top5 & full\_lang & 0.000 & -0.020 & 0.020 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & hi & 0.100 & en\_gate+lang\_thr & en\_only & 0.033 & 0.000 & 0.066 & 0.072 & 0.070 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & hi & 0.100 & full\_lang & en\_only & 0.007 & -0.033 & 0.053 & 0.896 & 0.876 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & hi & 0.100 & full\_lang & en\_gate+lang\_thr & -0.026 & -0.060 & 0.000 & 0.122 & 0.122 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & hi & 0.100 & pooled+mondrian & pooled+global & 0.007 & 0.000 & 0.020 & 0.766 & 0.732 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & hi & 0.100 & twopart\_lang & full\_lang & 0.013 & -0.013 & 0.040 & 0.432 & 0.444 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & hi & 0.100 & twopart\_lang & lang\_thr:max\_entropy & -0.013 & -0.040 & 0.013 & 0.420 & 0.438 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & hi & 0.100 & twopart\_lang\_top5 & full\_lang & 0.033 & 0.007 & 0.066 & 0.012 & 0.012 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & te & 0.100 & en\_gate+lang\_thr & en\_only & 0.007 & 0.000 & 0.020 & 0.706 & 0.746 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & te & 0.100 & full\_lang & en\_only & 0.007 & 0.000 & 0.020 & 0.706 & 0.746 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & te & 0.100 & full\_lang & en\_gate+lang\_thr & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & te & 0.100 & pooled+mondrian & pooled+global & 0.040 & 0.013 & 0.073 & 0.002 & 0.005 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & te & 0.100 & twopart\_lang & full\_lang & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & te & 0.100 & twopart\_lang & lang\_thr:max\_entropy & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & te & 0.100 & twopart\_lang\_top5 & full\_lang & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & bn & 0.100 & en\_gate+lang\_thr & en\_only & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & bn & 0.100 & full\_lang & en\_only & 0.007 & 0.000 & 0.020 & 0.760 & 0.752 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & bn & 0.100 & full\_lang & en\_gate+lang\_thr & 0.007 & 0.000 & 0.020 & 0.760 & 0.752 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & bn & 0.100 & pooled+mondrian & pooled+global & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & bn & 0.100 & twopart\_lang & full\_lang & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & bn & 0.100 & twopart\_lang & lang\_thr:max\_entropy & 0.013 & 0.000 & 0.033 & 0.284 & 0.259 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & bn & 0.100 & twopart\_lang\_top5 & full\_lang & -0.007 & -0.020 & 0.000 & 0.760 & 0.752 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & en & 0.200 & en\_gate+lang\_thr & en\_only & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & en & 0.200 & full\_lang & en\_only & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & en & 0.200 & full\_lang & en\_gate+lang\_thr & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & en & 0.200 & pooled+mondrian & pooled+global & -0.033 & -0.073 & 0.000 & 0.074 & 0.067 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & en & 0.200 & twopart\_lang & full\_lang & 0.007 & 0.000 & 0.020 & 0.756 & 0.743 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & en & 0.200 & twopart\_lang & lang\_thr:max\_entropy & -0.026 & -0.073 & 0.020 & 0.296 & 0.306 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & en & 0.200 & twopart\_lang\_top5 & full\_lang & 0.040 & 0.007 & 0.079 & 0.036 & 0.032 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & hi & 0.200 & en\_gate+lang\_thr & en\_only & 0.053 & 0.007 & 0.106 & 0.036 & 0.038 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & hi & 0.200 & full\_lang & en\_only & 0.046 & -0.007 & 0.099 & 0.108 & 0.104 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & hi & 0.200 & full\_lang & en\_gate+lang\_thr & -0.007 & -0.046 & 0.033 & 0.868 & 0.875 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & hi & 0.200 & pooled+mondrian & pooled+global & 0.060 & 0.026 & 0.099 & 0.000 & 0.000 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & hi & 0.200 & twopart\_lang & full\_lang & -0.033 & -0.066 & -0.007 & 0.018 & 0.011 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & hi & 0.200 & twopart\_lang & lang\_thr:max\_entropy & -0.040 & -0.086 & 0.000 & 0.092 & 0.096 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & hi & 0.200 & twopart\_lang\_top5 & full\_lang & 0.007 & -0.033 & 0.046 & 0.866 & 0.875 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & te & 0.200 & en\_gate+lang\_thr & en\_only & 0.013 & 0.000 & 0.033 & 0.278 & 0.270 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & te & 0.200 & full\_lang & en\_only & -0.007 & -0.033 & 0.013 & 0.820 & 0.781 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & te & 0.200 & full\_lang & en\_gate+lang\_thr & -0.020 & -0.046 & 0.000 & 0.102 & 0.102 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & te & 0.200 & pooled+mondrian & pooled+global & 0.033 & 0.007 & 0.066 & 0.018 & 0.017 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & te & 0.200 & twopart\_lang & full\_lang & 0.007 & 0.000 & 0.020 & 0.742 & 0.741 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & te & 0.200 & twopart\_lang & lang\_thr:max\_entropy & -0.020 & -0.046 & 0.000 & 0.080 & 0.101 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & te & 0.200 & twopart\_lang\_top5 & full\_lang & 0.020 & -0.007 & 0.053 & 0.238 & 0.247 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & bn & 0.200 & en\_gate+lang\_thr & en\_only & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & bn & 0.200 & full\_lang & en\_only & 0.007 & -0.033 & 0.046 & 0.928 & 0.862 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & bn & 0.200 & full\_lang & en\_gate+lang\_thr & 0.007 & -0.033 & 0.046 & 0.928 & 0.862 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & bn & 0.200 & pooled+mondrian & pooled+global & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & bn & 0.200 & twopart\_lang & full\_lang & -0.007 & -0.040 & 0.026 & 0.888 & 0.846 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & bn & 0.200 & twopart\_lang & lang\_thr:max\_entropy & -0.020 & -0.053 & 0.007 & 0.236 & 0.242 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & bn & 0.200 & twopart\_lang\_top5 & full\_lang & 0.007 & -0.020 & 0.033 & 0.772 & 0.852 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & en & 0.300 & en\_gate+lang\_thr & en\_only & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & en & 0.300 & full\_lang & en\_only & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & en & 0.300 & full\_lang & en\_gate+lang\_thr & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & en & 0.300 & pooled+mondrian & pooled+global & -0.020 & -0.053 & 0.007 & 0.224 & 0.233 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & en & 0.300 & twopart\_lang & full\_lang & 0.000 & -0.020 & 0.020 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & en & 0.300 & twopart\_lang & lang\_thr:max\_entropy & -0.033 & -0.079 & 0.013 & 0.208 & 0.204 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & en & 0.300 & twopart\_lang\_top5 & full\_lang & 0.026 & -0.013 & 0.066 & 0.268 & 0.260 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & hi & 0.300 & en\_gate+lang\_thr & en\_only & 0.079 & 0.033 & 0.132 & 0.002 & 0.002 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & hi & 0.300 & full\_lang & en\_only & 0.053 & -0.007 & 0.113 & 0.092 & 0.089 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & hi & 0.300 & full\_lang & en\_gate+lang\_thr & -0.026 & -0.079 & 0.026 & 0.352 & 0.373 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & hi & 0.300 & pooled+mondrian & pooled+global & 0.020 & -0.007 & 0.053 & 0.228 & 0.256 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & hi & 0.300 & twopart\_lang & full\_lang & 0.007 & -0.020 & 0.033 & 0.844 & 0.836 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & hi & 0.300 & twopart\_lang & lang\_thr:max\_entropy & -0.033 & -0.079 & 0.013 & 0.198 & 0.202 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & hi & 0.300 & twopart\_lang\_top5 & full\_lang & 0.040 & -0.000 & 0.086 & 0.116 & 0.104 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & te & 0.300 & en\_gate+lang\_thr & en\_only & 0.007 & 0.000 & 0.020 & 0.676 & 0.738 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & te & 0.300 & full\_lang & en\_only & -0.007 & -0.033 & 0.020 & 0.886 & 0.829 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & te & 0.300 & full\_lang & en\_gate+lang\_thr & -0.013 & -0.040 & 0.013 & 0.478 & 0.460 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & te & 0.300 & pooled+mondrian & pooled+global & 0.013 & 0.000 & 0.033 & 0.274 & 0.268 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & te & 0.300 & twopart\_lang & full\_lang & 0.007 & -0.013 & 0.033 & 0.812 & 0.793 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & te & 0.300 & twopart\_lang & lang\_thr:max\_entropy & -0.020 & -0.053 & 0.007 & 0.254 & 0.253 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & te & 0.300 & twopart\_lang\_top5 & full\_lang & 0.026 & -0.007 & 0.060 & 0.106 & 0.132 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & bn & 0.300 & en\_gate+lang\_thr & en\_only & -0.020 & -0.046 & 0.000 & 0.096 & 0.098 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & bn & 0.300 & full\_lang & en\_only & 0.026 & -0.020 & 0.073 & 0.308 & 0.306 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & bn & 0.300 & full\_lang & en\_gate+lang\_thr & 0.046 & 0.007 & 0.093 & 0.038 & 0.038 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & bn & 0.300 & pooled+mondrian & pooled+global & -0.007 & -0.020 & 0.000 & 0.742 & 0.749 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & bn & 0.300 & twopart\_lang & full\_lang & 0.020 & -0.007 & 0.053 & 0.220 & 0.248 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & bn & 0.300 & twopart\_lang & lang\_thr:max\_entropy & -0.007 & -0.040 & 0.026 & 0.848 & 0.862 & 10000 & False \\
+qwen2.5-1.5b & paired\_tests (acc diff) & bn & 0.300 & twopart\_lang\_top5 & full\_lang & -0.007 & -0.040 & 0.026 & 0.872 & 0.837 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & en & -- & gate\_lang & max\_entropy & -0.019 & -0.047 & 0.008 & 0.204 & 0.184 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & en & -- & gate\_en & max\_entropy & -0.019 & -0.047 & 0.008 & 0.202 & 0.176 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & en & -- & gate\_lang & gate\_en & 0.000 & 0.000 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & en & -- & gate\_pooled & gate\_en & 0.002 & -0.013 & 0.018 & 0.820 & 0.804 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & en & -- & probe\_en & max\_entropy & -0.007 & -0.037 & 0.022 & 0.660 & 0.644 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & en & -- & gate\_lang & gate\_lang\_no\_bm25 & -0.003 & -0.022 & 0.015 & 0.776 & 0.756 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & en & -- & gate\_lang & gate\_lang\_no\_question & -0.009 & -0.025 & 0.007 & 0.368 & 0.309 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & en & -- & gate\_lang & gate\_lang\_no\_bm25+question & -0.024 & -0.048 & -0.003 & 0.034 & 0.025 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & en & -- & twopart\_lang & gate\_lang & 0.012 & 0.002 & 0.021 & 0.024 & 0.016 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & en & -- & twopart\_lang & max\_entropy & -0.007 & -0.034 & 0.020 & 0.574 & 0.632 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & en & -- & twopart\_lang\_top5 & gate\_lang & 0.013 & -0.001 & 0.028 & 0.040 & 0.061 & 10000 & True \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & hi & -- & gate\_lang & max\_entropy & 0.004 & -0.029 & 0.036 & 0.842 & 0.847 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & hi & -- & gate\_en & max\_entropy & 0.012 & -0.019 & 0.042 & 0.472 & 0.483 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & hi & -- & gate\_lang & gate\_en & -0.008 & -0.035 & 0.019 & 0.612 & 0.578 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & hi & -- & gate\_pooled & gate\_en & -0.007 & -0.026 & 0.010 & 0.490 & 0.441 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & hi & -- & probe\_en & max\_entropy & -0.002 & -0.033 & 0.028 & 0.824 & 0.892 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & hi & -- & gate\_lang & gate\_lang\_no\_xling & -0.006 & -0.016 & 0.002 & 0.156 & 0.152 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & hi & -- & gate\_lang & gate\_lang\_no\_bm25 & 0.005 & -0.007 & 0.016 & 0.420 & 0.413 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & hi & -- & gate\_lang & gate\_lang\_no\_question & -0.006 & -0.020 & 0.008 & 0.374 & 0.407 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & hi & -- & gate\_lang & gate\_lang\_no\_bm25+question & 0.004 & -0.016 & 0.023 & 0.804 & 0.761 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & hi & -- & twopart\_lang & gate\_lang & -0.000 & -0.016 & 0.015 & 0.992 & 0.978 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & hi & -- & twopart\_lang & max\_entropy & 0.004 & -0.030 & 0.036 & 0.880 & 0.852 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & hi & -- & twopart\_lang\_top5 & gate\_lang & 0.006 & -0.017 & 0.030 & 0.574 & 0.605 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & te & -- & gate\_lang & max\_entropy & -0.006 & -0.025 & 0.014 & 0.534 & 0.541 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & te & -- & gate\_en & max\_entropy & -0.008 & -0.023 & 0.007 & 0.302 & 0.348 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & te & -- & gate\_lang & gate\_en & 0.001 & -0.011 & 0.014 & 0.876 & 0.863 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & te & -- & gate\_pooled & gate\_en & 0.004 & -0.006 & 0.014 & 0.446 & 0.453 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & te & -- & probe\_en & max\_entropy & -0.009 & -0.032 & 0.014 & 0.456 & 0.469 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & te & -- & gate\_lang & gate\_lang\_no\_xling & -0.002 & -0.012 & 0.011 & 0.712 & 0.682 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & te & -- & gate\_lang & gate\_lang\_no\_bm25 & 0.001 & -0.009 & 0.011 & 0.892 & 0.908 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & te & -- & gate\_lang & gate\_lang\_no\_question & 0.003 & -0.004 & 0.011 & 0.378 & 0.332 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & te & -- & gate\_lang & gate\_lang\_no\_bm25+question & 0.008 & -0.002 & 0.019 & 0.170 & 0.143 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & te & -- & twopart\_lang & gate\_lang & 0.003 & -0.008 & 0.015 & 0.554 & 0.557 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & te & -- & twopart\_lang & max\_entropy & -0.003 & -0.022 & 0.017 & 0.836 & 0.798 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & te & -- & twopart\_lang\_top5 & gate\_lang & 0.008 & -0.009 & 0.027 & 0.422 & 0.399 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & bn & -- & gate\_lang & max\_entropy & 0.012 & -0.013 & 0.037 & 0.320 & 0.364 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & bn & -- & gate\_en & max\_entropy & 0.004 & -0.019 & 0.028 & 0.750 & 0.758 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & bn & -- & gate\_lang & gate\_en & 0.008 & -0.006 & 0.024 & 0.288 & 0.257 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & bn & -- & gate\_pooled & gate\_en & 0.003 & -0.010 & 0.017 & 0.660 & 0.622 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & bn & -- & probe\_en & max\_entropy & 0.005 & -0.017 & 0.027 & 0.688 & 0.674 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & bn & -- & gate\_lang & gate\_lang\_no\_xling & 0.000 & -0.001 & 0.000 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & bn & -- & gate\_lang & gate\_lang\_no\_bm25 & 0.012 & -0.005 & 0.031 & 0.180 & 0.152 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & bn & -- & gate\_lang & gate\_lang\_no\_question & -0.006 & -0.018 & 0.006 & 0.350 & 0.401 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & bn & -- & gate\_lang & gate\_lang\_no\_bm25+question & 0.010 & -0.012 & 0.034 & 0.332 & 0.362 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & bn & -- & twopart\_lang & gate\_lang & 0.013 & 0.003 & 0.023 & 0.006 & 0.006 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & bn & -- & twopart\_lang & max\_entropy & 0.025 & 0.002 & 0.047 & 0.012 & 0.029 & 10000 & False \\
+qwen2.5-1.5b & paired\_auc\_tests (budget-AUC diff) & bn & -- & twopart\_lang\_top5 & gate\_lang & -0.003 & -0.014 & 0.007 & 0.490 & 0.516 & 10000 & False \\
+qwen2.5-1.5b & adaptive\_rag\_tests (acc diff) & en & 0.200 & adaptive\_rag & always\_rag & 0.000 & -0.040 & 0.040 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-1.5b & adaptive\_rag\_tests (acc diff) & en & 0.200 & adaptive\_rag & max\_entropy@matched\_budget & 0.013 & -0.026 & 0.053 & 0.626 & 0.633 & 10000 & False \\
+qwen2.5-1.5b & adaptive\_rag\_tests (acc diff) & en & 0.200 & adaptive\_rag & LAG full\_lang (alpha=0.2) & 0.033 & 0.000 & 0.066 & 0.062 & 0.061 & 10000 & False \\
+qwen2.5-1.5b & adaptive\_rag\_tests (acc diff) & en & 0.200 & adaptive\_rag & max\_entropy lang\_thr (alpha=0.2) & 0.000 & -0.033 & 0.040 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-1.5b & adaptive\_rag\_tests (acc diff) & hi & 0.200 & adaptive\_rag & always\_rag & -0.040 & -0.079 & 0.000 & 0.086 & 0.070 & 10000 & False \\
+qwen2.5-1.5b & adaptive\_rag\_tests (acc diff) & hi & 0.200 & adaptive\_rag & max\_entropy@matched\_budget & 0.000 & -0.046 & 0.046 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-1.5b & adaptive\_rag\_tests (acc diff) & hi & 0.200 & adaptive\_rag & LAG full\_lang (alpha=0.2) & -0.007 & -0.053 & 0.040 & 0.944 & 0.899 & 10000 & False \\
+qwen2.5-1.5b & adaptive\_rag\_tests (acc diff) & hi & 0.200 & adaptive\_rag & max\_entropy lang\_thr (alpha=0.2) & -0.013 & -0.060 & 0.033 & 0.654 & 0.662 & 10000 & False \\
+qwen2.5-1.5b & adaptive\_rag\_tests (acc diff) & te & 0.200 & adaptive\_rag & always\_rag & -0.007 & -0.020 & 0.000 & 0.758 & 0.745 & 10000 & False \\
+qwen2.5-1.5b & adaptive\_rag\_tests (acc diff) & te & 0.200 & adaptive\_rag & max\_entropy@matched\_budget & 0.000 & -0.020 & 0.020 & 1.000 & 1.000 & 10000 & False \\
+qwen2.5-1.5b & adaptive\_rag\_tests (acc diff) & te & 0.200 & adaptive\_rag & LAG full\_lang (alpha=0.2) & 0.020 & -0.007 & 0.053 & 0.254 & 0.254 & 10000 & False \\
+qwen2.5-1.5b & adaptive\_rag\_tests (acc diff) & te & 0.200 & adaptive\_rag & max\_entropy lang\_thr (alpha=0.2) & -0.007 & -0.020 & 0.000 & 0.758 & 0.745 & 10000 & False \\
+qwen2.5-1.5b & adaptive\_rag\_tests (acc diff) & bn & 0.200 & adaptive\_rag & always\_rag & -0.046 & -0.086 & -0.013 & 0.012 & 0.015 & 10000 & False \\
+qwen2.5-1.5b & adaptive\_rag\_tests (acc diff) & bn & 0.200 & adaptive\_rag & max\_entropy@matched\_budget & -0.020 & -0.066 & 0.020 & 0.434 & 0.447 & 10000 & False \\
+qwen2.5-1.5b & adaptive\_rag\_tests (acc diff) & bn & 0.200 & adaptive\_rag & LAG full\_lang (alpha=0.2) & -0.013 & -0.053 & 0.020 & 0.630 & 0.584 & 10000 & False \\
+qwen2.5-1.5b & adaptive\_rag\_tests (acc diff) & bn & 0.200 & adaptive\_rag & max\_entropy lang\_thr (alpha=0.2) & -0.026 & -0.066 & 0.013 & 0.244 & 0.258 & 10000 & False \\
+qwen2.5-1.5b & adaptive\_rag budget-AUC diff vs max entropy & en & -- & base\_adaptive\_rag & max\_entropy & -0.006 & -0.030 & 0.017 & 0.632 & 0.648 & 10000 & False \\
+qwen2.5-1.5b & adaptive\_rag budget-AUC diff vs max entropy & hi & -- & base\_adaptive\_rag & max\_entropy & -0.004 & -0.034 & 0.025 & 0.770 & 0.766 & 10000 & False \\
+qwen2.5-1.5b & adaptive\_rag budget-AUC diff vs max entropy & te & -- & base\_adaptive\_rag & max\_entropy & -0.012 & -0.029 & 0.003 & 0.136 & 0.134 & 10000 & False \\
+qwen2.5-1.5b & adaptive\_rag budget-AUC diff vs max entropy & bn & -- & base\_adaptive\_rag & max\_entropy & -0.007 & -0.032 & 0.017 & 0.524 & 0.526 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / all & hi & -- & max\_entropy & en & -0.083 & -0.152 & -0.015 & 0.006 & 0.017 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / all & te & -- & max\_entropy & en & -0.105 & -0.184 & -0.024 & 0.018 & 0.011 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / all & bn & -- & max\_entropy & en & 0.005 & -0.064 & 0.072 & 0.876 & 0.892 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / native & hi & -- & max\_entropy & en & -0.113 & -0.199 & -0.026 & 0.010 & 0.011 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / native & te & -- & max\_entropy & en & -0.104 & -0.202 & -0.006 & 0.042 & 0.037 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / native & bn & -- & max\_entropy & en & -0.001 & -0.087 & 0.081 & 0.976 & 0.978 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / parallel & hi & -- & max\_entropy & en & -0.045 & -0.171 & 0.079 & 0.410 & 0.472 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / parallel & te & -- & max\_entropy & en & 0.082 & -0.059 & 0.220 & 0.236 & 0.223 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / parallel & bn & -- & max\_entropy & en & -0.024 & -0.150 & 0.101 & 0.694 & 0.708 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / all & hi & -- & max\_entropy & en & -0.139 & -0.300 & 0.014 & 0.068 & 0.074 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / all & te & -- & max\_entropy & en & -0.155 & -0.504 & 0.164 & 0.336 & 0.338 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / all & bn & -- & max\_entropy & en & -0.128 & -0.291 & 0.020 & 0.096 & 0.100 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / native & hi & -- & max\_entropy & en & -0.012 & -0.264 & 0.186 & 0.950 & 0.957 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / native & te & -- & max\_entropy & en & -0.555 & -0.825 & -0.327 & 0.000 & 0.000 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / native & bn & -- & max\_entropy & en & -0.140 & -0.334 & 0.043 & 0.128 & 0.128 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & hi & -- & max\_entropy & en & -0.179 & -0.385 & 0.040 & 0.106 & 0.099 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & te & -- & max\_entropy & en & 0.183 & 0.074 & 0.297 & 0.000 & 0.001 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & bn & -- & max\_entropy & en & -0.125 & -0.499 & 0.189 & 0.391 & 0.417 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / all & hi & -- & mean\_entropy & en & -0.092 & -0.162 & -0.024 & 0.006 & 0.007 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / all & te & -- & mean\_entropy & en & -0.013 & -0.096 & 0.069 & 0.770 & 0.758 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / all & bn & -- & mean\_entropy & en & -0.047 & -0.114 & 0.021 & 0.162 & 0.175 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / native & hi & -- & mean\_entropy & en & -0.070 & -0.154 & 0.016 & 0.116 & 0.108 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / native & te & -- & mean\_entropy & en & -0.083 & -0.178 & 0.018 & 0.108 & 0.107 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / native & bn & -- & mean\_entropy & en & -0.050 & -0.135 & 0.036 & 0.250 & 0.254 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / parallel & hi & -- & mean\_entropy & en & -0.148 & -0.271 & -0.024 & 0.020 & 0.018 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / parallel & te & -- & mean\_entropy & en & -0.034 & -0.294 & 0.214 & 0.787 & 0.778 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / parallel & bn & -- & mean\_entropy & en & -0.072 & -0.203 & 0.060 & 0.314 & 0.282 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / all & hi & -- & mean\_entropy & en & -0.244 & -0.468 & -0.030 & 0.026 & 0.024 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / all & te & -- & mean\_entropy & en & -0.267 & -0.610 & 0.065 & 0.124 & 0.111 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / all & bn & -- & mean\_entropy & en & -0.227 & -0.435 & -0.040 & 0.012 & 0.019 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / native & hi & -- & mean\_entropy & en & -0.206 & -0.686 & 0.152 & 0.314 & 0.315 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / native & te & -- & mean\_entropy & en & -0.333 & -0.818 & -0.044 & 0.002 & 0.004 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / native & bn & -- & mean\_entropy & en & -0.221 & -0.462 & 0.007 & 0.068 & 0.058 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & hi & -- & mean\_entropy & en & -0.237 & -0.534 & 0.055 & 0.108 & 0.107 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & te & -- & mean\_entropy & en & -0.162 & -0.749 & 0.191 & 0.654 & 0.689 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & bn & -- & mean\_entropy & en & -0.280 & -0.782 & 0.093 & 0.157 & 0.167 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / all & hi & -- & perplexity & en & -0.077 & -0.147 & -0.008 & 0.028 & 0.029 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / all & te & -- & perplexity & en & 0.006 & -0.081 & 0.092 & 0.870 & 0.905 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / all & bn & -- & perplexity & en & -0.082 & -0.149 & -0.013 & 0.024 & 0.022 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / native & hi & -- & perplexity & en & -0.039 & -0.126 & 0.047 & 0.350 & 0.378 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / native & te & -- & perplexity & en & -0.052 & -0.151 & 0.051 & 0.320 & 0.322 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / native & bn & -- & perplexity & en & -0.073 & -0.158 & 0.014 & 0.094 & 0.099 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / parallel & hi & -- & perplexity & en & -0.156 & -0.276 & -0.039 & 0.012 & 0.010 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / parallel & te & -- & perplexity & en & -0.056 & -0.303 & 0.181 & 0.647 & 0.616 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / parallel & bn & -- & perplexity & en & -0.099 & -0.229 & 0.034 & 0.164 & 0.149 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / all & hi & -- & perplexity & en & -0.203 & -0.422 & -0.002 & 0.050 & 0.047 & 10000 & True \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / all & te & -- & perplexity & en & -0.232 & -0.538 & 0.065 & 0.134 & 0.116 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / all & bn & -- & perplexity & en & -0.213 & -0.433 & -0.012 & 0.030 & 0.037 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / native & hi & -- & perplexity & en & -0.180 & -0.633 & 0.155 & 0.362 & 0.362 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / native & te & -- & perplexity & en & -0.347 & -0.826 & -0.058 & 0.002 & 0.001 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / native & bn & -- & perplexity & en & -0.194 & -0.450 & 0.043 & 0.114 & 0.110 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & hi & -- & perplexity & en & -0.192 & -0.475 & 0.081 & 0.162 & 0.167 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & te & -- & perplexity & en & -0.106 & -0.613 & 0.200 & 0.700 & 0.728 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & bn & -- & perplexity & en & -0.291 & -0.817 & 0.121 & 0.157 & 0.162 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / all & hi & -- & probe\_en & en & -0.088 & -0.156 & -0.020 & 0.014 & 0.013 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / all & te & -- & probe\_en & en & 0.069 & -0.020 & 0.159 & 0.122 & 0.128 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / all & bn & -- & probe\_en & en & -0.073 & -0.143 & -0.004 & 0.040 & 0.039 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / native & hi & -- & probe\_en & en & -0.012 & -0.097 & 0.077 & 0.794 & 0.795 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / native & te & -- & probe\_en & en & 0.096 & -0.009 & 0.200 & 0.082 & 0.070 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / native & bn & -- & probe\_en & en & -0.038 & -0.124 & 0.047 & 0.408 & 0.400 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / parallel & hi & -- & probe\_en & en & -0.172 & -0.287 & -0.056 & 0.000 & 0.004 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / parallel & te & -- & probe\_en & en & -0.210 & -0.432 & 0.007 & 0.060 & 0.059 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) helps / parallel & bn & -- & probe\_en & en & -0.147 & -0.283 & -0.008 & 0.032 & 0.038 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / all & hi & -- & probe\_en & en & -0.062 & -0.238 & 0.094 & 0.492 & 0.466 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / all & te & -- & probe\_en & en & -0.224 & -0.498 & 0.097 & 0.142 & 0.139 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / all & bn & -- & probe\_en & en & -0.155 & -0.315 & -0.006 & 0.030 & 0.042 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / native & hi & -- & probe\_en & en & 0.169 & 0.056 & 0.286 & 0.004 & 0.003 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / native & te & -- & probe\_en & en & -0.313 & -0.555 & -0.139 & 0.000 & 0.000 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / native & bn & -- & probe\_en & en & -0.112 & -0.297 & 0.063 & 0.160 & 0.210 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & hi & -- & probe\_en & en & -0.232 & -0.443 & -0.028 & 0.020 & 0.027 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & te & -- & probe\_en & en & -0.169 & -0.687 & 0.186 & 0.538 & 0.586 & 10000 & False \\
+qwen2.5-1.5b & rq1\_diff (AUC Indic - English) cb\_wrong / parallel & bn & -- & probe\_en & en & -0.188 & -0.733 & 0.112 & 0.352 & 0.376 & 10000 & False \\
+\bottomrule
+\end{tabular}
+\end{table}

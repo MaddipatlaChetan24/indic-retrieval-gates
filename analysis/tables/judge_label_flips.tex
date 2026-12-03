@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Gain labels recomputed with human judge labels on the judge sample}
+\label{tab:judge_label_flips}
+\begin{tabular}{llrrrrrrrrrrr}
+\toprule
+model & lang & n\_labelled & n\_closed\_book & n\_rag & n\_correctness\_disagree & n\_auto\_helps & n\_human\_helps & n\_label\_flips\_4class & n\_helps\_flips & helps\_to\_not & not\_to\_helps & note \\
+\midrule
+qwen2.5-7b & en & 98 & 49 & 49 & 6 & 24 & 26 & 6 & 4 & 1 & 3 & unweighted judge sample (robust\_only stratum oversampled); not a population rate \\
+qwen2.5-7b & hi & 100 & 51 & 49 & 8 & 40 & 43 & 8 & 7 & 2 & 5 & unweighted judge sample (robust\_only stratum oversampled); not a population rate \\
+qwen2.5-7b & te & 96 & 48 & 48 & 7 & 21 & 25 & 7 & 4 & 0 & 4 & unweighted judge sample (robust\_only stratum oversampled); not a population rate \\
+qwen2.5-7b & bn & 100 & 52 & 48 & 12 & 27 & 33 & 12 & 10 & 2 & 8 & unweighted judge sample (robust\_only stratum oversampled); not a population rate \\
+qwen2.5-7b & all & 394 & 200 & 194 & 33 & 112 & 127 & 33 & 25 & 5 & 20 & unweighted judge sample (robust\_only stratum oversampled); not a population rate \\
+\bottomrule
+\end{tabular}
+\end{table}

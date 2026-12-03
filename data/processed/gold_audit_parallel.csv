@@ -1,0 +1,31 @@
+id,question_en,answers_en,verdict,note
+par-0239,What is the daily energy generation capacity of Nagarjuna Sagar dam?,815.6 MW,ambiguous,asks daily generation; gold is installed capacity (MW)
+par-0144,Who was the first Vice Chancellor of Rajshahi University of Engineering and Technology?,Itrat Hossain Zuberi,wrong,"Zuberi was first VC of Rajshahi University, not RUET (likely entity confusion)"
+par-0306,In which year was the Hindu College established?,20 January 1817,ok,"Hindu College Calcutta 1817; full date as gold, year-only answers may miss"
+par-0469,Which empire ruled Tibet after the fall of the Qing Dynasty?,Government of the Republic of China,ambiguous,contested history; Tibet de facto independent 1912-1950
+par-0204,Who is the director for Major Chandrakanth movie?,K. Raghavendra Rao,ok,
+par-0052,What was the official language of the Khilji dynasty?,Khalaj,wrong,court/official language was Persian; Khalaj is the dynasty's ethnic language
+par-0126,What is the national animal of India?,bird,wrong,"gold ""bird"" is nonsensical; national animal is the tiger"
+par-0053,Who is the first captain of Indian national cricket team?,Ajit Wadekar,wrong,first Test captain C. K. Nayudu (1932); Wadekar was first ODI captain
+par-0005,Who is the daughter of the king Janaka?,Sita,ok,
+par-0178,When was Paritala Ravi born?,30 August 1958,ok,not independently verified
+par-0050,Who is the writer of the movie Bahubali?,K. V. Vijayendra Prasad,ok,story writer; screenplay credited to Rajamouli
+par-0020,What is the Bengali term for the word transgender?,shamakami,wrong,"samakami = homosexual, not transgender"
+par-0362,Which is the largest city in UAE?,Dubai,ok,
+par-0393,Which city in the Andaman Islands has an airport?,Port Blair,ok,
+par-0117,Which is the first mobile tower built in Sangam mandal?,Madurai telecom,wrong,"gold ""Madurai telecom"" does not answer the question"
+par-0138,Which is the biggest river in Sri Potti Sriramulu Nellore district?,River Pennar,ok,
+par-0301,How many acres of forest land is there in Visakhapatnam district?,70.70 square kilometers,ambiguous,asks acres; gold in square kilometres
+par-0212,Who is the lead actor in Swagatham movie?,"Jayaram, Urvasi, Ashokan and Parvathy",ambiguous,gold is one string listing 4 actors; lead is Jayaram
+par-0056,What is the duration of the movie Temper?,147 minutes,ok,not independently verified
+par-0014,In which district of Tamil Nadu is the city of Coimbatore located?,Coimbatore district,ok,trivial
+par-0259,When was the Bengali physicist Chanchal Kumar Majumdar born?,11 August 1938,ok,not independently verified
+par-0051,"What is the year of birth of Bengali writer, editor and social worker Mohammad Lutfar Rahman?",12 September 1965,ambiguous,suspicious date; known writer Mohammad Lutfar Rahman born 1889 (not verified)
+par-0184,Tulluru mandal comes under which state?,Andhra Pradesh,ok,
+par-0474,Which is the largest city of Sylhet division in terms of size?,Sylhet,ok,
+par-0461,When was the movie Bhadrinath released?,10 June 2011,ok,
+par-0152,What is the first movie released in Telugu?,Bhishma Pratigna,ambiguous,first Telugu silent film; first talkie is Bhakta Prahlada (1932)
+par-0382,What is the current population of Himachal Pradesh?,"6,856,509",ambiguous,"time-sensitive (""current""); differs from final 2011 census figure"
+par-0403,What is the name of Tamil film industry?,Kollywood,ok,
+par-0197,Which company produced the movie Rakshana?,Annapurna Studios,ok,not independently verified
+par-0055,What is the name of the current president of Burkina Faso?,Roch Marc Christian Kaboré,ambiguous,time-sensitive; Kaboré ousted Jan 2022

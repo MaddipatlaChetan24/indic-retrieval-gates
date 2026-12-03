@@ -1,0 +1,6 @@
+model,lang,n_labelled,n_closed_book,n_rag,n_correctness_disagree,n_auto_helps,n_human_helps,n_label_flips_4class,n_helps_flips,helps_to_not,not_to_helps,note
+qwen2.5-7b,en,98,49,49,6,24,26,6,4,1,3,unweighted judge sample (robust_only stratum oversampled); not a population rate
+qwen2.5-7b,hi,100,51,49,8,40,43,8,7,2,5,unweighted judge sample (robust_only stratum oversampled); not a population rate
+qwen2.5-7b,te,96,48,48,7,21,25,7,4,0,4,unweighted judge sample (robust_only stratum oversampled); not a population rate
+qwen2.5-7b,bn,100,52,48,12,27,33,12,10,2,8,unweighted judge sample (robust_only stratum oversampled); not a population rate
+qwen2.5-7b,all,394,200,194,33,112,127,33,25,5,20,unweighted judge sample (robust_only stratum oversampled); not a population rate

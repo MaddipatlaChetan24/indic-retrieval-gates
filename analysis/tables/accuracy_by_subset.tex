@@ -1,0 +1,264 @@
+\begin{table}[t]
+\centering
+\small
+\caption{In-Accuracy by language and question subset}
+\label{tab:accuracy_by_subset}
+\begin{tabular}{llrrrrrrrr}
+\toprule
+model & lang & subset & split & pass & gold & n & in\_acc & lo & hi \\
+\midrule
+qwen2.5-7b & en & all & all & cb & English gold & 802 & 0.234 & 0.204 & 0.266 \\
+qwen2.5-7b & en & all & all & rag & English gold & 802 & 0.408 & 0.374 & 0.441 \\
+qwen2.5-7b & en & all & test & cb & English gold & 151 & 0.212 & 0.146 & 0.272 \\
+qwen2.5-7b & en & all & test & rag & English gold & 151 & 0.377 & 0.305 & 0.457 \\
+qwen2.5-7b & en & native & all & cb & English gold & 500 & 0.250 & 0.210 & 0.286 \\
+qwen2.5-7b & en & native & all & rag & English gold & 500 & 0.390 & 0.348 & 0.432 \\
+qwen2.5-7b & en & native & test & cb & English gold & 100 & 0.200 & 0.130 & 0.280 \\
+qwen2.5-7b & en & native & test & rag & English gold & 100 & 0.380 & 0.290 & 0.480 \\
+qwen2.5-7b & en & parallel & all & cb & English gold & 302 & 0.209 & 0.166 & 0.252 \\
+qwen2.5-7b & en & parallel & all & rag & English gold & 302 & 0.437 & 0.381 & 0.493 \\
+qwen2.5-7b & en & parallel & test & cb & English gold & 51 & 0.235 & 0.137 & 0.353 \\
+qwen2.5-7b & en & parallel & test & rag & English gold & 51 & 0.373 & 0.235 & 0.510 \\
+qwen2.5-7b & hi & all & all & cb & language gold (+en aliases, script-robust) & 802 & 0.079 & 0.060 & 0.097 \\
+qwen2.5-7b & hi & all & all & rag & language gold (+en aliases, script-robust) & 802 & 0.327 & 0.296 & 0.360 \\
+qwen2.5-7b & hi & all & all & tr & English gold (human; MT soft gold on native) & 802 & 0.155 & 0.130 & 0.181 \\
+qwen2.5-7b & hi & all & all & tr\_no\_mt & English gold, human only & 802 & 0.140 & 0.116 & 0.163 \\
+qwen2.5-7b & hi & all & test & cb & language gold (+en aliases, script-robust) & 151 & 0.086 & 0.046 & 0.132 \\
+qwen2.5-7b & hi & all & test & rag & language gold (+en aliases, script-robust) & 151 & 0.424 & 0.344 & 0.503 \\
+qwen2.5-7b & hi & all & test & tr & English gold (human; MT soft gold on native) & 151 & 0.172 & 0.113 & 0.238 \\
+qwen2.5-7b & hi & all & test & tr\_no\_mt & English gold, human only & 151 & 0.146 & 0.093 & 0.205 \\
+qwen2.5-7b & hi & native & all & cb & language gold (+en aliases, script-robust) & 500 & 0.068 & 0.046 & 0.090 \\
+qwen2.5-7b & hi & native & all & rag & language gold (+en aliases, script-robust) & 500 & 0.406 & 0.364 & 0.448 \\
+qwen2.5-7b & hi & native & all & tr & English gold (human; MT soft gold on native) & 500 & 0.122 & 0.096 & 0.152 \\
+qwen2.5-7b & hi & native & all & tr\_no\_mt & English gold, human only & 500 & 0.098 & 0.074 & 0.124 \\
+qwen2.5-7b & hi & native & test & cb & language gold (+en aliases, script-robust) & 100 & 0.080 & 0.030 & 0.130 \\
+qwen2.5-7b & hi & native & test & rag & language gold (+en aliases, script-robust) & 100 & 0.490 & 0.390 & 0.600 \\
+qwen2.5-7b & hi & native & test & tr & English gold (human; MT soft gold on native) & 100 & 0.140 & 0.080 & 0.210 \\
+qwen2.5-7b & hi & native & test & tr\_no\_mt & English gold, human only & 100 & 0.100 & 0.050 & 0.160 \\
+qwen2.5-7b & hi & parallel & all & cb & language gold (+en aliases, script-robust) & 302 & 0.096 & 0.063 & 0.129 \\
+qwen2.5-7b & hi & parallel & all & rag & language gold (+en aliases, script-robust) & 302 & 0.195 & 0.149 & 0.242 \\
+qwen2.5-7b & hi & parallel & all & tr & English gold (human; MT soft gold on native) & 302 & 0.209 & 0.166 & 0.252 \\
+qwen2.5-7b & hi & parallel & all & tr\_no\_mt & English gold, human only & 302 & 0.209 & 0.166 & 0.252 \\
+qwen2.5-7b & hi & parallel & test & cb & language gold (+en aliases, script-robust) & 51 & 0.098 & 0.020 & 0.176 \\
+qwen2.5-7b & hi & parallel & test & rag & language gold (+en aliases, script-robust) & 51 & 0.294 & 0.176 & 0.412 \\
+qwen2.5-7b & hi & parallel & test & tr & English gold (human; MT soft gold on native) & 51 & 0.235 & 0.137 & 0.353 \\
+qwen2.5-7b & hi & parallel & test & tr\_no\_mt & English gold, human only & 51 & 0.235 & 0.137 & 0.353 \\
+qwen2.5-7b & te & all & all & cb & language gold (+en aliases, script-robust) & 802 & 0.047 & 0.032 & 0.064 \\
+qwen2.5-7b & te & all & all & rag & language gold (+en aliases, script-robust) & 802 & 0.209 & 0.181 & 0.236 \\
+qwen2.5-7b & te & all & all & tr & English gold (human; MT soft gold on native) & 802 & 0.142 & 0.116 & 0.166 \\
+qwen2.5-7b & te & all & all & tr\_no\_mt & English gold, human only & 802 & 0.130 & 0.105 & 0.153 \\
+qwen2.5-7b & te & all & test & cb & language gold (+en aliases, script-robust) & 151 & 0.040 & 0.013 & 0.073 \\
+qwen2.5-7b & te & all & test & rag & language gold (+en aliases, script-robust) & 151 & 0.219 & 0.152 & 0.285 \\
+qwen2.5-7b & te & all & test & tr & English gold (human; MT soft gold on native) & 151 & 0.146 & 0.086 & 0.199 \\
+qwen2.5-7b & te & all & test & tr\_no\_mt & English gold, human only & 151 & 0.126 & 0.073 & 0.179 \\
+qwen2.5-7b & te & native & all & cb & language gold (+en aliases, script-robust) & 500 & 0.034 & 0.020 & 0.050 \\
+qwen2.5-7b & te & native & all & rag & language gold (+en aliases, script-robust) & 500 & 0.298 & 0.258 & 0.340 \\
+qwen2.5-7b & te & native & all & tr & English gold (human; MT soft gold on native) & 500 & 0.102 & 0.076 & 0.128 \\
+qwen2.5-7b & te & native & all & tr\_no\_mt & English gold, human only & 500 & 0.082 & 0.058 & 0.108 \\
+qwen2.5-7b & te & native & test & cb & language gold (+en aliases, script-robust) & 100 & 0.010 & 0.000 & 0.030 \\
+qwen2.5-7b & te & native & test & rag & language gold (+en aliases, script-robust) & 100 & 0.300 & 0.220 & 0.390 \\
+qwen2.5-7b & te & native & test & tr & English gold (human; MT soft gold on native) & 100 & 0.100 & 0.050 & 0.160 \\
+qwen2.5-7b & te & native & test & tr\_no\_mt & English gold, human only & 100 & 0.070 & 0.030 & 0.120 \\
+qwen2.5-7b & te & parallel & all & cb & language gold (+en aliases, script-robust) & 302 & 0.070 & 0.043 & 0.099 \\
+qwen2.5-7b & te & parallel & all & rag & language gold (+en aliases, script-robust) & 302 & 0.063 & 0.036 & 0.096 \\
+qwen2.5-7b & te & parallel & all & tr & English gold (human; MT soft gold on native) & 302 & 0.209 & 0.166 & 0.252 \\
+qwen2.5-7b & te & parallel & all & tr\_no\_mt & English gold, human only & 302 & 0.209 & 0.166 & 0.252 \\
+qwen2.5-7b & te & parallel & test & cb & language gold (+en aliases, script-robust) & 51 & 0.098 & 0.020 & 0.176 \\
+qwen2.5-7b & te & parallel & test & rag & language gold (+en aliases, script-robust) & 51 & 0.059 & 0.000 & 0.137 \\
+qwen2.5-7b & te & parallel & test & tr & English gold (human; MT soft gold on native) & 51 & 0.235 & 0.137 & 0.353 \\
+qwen2.5-7b & te & parallel & test & tr\_no\_mt & English gold, human only & 51 & 0.235 & 0.137 & 0.353 \\
+qwen2.5-7b & bn & all & all & cb & language gold (+en aliases, script-robust) & 802 & 0.099 & 0.079 & 0.118 \\
+qwen2.5-7b & bn & all & all & rag & language gold (+en aliases, script-robust) & 802 & 0.315 & 0.286 & 0.348 \\
+qwen2.5-7b & bn & all & all & tr & English gold (human; MT soft gold on native) & 802 & 0.218 & 0.191 & 0.248 \\
+qwen2.5-7b & bn & all & all & tr\_no\_mt & English gold, human only & 802 & 0.177 & 0.152 & 0.203 \\
+qwen2.5-7b & bn & all & test & cb & language gold (+en aliases, script-robust) & 151 & 0.126 & 0.073 & 0.185 \\
+qwen2.5-7b & bn & all & test & rag & language gold (+en aliases, script-robust) & 151 & 0.338 & 0.265 & 0.411 \\
+qwen2.5-7b & bn & all & test & tr & English gold (human; MT soft gold on native) & 151 & 0.245 & 0.179 & 0.318 \\
+qwen2.5-7b & bn & all & test & tr\_no\_mt & English gold, human only & 151 & 0.212 & 0.146 & 0.278 \\
+qwen2.5-7b & bn & native & all & cb & language gold (+en aliases, script-robust) & 500 & 0.100 & 0.074 & 0.128 \\
+qwen2.5-7b & bn & native & all & rag & language gold (+en aliases, script-robust) & 500 & 0.414 & 0.372 & 0.458 \\
+qwen2.5-7b & bn & native & all & tr & English gold (human; MT soft gold on native) & 500 & 0.224 & 0.188 & 0.260 \\
+qwen2.5-7b & bn & native & all & tr\_no\_mt & English gold, human only & 500 & 0.158 & 0.128 & 0.190 \\
+qwen2.5-7b & bn & native & test & cb & language gold (+en aliases, script-robust) & 100 & 0.140 & 0.080 & 0.210 \\
+qwen2.5-7b & bn & native & test & rag & language gold (+en aliases, script-robust) & 100 & 0.420 & 0.330 & 0.520 \\
+qwen2.5-7b & bn & native & test & tr & English gold (human; MT soft gold on native) & 100 & 0.250 & 0.180 & 0.340 \\
+qwen2.5-7b & bn & native & test & tr\_no\_mt & English gold, human only & 100 & 0.200 & 0.130 & 0.290 \\
+qwen2.5-7b & bn & parallel & all & cb & language gold (+en aliases, script-robust) & 302 & 0.096 & 0.063 & 0.132 \\
+qwen2.5-7b & bn & parallel & all & rag & language gold (+en aliases, script-robust) & 302 & 0.152 & 0.113 & 0.189 \\
+qwen2.5-7b & bn & parallel & all & tr & English gold (human; MT soft gold on native) & 302 & 0.209 & 0.166 & 0.252 \\
+qwen2.5-7b & bn & parallel & all & tr\_no\_mt & English gold, human only & 302 & 0.209 & 0.166 & 0.252 \\
+qwen2.5-7b & bn & parallel & test & cb & language gold (+en aliases, script-robust) & 51 & 0.098 & 0.020 & 0.196 \\
+qwen2.5-7b & bn & parallel & test & rag & language gold (+en aliases, script-robust) & 51 & 0.176 & 0.078 & 0.294 \\
+qwen2.5-7b & bn & parallel & test & tr & English gold (human; MT soft gold on native) & 51 & 0.235 & 0.137 & 0.353 \\
+qwen2.5-7b & bn & parallel & test & tr\_no\_mt & English gold, human only & 51 & 0.235 & 0.137 & 0.353 \\
+llama3.1-8b & en & all & all & cb & English gold & 802 & 0.292 & 0.261 & 0.322 \\
+llama3.1-8b & en & all & all & rag & English gold & 802 & 0.425 & 0.390 & 0.461 \\
+llama3.1-8b & en & all & test & cb & English gold & 151 & 0.258 & 0.192 & 0.325 \\
+llama3.1-8b & en & all & test & rag & English gold & 151 & 0.364 & 0.291 & 0.444 \\
+llama3.1-8b & en & native & all & cb & English gold & 500 & 0.308 & 0.270 & 0.352 \\
+llama3.1-8b & en & native & all & rag & English gold & 500 & 0.390 & 0.346 & 0.432 \\
+llama3.1-8b & en & native & test & cb & English gold & 100 & 0.240 & 0.160 & 0.330 \\
+llama3.1-8b & en & native & test & rag & English gold & 100 & 0.320 & 0.230 & 0.410 \\
+llama3.1-8b & en & parallel & all & cb & English gold & 302 & 0.265 & 0.215 & 0.311 \\
+llama3.1-8b & en & parallel & all & rag & English gold & 302 & 0.483 & 0.427 & 0.540 \\
+llama3.1-8b & en & parallel & test & cb & English gold & 51 & 0.294 & 0.176 & 0.431 \\
+llama3.1-8b & en & parallel & test & rag & English gold & 51 & 0.451 & 0.314 & 0.588 \\
+llama3.1-8b & hi & all & all & cb & language gold (+en aliases, script-robust) & 802 & 0.142 & 0.118 & 0.166 \\
+llama3.1-8b & hi & all & all & rag & language gold (+en aliases, script-robust) & 802 & 0.388 & 0.355 & 0.424 \\
+llama3.1-8b & hi & all & all & tr & English gold (human; MT soft gold on native) & 802 & 0.193 & 0.165 & 0.221 \\
+llama3.1-8b & hi & all & all & tr\_no\_mt & English gold, human only & 802 & 0.167 & 0.141 & 0.192 \\
+llama3.1-8b & hi & all & test & cb & language gold (+en aliases, script-robust) & 151 & 0.166 & 0.106 & 0.225 \\
+llama3.1-8b & hi & all & test & rag & language gold (+en aliases, script-robust) & 151 & 0.437 & 0.364 & 0.510 \\
+llama3.1-8b & hi & all & test & tr & English gold (human; MT soft gold on native) & 151 & 0.238 & 0.172 & 0.305 \\
+llama3.1-8b & hi & all & test & tr\_no\_mt & English gold, human only & 151 & 0.212 & 0.146 & 0.278 \\
+llama3.1-8b & hi & native & all & cb & language gold (+en aliases, script-robust) & 500 & 0.120 & 0.092 & 0.148 \\
+llama3.1-8b & hi & native & all & rag & language gold (+en aliases, script-robust) & 500 & 0.488 & 0.444 & 0.532 \\
+llama3.1-8b & hi & native & all & tr & English gold (human; MT soft gold on native) & 500 & 0.150 & 0.118 & 0.184 \\
+llama3.1-8b & hi & native & all & tr\_no\_mt & English gold, human only & 500 & 0.108 & 0.080 & 0.138 \\
+llama3.1-8b & hi & native & test & cb & language gold (+en aliases, script-robust) & 100 & 0.140 & 0.070 & 0.210 \\
+llama3.1-8b & hi & native & test & rag & language gold (+en aliases, script-robust) & 100 & 0.530 & 0.430 & 0.630 \\
+llama3.1-8b & hi & native & test & tr & English gold (human; MT soft gold on native) & 100 & 0.210 & 0.130 & 0.290 \\
+llama3.1-8b & hi & native & test & tr\_no\_mt & English gold, human only & 100 & 0.170 & 0.100 & 0.250 \\
+llama3.1-8b & hi & parallel & all & cb & language gold (+en aliases, script-robust) & 302 & 0.179 & 0.136 & 0.222 \\
+llama3.1-8b & hi & parallel & all & rag & language gold (+en aliases, script-robust) & 302 & 0.222 & 0.175 & 0.272 \\
+llama3.1-8b & hi & parallel & all & tr & English gold (human; MT soft gold on native) & 302 & 0.265 & 0.215 & 0.311 \\
+llama3.1-8b & hi & parallel & all & tr\_no\_mt & English gold, human only & 302 & 0.265 & 0.215 & 0.311 \\
+llama3.1-8b & hi & parallel & test & cb & language gold (+en aliases, script-robust) & 51 & 0.216 & 0.098 & 0.333 \\
+llama3.1-8b & hi & parallel & test & rag & language gold (+en aliases, script-robust) & 51 & 0.255 & 0.137 & 0.373 \\
+llama3.1-8b & hi & parallel & test & tr & English gold (human; MT soft gold on native) & 51 & 0.294 & 0.176 & 0.431 \\
+llama3.1-8b & hi & parallel & test & tr\_no\_mt & English gold, human only & 51 & 0.294 & 0.176 & 0.431 \\
+llama3.1-8b & te & all & all & cb & language gold (+en aliases, script-robust) & 802 & 0.115 & 0.094 & 0.137 \\
+llama3.1-8b & te & all & all & rag & language gold (+en aliases, script-robust) & 802 & 0.292 & 0.258 & 0.323 \\
+llama3.1-8b & te & all & all & tr & English gold (human; MT soft gold on native) & 802 & 0.173 & 0.147 & 0.201 \\
+llama3.1-8b & te & all & all & tr\_no\_mt & English gold, human only & 802 & 0.156 & 0.131 & 0.181 \\
+llama3.1-8b & te & all & test & cb & language gold (+en aliases, script-robust) & 151 & 0.119 & 0.073 & 0.172 \\
+llama3.1-8b & te & all & test & rag & language gold (+en aliases, script-robust) & 151 & 0.318 & 0.245 & 0.391 \\
+llama3.1-8b & te & all & test & tr & English gold (human; MT soft gold on native) & 151 & 0.166 & 0.106 & 0.232 \\
+llama3.1-8b & te & all & test & tr\_no\_mt & English gold, human only & 151 & 0.146 & 0.093 & 0.205 \\
+llama3.1-8b & te & native & all & cb & language gold (+en aliases, script-robust) & 500 & 0.086 & 0.062 & 0.112 \\
+llama3.1-8b & te & native & all & rag & language gold (+en aliases, script-robust) & 500 & 0.386 & 0.346 & 0.426 \\
+llama3.1-8b & te & native & all & tr & English gold (human; MT soft gold on native) & 500 & 0.118 & 0.092 & 0.146 \\
+llama3.1-8b & te & native & all & tr\_no\_mt & English gold, human only & 500 & 0.090 & 0.066 & 0.116 \\
+llama3.1-8b & te & native & test & cb & language gold (+en aliases, script-robust) & 100 & 0.070 & 0.030 & 0.120 \\
+llama3.1-8b & te & native & test & rag & language gold (+en aliases, script-robust) & 100 & 0.410 & 0.310 & 0.510 \\
+llama3.1-8b & te & native & test & tr & English gold (human; MT soft gold on native) & 100 & 0.100 & 0.050 & 0.160 \\
+llama3.1-8b & te & native & test & tr\_no\_mt & English gold, human only & 100 & 0.070 & 0.020 & 0.120 \\
+llama3.1-8b & te & parallel & all & cb & language gold (+en aliases, script-robust) & 302 & 0.162 & 0.119 & 0.205 \\
+llama3.1-8b & te & parallel & all & rag & language gold (+en aliases, script-robust) & 302 & 0.136 & 0.096 & 0.175 \\
+llama3.1-8b & te & parallel & all & tr & English gold (human; MT soft gold on native) & 302 & 0.265 & 0.215 & 0.311 \\
+llama3.1-8b & te & parallel & all & tr\_no\_mt & English gold, human only & 302 & 0.265 & 0.215 & 0.311 \\
+llama3.1-8b & te & parallel & test & cb & language gold (+en aliases, script-robust) & 51 & 0.216 & 0.098 & 0.333 \\
+llama3.1-8b & te & parallel & test & rag & language gold (+en aliases, script-robust) & 51 & 0.137 & 0.059 & 0.235 \\
+llama3.1-8b & te & parallel & test & tr & English gold (human; MT soft gold on native) & 51 & 0.294 & 0.176 & 0.431 \\
+llama3.1-8b & te & parallel & test & tr\_no\_mt & English gold, human only & 51 & 0.294 & 0.176 & 0.431 \\
+llama3.1-8b & bn & all & all & cb & language gold (+en aliases, script-robust) & 802 & 0.160 & 0.136 & 0.185 \\
+llama3.1-8b & bn & all & all & rag & language gold (+en aliases, script-robust) & 802 & 0.370 & 0.339 & 0.404 \\
+llama3.1-8b & bn & all & all & tr & English gold (human; MT soft gold on native) & 802 & 0.253 & 0.223 & 0.283 \\
+llama3.1-8b & bn & all & all & tr\_no\_mt & English gold, human only & 802 & 0.214 & 0.187 & 0.243 \\
+llama3.1-8b & bn & all & test & cb & language gold (+en aliases, script-robust) & 151 & 0.219 & 0.152 & 0.285 \\
+llama3.1-8b & bn & all & test & rag & language gold (+en aliases, script-robust) & 151 & 0.417 & 0.338 & 0.497 \\
+llama3.1-8b & bn & all & test & tr & English gold (human; MT soft gold on native) & 151 & 0.331 & 0.258 & 0.411 \\
+llama3.1-8b & bn & all & test & tr\_no\_mt & English gold, human only & 151 & 0.272 & 0.199 & 0.344 \\
+llama3.1-8b & bn & native & all & cb & language gold (+en aliases, script-robust) & 500 & 0.178 & 0.146 & 0.212 \\
+llama3.1-8b & bn & native & all & rag & language gold (+en aliases, script-robust) & 500 & 0.472 & 0.430 & 0.518 \\
+llama3.1-8b & bn & native & all & tr & English gold (human; MT soft gold on native) & 500 & 0.246 & 0.208 & 0.286 \\
+llama3.1-8b & bn & native & all & tr\_no\_mt & English gold, human only & 500 & 0.184 & 0.150 & 0.218 \\
+llama3.1-8b & bn & native & test & cb & language gold (+en aliases, script-robust) & 100 & 0.240 & 0.160 & 0.320 \\
+llama3.1-8b & bn & native & test & rag & language gold (+en aliases, script-robust) & 100 & 0.490 & 0.400 & 0.590 \\
+llama3.1-8b & bn & native & test & tr & English gold (human; MT soft gold on native) & 100 & 0.350 & 0.260 & 0.450 \\
+llama3.1-8b & bn & native & test & tr\_no\_mt & English gold, human only & 100 & 0.260 & 0.180 & 0.350 \\
+llama3.1-8b & bn & parallel & all & cb & language gold (+en aliases, script-robust) & 302 & 0.129 & 0.093 & 0.166 \\
+llama3.1-8b & bn & parallel & all & rag & language gold (+en aliases, script-robust) & 302 & 0.202 & 0.156 & 0.248 \\
+llama3.1-8b & bn & parallel & all & tr & English gold (human; MT soft gold on native) & 302 & 0.265 & 0.215 & 0.311 \\
+llama3.1-8b & bn & parallel & all & tr\_no\_mt & English gold, human only & 302 & 0.265 & 0.215 & 0.311 \\
+llama3.1-8b & bn & parallel & test & cb & language gold (+en aliases, script-robust) & 51 & 0.176 & 0.078 & 0.294 \\
+llama3.1-8b & bn & parallel & test & rag & language gold (+en aliases, script-robust) & 51 & 0.275 & 0.157 & 0.392 \\
+llama3.1-8b & bn & parallel & test & tr & English gold (human; MT soft gold on native) & 51 & 0.294 & 0.176 & 0.431 \\
+llama3.1-8b & bn & parallel & test & tr\_no\_mt & English gold, human only & 51 & 0.294 & 0.176 & 0.431 \\
+qwen2.5-1.5b & en & all & all & cb & English gold & 802 & 0.116 & 0.095 & 0.138 \\
+qwen2.5-1.5b & en & all & all & rag & English gold & 802 & 0.324 & 0.292 & 0.355 \\
+qwen2.5-1.5b & en & all & test & cb & English gold & 151 & 0.132 & 0.079 & 0.192 \\
+qwen2.5-1.5b & en & all & test & rag & English gold & 151 & 0.291 & 0.225 & 0.364 \\
+qwen2.5-1.5b & en & native & all & cb & English gold & 500 & 0.124 & 0.096 & 0.154 \\
+qwen2.5-1.5b & en & native & all & rag & English gold & 500 & 0.294 & 0.258 & 0.334 \\
+qwen2.5-1.5b & en & native & test & cb & English gold & 100 & 0.120 & 0.060 & 0.190 \\
+qwen2.5-1.5b & en & native & test & rag & English gold & 100 & 0.250 & 0.160 & 0.330 \\
+qwen2.5-1.5b & en & parallel & all & cb & English gold & 302 & 0.103 & 0.070 & 0.136 \\
+qwen2.5-1.5b & en & parallel & all & rag & English gold & 302 & 0.374 & 0.321 & 0.427 \\
+qwen2.5-1.5b & en & parallel & test & cb & English gold & 51 & 0.157 & 0.059 & 0.275 \\
+qwen2.5-1.5b & en & parallel & test & rag & English gold & 51 & 0.373 & 0.235 & 0.510 \\
+qwen2.5-1.5b & hi & all & all & cb & language gold (+en aliases, script-robust) & 802 & 0.017 & 0.009 & 0.027 \\
+qwen2.5-1.5b & hi & all & all & rag & language gold (+en aliases, script-robust) & 802 & 0.186 & 0.161 & 0.214 \\
+qwen2.5-1.5b & hi & all & all & tr & English gold (human; MT soft gold on native) & 802 & 0.079 & 0.061 & 0.099 \\
+qwen2.5-1.5b & hi & all & all & tr\_no\_mt & English gold, human only & 802 & 0.069 & 0.052 & 0.086 \\
+qwen2.5-1.5b & hi & all & test & cb & language gold (+en aliases, script-robust) & 151 & 0.026 & 0.007 & 0.053 \\
+qwen2.5-1.5b & hi & all & test & rag & language gold (+en aliases, script-robust) & 151 & 0.232 & 0.166 & 0.298 \\
+qwen2.5-1.5b & hi & all & test & tr & English gold (human; MT soft gold on native) & 151 & 0.126 & 0.073 & 0.179 \\
+qwen2.5-1.5b & hi & all & test & tr\_no\_mt & English gold, human only & 151 & 0.099 & 0.053 & 0.146 \\
+qwen2.5-1.5b & hi & native & all & cb & language gold (+en aliases, script-robust) & 500 & 0.010 & 0.002 & 0.020 \\
+qwen2.5-1.5b & hi & native & all & rag & language gold (+en aliases, script-robust) & 500 & 0.220 & 0.184 & 0.256 \\
+qwen2.5-1.5b & hi & native & all & tr & English gold (human; MT soft gold on native) & 500 & 0.064 & 0.044 & 0.086 \\
+qwen2.5-1.5b & hi & native & all & tr\_no\_mt & English gold, human only & 500 & 0.048 & 0.030 & 0.068 \\
+qwen2.5-1.5b & hi & native & test & cb & language gold (+en aliases, script-robust) & 100 & 0.000 & 0.000 & 0.000 \\
+qwen2.5-1.5b & hi & native & test & rag & language gold (+en aliases, script-robust) & 100 & 0.240 & 0.160 & 0.320 \\
+qwen2.5-1.5b & hi & native & test & tr & English gold (human; MT soft gold on native) & 100 & 0.110 & 0.050 & 0.170 \\
+qwen2.5-1.5b & hi & native & test & tr\_no\_mt & English gold, human only & 100 & 0.070 & 0.030 & 0.120 \\
+qwen2.5-1.5b & hi & parallel & all & cb & language gold (+en aliases, script-robust) & 302 & 0.030 & 0.013 & 0.050 \\
+qwen2.5-1.5b & hi & parallel & all & rag & language gold (+en aliases, script-robust) & 302 & 0.129 & 0.093 & 0.169 \\
+qwen2.5-1.5b & hi & parallel & all & tr & English gold (human; MT soft gold on native) & 302 & 0.103 & 0.070 & 0.136 \\
+qwen2.5-1.5b & hi & parallel & all & tr\_no\_mt & English gold, human only & 302 & 0.103 & 0.070 & 0.136 \\
+qwen2.5-1.5b & hi & parallel & test & cb & language gold (+en aliases, script-robust) & 51 & 0.078 & 0.020 & 0.157 \\
+qwen2.5-1.5b & hi & parallel & test & rag & language gold (+en aliases, script-robust) & 51 & 0.216 & 0.117 & 0.333 \\
+qwen2.5-1.5b & hi & parallel & test & tr & English gold (human; MT soft gold on native) & 51 & 0.157 & 0.059 & 0.275 \\
+qwen2.5-1.5b & hi & parallel & test & tr\_no\_mt & English gold, human only & 51 & 0.157 & 0.059 & 0.275 \\
+qwen2.5-1.5b & te & all & all & cb & language gold (+en aliases, script-robust) & 802 & 0.007 & 0.002 & 0.014 \\
+qwen2.5-1.5b & te & all & all & rag & language gold (+en aliases, script-robust) & 802 & 0.087 & 0.069 & 0.107 \\
+qwen2.5-1.5b & te & all & all & tr & English gold (human; MT soft gold on native) & 802 & 0.087 & 0.069 & 0.107 \\
+qwen2.5-1.5b & te & all & all & tr\_no\_mt & English gold, human only & 802 & 0.076 & 0.059 & 0.095 \\
+qwen2.5-1.5b & te & all & test & cb & language gold (+en aliases, script-robust) & 151 & 0.007 & 0.000 & 0.020 \\
+qwen2.5-1.5b & te & all & test & rag & language gold (+en aliases, script-robust) & 151 & 0.086 & 0.040 & 0.132 \\
+qwen2.5-1.5b & te & all & test & tr & English gold (human; MT soft gold on native) & 151 & 0.099 & 0.053 & 0.146 \\
+qwen2.5-1.5b & te & all & test & tr\_no\_mt & English gold, human only & 151 & 0.086 & 0.046 & 0.132 \\
+qwen2.5-1.5b & te & native & all & cb & language gold (+en aliases, script-robust) & 500 & 0.006 & 0.000 & 0.014 \\
+qwen2.5-1.5b & te & native & all & rag & language gold (+en aliases, script-robust) & 500 & 0.124 & 0.096 & 0.154 \\
+qwen2.5-1.5b & te & native & all & tr & English gold (human; MT soft gold on native) & 500 & 0.078 & 0.056 & 0.102 \\
+qwen2.5-1.5b & te & native & all & tr\_no\_mt & English gold, human only & 500 & 0.060 & 0.040 & 0.082 \\
+qwen2.5-1.5b & te & native & test & cb & language gold (+en aliases, script-robust) & 100 & 0.000 & 0.000 & 0.000 \\
+qwen2.5-1.5b & te & native & test & rag & language gold (+en aliases, script-robust) & 100 & 0.100 & 0.050 & 0.160 \\
+qwen2.5-1.5b & te & native & test & tr & English gold (human; MT soft gold on native) & 100 & 0.070 & 0.030 & 0.120 \\
+qwen2.5-1.5b & te & native & test & tr\_no\_mt & English gold, human only & 100 & 0.050 & 0.010 & 0.100 \\
+qwen2.5-1.5b & te & parallel & all & cb & language gold (+en aliases, script-robust) & 302 & 0.010 & 0.000 & 0.023 \\
+qwen2.5-1.5b & te & parallel & all & rag & language gold (+en aliases, script-robust) & 302 & 0.026 & 0.010 & 0.046 \\
+qwen2.5-1.5b & te & parallel & all & tr & English gold (human; MT soft gold on native) & 302 & 0.103 & 0.070 & 0.136 \\
+qwen2.5-1.5b & te & parallel & all & tr\_no\_mt & English gold, human only & 302 & 0.103 & 0.070 & 0.136 \\
+qwen2.5-1.5b & te & parallel & test & cb & language gold (+en aliases, script-robust) & 51 & 0.020 & 0.000 & 0.059 \\
+qwen2.5-1.5b & te & parallel & test & rag & language gold (+en aliases, script-robust) & 51 & 0.059 & 0.000 & 0.137 \\
+qwen2.5-1.5b & te & parallel & test & tr & English gold (human; MT soft gold on native) & 51 & 0.157 & 0.059 & 0.275 \\
+qwen2.5-1.5b & te & parallel & test & tr\_no\_mt & English gold, human only & 51 & 0.157 & 0.059 & 0.275 \\
+qwen2.5-1.5b & bn & all & all & cb & language gold (+en aliases, script-robust) & 802 & 0.021 & 0.011 & 0.031 \\
+qwen2.5-1.5b & bn & all & all & rag & language gold (+en aliases, script-robust) & 802 & 0.188 & 0.161 & 0.216 \\
+qwen2.5-1.5b & bn & all & all & tr & English gold (human; MT soft gold on native) & 802 & 0.133 & 0.111 & 0.158 \\
+qwen2.5-1.5b & bn & all & all & tr\_no\_mt & English gold, human only & 802 & 0.107 & 0.087 & 0.130 \\
+qwen2.5-1.5b & bn & all & test & cb & language gold (+en aliases, script-robust) & 151 & 0.020 & 0.000 & 0.046 \\
+qwen2.5-1.5b & bn & all & test & rag & language gold (+en aliases, script-robust) & 151 & 0.192 & 0.132 & 0.252 \\
+qwen2.5-1.5b & bn & all & test & tr & English gold (human; MT soft gold on native) & 151 & 0.152 & 0.099 & 0.212 \\
+qwen2.5-1.5b & bn & all & test & tr\_no\_mt & English gold, human only & 151 & 0.132 & 0.079 & 0.192 \\
+qwen2.5-1.5b & bn & native & all & cb & language gold (+en aliases, script-robust) & 500 & 0.026 & 0.014 & 0.040 \\
+qwen2.5-1.5b & bn & native & all & rag & language gold (+en aliases, script-robust) & 500 & 0.246 & 0.210 & 0.284 \\
+qwen2.5-1.5b & bn & native & all & tr & English gold (human; MT soft gold on native) & 500 & 0.152 & 0.122 & 0.184 \\
+qwen2.5-1.5b & bn & native & all & tr\_no\_mt & English gold, human only & 500 & 0.110 & 0.084 & 0.138 \\
+qwen2.5-1.5b & bn & native & test & cb & language gold (+en aliases, script-robust) & 100 & 0.010 & 0.000 & 0.030 \\
+qwen2.5-1.5b & bn & native & test & rag & language gold (+en aliases, script-robust) & 100 & 0.230 & 0.150 & 0.320 \\
+qwen2.5-1.5b & bn & native & test & tr & English gold (human; MT soft gold on native) & 100 & 0.150 & 0.090 & 0.230 \\
+qwen2.5-1.5b & bn & native & test & tr\_no\_mt & English gold, human only & 100 & 0.120 & 0.060 & 0.190 \\
+qwen2.5-1.5b & bn & parallel & all & cb & language gold (+en aliases, script-robust) & 302 & 0.013 & 0.003 & 0.030 \\
+qwen2.5-1.5b & bn & parallel & all & rag & language gold (+en aliases, script-robust) & 302 & 0.093 & 0.060 & 0.126 \\
+qwen2.5-1.5b & bn & parallel & all & tr & English gold (human; MT soft gold on native) & 302 & 0.103 & 0.070 & 0.136 \\
+qwen2.5-1.5b & bn & parallel & all & tr\_no\_mt & English gold, human only & 302 & 0.103 & 0.070 & 0.136 \\
+qwen2.5-1.5b & bn & parallel & test & cb & language gold (+en aliases, script-robust) & 51 & 0.039 & 0.000 & 0.098 \\
+qwen2.5-1.5b & bn & parallel & test & rag & language gold (+en aliases, script-robust) & 51 & 0.118 & 0.039 & 0.216 \\
+qwen2.5-1.5b & bn & parallel & test & tr & English gold (human; MT soft gold on native) & 51 & 0.157 & 0.059 & 0.275 \\
+qwen2.5-1.5b & bn & parallel & test & tr\_no\_mt & English gold, human only & 51 & 0.157 & 0.059 & 0.275 \\
+\bottomrule
+\end{tabular}
+\end{table}

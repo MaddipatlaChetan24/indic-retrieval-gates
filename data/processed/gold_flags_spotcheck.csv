@@ -1,0 +1,31 @@
+parallel_id,question_en,answers_en,gold_flag,gold_note,user_verdict
+par-0232,How many avatars does Lord Maha Vishnu has?,ten,ok,,ok
+par-0257,Who is the director of the Telugu movie Godavari?,Sekhar Kammula,ok,,ok
+par-0173,Which government introduced Arogrya Sri scheme?,Andhra Pradesh,ok,,ok
+par-0205,When was the anti-British independence movement Pritilata Waddedar born?,5 May 1911,ok,,ok
+par-0134,Who are the parents Mohandas Karamchand Gandhi?,Karamchand and Putlibai,ok,,ok
+par-0201,How many people translated the Andhra Maha Bharatam?,three,ok,,ok
+par-0107,What is the local language of Tibet?,Standard Tibetan,ok,,ok
+par-0066,Who directed the movie Suvarnasundari?,Vedantam Raghavaiah,ok,,ok
+par-0449,Who directed the movie Goodachari?,Sashi Kiran Tikka,ok,,ok
+par-0194,Who was the first headmaster of Motijheel Government Boys High School?,Mr. Rashid Uddin Zahid,ok,,ok
+par-0217,Which company published the first comic magazine in India?,Indrajal Comics,wrong,"Indrajal Comics is the magazine, not the publisher (Times of India group)",wrong
+par-0009,Which is the largest town in Visakhapatnam district?,Waltair,wrong,largest town is Visakhapatnam; Waltair is a locality,wrong
+par-0159,How many years did Abdur Rahman Khan live?,1880 to 1901,wrong,asks lifespan; gold is his reign (1880-1901),wrong
+par-0043,Where did Nyapati Subbarao Pantulu complete his primary education?,Government Arts College,wrong,a college is not primary education,wrong
+par-0424,Where is Takshasila University located?,India,wrong,Taxila is in Pakistan,wrong
+par-0299,What is the first Telugu movie that Trisha acted?,"""Jodi""",wrong,Jodi is a Tamil film; Trisha's first Telugu film was Varsham,wrong
+par-0224,What is the name of the second emperor of the Gupta Empire?,Chandragupta II,wrong,Chandragupta II was not the second Gupta emperor,wrong
+par-0003,What is the name of the first book written by Muhammad Ali Jinnah?,Muhammad Jinnah,wrong,"gold is the author's name, not a book title",wrong
+par-0112,How many years did Mir Zafar Ali Khan live?,1873– 27 November 1956,wrong,asks lifespan; dates belong to someone else (Mir Jafar 1691-1765),ok
+par-0471,Which is the largest city in Bihar?,Gaya,wrong,largest city in Bihar is Patna,wrong
+par-0143,How many acres of forest land is available in Andhra Pradesh?,"22,862 km2",ambiguous,asks acres; gold in km2,ambiguous
+par-0095,What is the current (2019) population of North 24 Parganas district of West Bengal?,"10,082,852",ambiguous,2011 census figure given as 2019 'current',ambiguous
+par-0266,Which country has cricket as their national sport?,England,ambiguous,England has no official national sport,ambiguous
+par-0427,At what time did the Toda tribe or people appear in India?,Before the 18th century,ambiguous,vague,ambiguous
+par-0412,How many universities are there in Andhra Pradesh in 2015?,"eighteen state universities, five deemed universities, and one autonomous university",ambiguous,gold is a long list,ok
+par-0141,Who is the founder of Ghuri Empire?,Mu'izz ad-Din Muhammad,ambiguous,dynasty founder vs empire builder,ambiguous
+par-0251,What is the lifetime of a coconut tree?,70 years,ambiguous,lifespan estimates vary,ambiguous
+par-0352,How many districts are there in the neighborhood of Visakhapatnam district?,four,ambiguous,count unverified,ambiguous
+par-0227,How many colleges are there in Barisal University of Bangladesh?,six,ambiguous,time-sensitive,ambiguous
+par-0462,How long did the second battle of Panipat last?,"fought on November 5, 1556",ambiguous,asks duration; gold is a date (one day),ambiguous

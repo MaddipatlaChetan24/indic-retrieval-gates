@@ -1,0 +1,57 @@
+\begin{table}[t]
+\centering
+\small
+\caption{TOST equivalence of LAG and maximum entropy (margins .01, .02)}
+\label{tab:equivalence}
+\begin{tabular}{llrrrrrrrrrrrrrrrrrrr}
+\toprule
+model & lang & quantity & a & b & n & diff & lo95 & hi95 & lo90 & hi90 & boot\_sd & mdd\_80power & p\_diff & p\_tost\_0.02 & equiv\_0.02 & p\_tost\_0.01 & equiv\_0.01 & budget & acc\_a & acc\_b \\
+\midrule
+qwen2.5-7b & en & budget\_auc & gate\_lang & max\_entropy & 151 & -0.024 & -0.050 & 0.003 & -0.045 & -0.001 & 0.014 & 0.038 & 0.088 & 0.580 & False & 0.829 & False & -- & -- & -- \\
+qwen2.5-7b & en & budget\_auc & gate\_en & max\_entropy & 151 & -0.024 & -0.050 & 0.003 & -0.045 & -0.001 & 0.014 & 0.038 & 0.088 & 0.580 & False & 0.829 & False & -- & -- & -- \\
+qwen2.5-7b & en & acc@LAG\_budget(alpha=0.2) & full\_lang & max\_entropy@matched & 151 & -0.046 & -0.093 & 0.000 & -0.086 & -0.007 & 0.024 & 0.067 & 0.060 & 0.837 & False & 0.939 & False & 0.616 & 0.358 & 0.404 \\
+qwen2.5-7b & hi & budget\_auc & gate\_lang & max\_entropy & 151 & 0.006 & -0.026 & 0.040 & -0.021 & 0.033 & 0.017 & 0.048 & 0.666 & 0.230 & False & 0.423 & False & -- & -- & -- \\
+qwen2.5-7b & hi & budget\_auc & gate\_lang & gate\_lang\_no\_xling & 151 & 0.002 & -0.004 & 0.007 & -0.003 & 0.006 & 0.003 & 0.008 & 0.524 & 0.000 & True & 0.001 & True & -- & -- & -- \\
+qwen2.5-7b & hi & budget\_auc & gate\_en & max\_entropy & 151 & 0.007 & -0.023 & 0.038 & -0.019 & 0.034 & 0.016 & 0.045 & 0.616 & 0.234 & False & 0.448 & False & -- & -- & -- \\
+qwen2.5-7b & hi & acc@LAG\_budget(alpha=0.2) & full\_lang & max\_entropy@matched & 151 & -0.020 & -0.073 & 0.033 & -0.066 & 0.026 & 0.027 & 0.075 & 0.566 & 0.444 & False & 0.640 & False & 0.755 & 0.364 & 0.384 \\
+qwen2.5-7b & te & budget\_auc & gate\_lang & max\_entropy & 151 & 0.022 & -0.009 & 0.050 & -0.003 & 0.047 & 0.015 & 0.043 & 0.172 & 0.553 & False & 0.783 & False & -- & -- & -- \\
+qwen2.5-7b & te & budget\_auc & gate\_lang & gate\_lang\_no\_xling & 151 & 0.000 & -0.001 & 0.001 & -0.001 & 0.001 & 0.001 & 0.001 & 1.000 & 0.000 & True & 0.000 & True & -- & -- & -- \\
+qwen2.5-7b & te & budget\_auc & gate\_en & max\_entropy & 151 & 0.023 & -0.006 & 0.046 & -0.002 & 0.043 & 0.014 & 0.039 & 0.132 & 0.557 & False & 0.795 & False & -- & -- & -- \\
+qwen2.5-7b & te & acc@LAG\_budget(alpha=0.2) & full\_lang & max\_entropy@matched & 151 & 0.007 & -0.033 & 0.046 & -0.026 & 0.040 & 0.020 & 0.057 & 0.878 & 0.200 & False & 0.436 & False & 0.854 & 0.219 & 0.212 \\
+qwen2.5-7b & bn & budget\_auc & gate\_lang & max\_entropy & 151 & 0.001 & -0.024 & 0.030 & -0.021 & 0.026 & 0.014 & 0.040 & 0.912 & 0.107 & False & 0.300 & False & -- & -- & -- \\
+qwen2.5-7b & bn & budget\_auc & gate\_lang & gate\_lang\_no\_xling & 151 & 0.005 & -0.006 & 0.016 & -0.004 & 0.014 & 0.006 & 0.016 & 0.388 & 0.005 & True & 0.168 & False & -- & -- & -- \\
+qwen2.5-7b & bn & budget\_auc & gate\_en & max\_entropy & 151 & -0.005 & -0.028 & 0.017 & -0.025 & 0.013 & 0.012 & 0.033 & 0.726 & 0.092 & False & 0.320 & False & -- & -- & -- \\
+qwen2.5-7b & bn & acc@LAG\_budget(alpha=0.2) & full\_lang & max\_entropy@matched & 151 & -0.020 & -0.073 & 0.033 & -0.066 & 0.026 & 0.026 & 0.073 & 0.536 & 0.439 & False & 0.650 & False & 0.649 & 0.311 & 0.331 \\
+llama3.1-8b & en & budget\_auc & gate\_lang & max\_entropy & 151 & 0.007 & -0.016 & 0.031 & -0.013 & 0.026 & 0.012 & 0.034 & 0.590 & 0.130 & False & 0.388 & False & -- & -- & -- \\
+llama3.1-8b & en & budget\_auc & gate\_en & max\_entropy & 151 & 0.007 & -0.016 & 0.031 & -0.013 & 0.026 & 0.012 & 0.034 & 0.590 & 0.130 & False & 0.388 & False & -- & -- & -- \\
+llama3.1-8b & en & acc@LAG\_budget(alpha=0.2) & full\_lang & max\_entropy@matched & 151 & 0.000 & -0.046 & 0.046 & -0.040 & 0.040 & 0.025 & 0.069 & 1.000 & 0.187 & False & 0.347 & False & 0.709 & 0.358 & 0.358 \\
+llama3.1-8b & hi & budget\_auc & gate\_lang & max\_entropy & 151 & 0.019 & -0.007 & 0.047 & -0.003 & 0.043 & 0.014 & 0.040 & 0.164 & 0.498 & False & 0.760 & False & -- & -- & -- \\
+llama3.1-8b & hi & budget\_auc & gate\_lang & gate\_lang\_no\_xling & 151 & 0.000 & -0.009 & 0.008 & -0.007 & 0.007 & 0.004 & 0.012 & 0.952 & 0.000 & True & 0.011 & True & -- & -- & -- \\
+llama3.1-8b & hi & budget\_auc & gate\_en & max\_entropy & 151 & 0.024 & 0.001 & 0.049 & 0.004 & 0.044 & 0.012 & 0.034 & 0.048 & 0.637 & False & 0.876 & False & -- & -- & -- \\
+llama3.1-8b & hi & acc@LAG\_budget(alpha=0.2) & full\_lang & max\_entropy@matched & 151 & 0.026 & -0.026 & 0.079 & -0.020 & 0.073 & 0.028 & 0.079 & 0.432 & 0.563 & False & 0.717 & False & 0.609 & 0.411 & 0.384 \\
+llama3.1-8b & te & budget\_auc & gate\_lang & max\_entropy & 151 & 0.021 & -0.007 & 0.047 & -0.003 & 0.044 & 0.014 & 0.040 & 0.156 & 0.505 & False & 0.746 & False & -- & -- & -- \\
+llama3.1-8b & te & budget\_auc & gate\_lang & gate\_lang\_no\_xling & 151 & 0.000 & -0.002 & 0.002 & -0.002 & 0.001 & 0.001 & 0.002 & 1.000 & 0.000 & True & 0.000 & True & -- & -- & -- \\
+llama3.1-8b & te & budget\_auc & gate\_en & max\_entropy & 151 & 0.022 & -0.003 & 0.044 & 0.001 & 0.041 & 0.012 & 0.034 & 0.080 & 0.519 & False & 0.823 & False & -- & -- & -- \\
+llama3.1-8b & te & acc@LAG\_budget(alpha=0.2) & full\_lang & max\_entropy@matched & 151 & -0.013 & -0.060 & 0.040 & -0.053 & 0.027 & 0.025 & 0.069 & 0.696 & 0.324 & False & 0.537 & False & 0.848 & 0.311 & 0.325 \\
+llama3.1-8b & bn & budget\_auc & gate\_lang & max\_entropy & 151 & 0.009 & -0.008 & 0.025 & -0.006 & 0.022 & 0.009 & 0.024 & 0.380 & 0.078 & False & 0.388 & False & -- & -- & -- \\
+llama3.1-8b & bn & budget\_auc & gate\_lang & gate\_lang\_no\_xling & 151 & 0.007 & -0.001 & 0.014 & 0.000 & 0.013 & 0.004 & 0.011 & 0.084 & 0.001 & True & 0.174 & False & -- & -- & -- \\
+llama3.1-8b & bn & budget\_auc & gate\_en & max\_entropy & 151 & -0.011 & -0.034 & 0.008 & -0.030 & 0.004 & 0.011 & 0.030 & 0.246 & 0.209 & False & 0.557 & False & -- & -- & -- \\
+llama3.1-8b & bn & acc@LAG\_budget(alpha=0.2) & full\_lang & max\_entropy@matched & 151 & 0.020 & -0.020 & 0.060 & -0.013 & 0.053 & 0.020 & 0.055 & 0.360 & 0.446 & False & 0.720 & False & 0.616 & 0.404 & 0.384 \\
+qwen2.5-1.5b & en & budget\_auc & gate\_lang & max\_entropy & 151 & -0.019 & -0.047 & 0.010 & -0.042 & 0.005 & 0.014 & 0.040 & 0.204 & 0.429 & False & 0.715 & False & -- & -- & -- \\
+qwen2.5-1.5b & en & budget\_auc & gate\_en & max\_entropy & 151 & -0.019 & -0.047 & 0.010 & -0.042 & 0.005 & 0.014 & 0.040 & 0.204 & 0.429 & False & 0.715 & False & -- & -- & -- \\
+qwen2.5-1.5b & en & acc@LAG\_budget(alpha=0.2) & full\_lang & max\_entropy@matched & 151 & -0.013 & -0.066 & 0.033 & -0.060 & 0.026 & 0.026 & 0.073 & 0.744 & 0.330 & False & 0.533 & False & 0.576 & 0.258 & 0.272 \\
+qwen2.5-1.5b & hi & budget\_auc & gate\_lang & max\_entropy & 151 & 0.004 & -0.029 & 0.036 & -0.023 & 0.031 & 0.017 & 0.047 & 0.870 & 0.172 & False & 0.349 & False & -- & -- & -- \\
+qwen2.5-1.5b & hi & budget\_auc & gate\_lang & gate\_lang\_no\_xling & 151 & -0.006 & -0.016 & 0.002 & -0.014 & 0.001 & 0.004 & 0.012 & 0.156 & 0.002 & True & 0.181 & False & -- & -- & -- \\
+qwen2.5-1.5b & hi & budget\_auc & gate\_en & max\_entropy & 151 & 0.012 & -0.019 & 0.043 & -0.015 & 0.037 & 0.016 & 0.045 & 0.482 & 0.301 & False & 0.528 & False & -- & -- & -- \\
+qwen2.5-1.5b & hi & acc@LAG\_budget(alpha=0.2) & full\_lang & max\_entropy@matched & 151 & 0.013 & -0.033 & 0.066 & -0.026 & 0.053 & 0.026 & 0.072 & 0.728 & 0.356 & False & 0.552 & False & 0.768 & 0.199 & 0.185 \\
+qwen2.5-1.5b & te & budget\_auc & gate\_lang & max\_entropy & 151 & -0.006 & -0.025 & 0.012 & -0.023 & 0.009 & 0.010 & 0.027 & 0.542 & 0.078 & False & 0.359 & False & -- & -- & -- \\
+qwen2.5-1.5b & te & budget\_auc & gate\_lang & gate\_lang\_no\_xling & 151 & -0.002 & -0.012 & 0.010 & -0.011 & 0.008 & 0.006 & 0.016 & 0.678 & 0.000 & True & 0.070 & False & -- & -- & -- \\
+qwen2.5-1.5b & te & budget\_auc & gate\_en & max\_entropy & 151 & -0.008 & -0.024 & 0.007 & -0.020 & 0.005 & 0.008 & 0.022 & 0.324 & 0.056 & False & 0.368 & False & -- & -- & -- \\
+qwen2.5-1.5b & te & acc@LAG\_budget(alpha=0.2) & full\_lang & max\_entropy@matched & 151 & -0.007 & -0.040 & 0.026 & -0.033 & 0.020 & 0.017 & 0.049 & 0.816 & 0.177 & False & 0.430 & False & 0.735 & 0.060 & 0.066 \\
+qwen2.5-1.5b & bn & budget\_auc & gate\_lang & max\_entropy & 151 & 0.012 & -0.015 & 0.038 & -0.011 & 0.033 & 0.013 & 0.036 & 0.374 & 0.248 & False & 0.534 & False & -- & -- & -- \\
+qwen2.5-1.5b & bn & budget\_auc & gate\_lang & gate\_lang\_no\_xling & 151 & 0.000 & -0.001 & 0.000 & -0.001 & 0.000 & 0.000 & 0.001 & 1.000 & 0.000 & True & 0.000 & True & -- & -- & -- \\
+qwen2.5-1.5b & bn & budget\_auc & gate\_en & max\_entropy & 151 & 0.004 & -0.019 & 0.026 & -0.015 & 0.024 & 0.012 & 0.033 & 0.776 & 0.077 & False & 0.282 & False & -- & -- & -- \\
+qwen2.5-1.5b & bn & acc@LAG\_budget(alpha=0.2) & full\_lang & max\_entropy@matched & 151 & 0.000 & -0.046 & 0.046 & -0.040 & 0.033 & 0.022 & 0.063 & 1.000 & 0.154 & False & 0.362 & False & 0.702 & 0.159 & 0.159 \\
+\bottomrule
+\end{tabular}
+\end{table}

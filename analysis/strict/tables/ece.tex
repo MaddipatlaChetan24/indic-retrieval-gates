@@ -1,0 +1,60 @@
+\begin{table}[t]
+\centering
+\small
+\caption{ece}
+\label{tab:ece}
+\begin{tabular}{llrrrrr}
+\toprule
+lang & method & n & ece & mean\_pred & helps\_rate & model \\
+\midrule
+en & gate\_en & 151 & 0.090 & 0.237 & 0.225 & qwen2.5-7b \\
+hi & gate\_en & 151 & 0.160 & 0.221 & 0.351 & qwen2.5-7b \\
+te & gate\_en & 151 & 0.120 & 0.309 & 0.192 & qwen2.5-7b \\
+bn & gate\_en & 151 & 0.116 & 0.265 & 0.245 & qwen2.5-7b \\
+en & gate\_lang & 151 & 0.090 & 0.237 & 0.225 & qwen2.5-7b \\
+hi & gate\_lang & 151 & 0.098 & 0.253 & 0.351 & qwen2.5-7b \\
+te & gate\_lang & 151 & 0.072 & 0.138 & 0.192 & qwen2.5-7b \\
+bn & gate\_lang & 151 & 0.037 & 0.236 & 0.245 & qwen2.5-7b \\
+en & gate\_pooled & 151 & 0.078 & 0.224 & 0.225 & qwen2.5-7b \\
+hi & gate\_pooled & 151 & 0.096 & 0.256 & 0.351 & qwen2.5-7b \\
+te & gate\_pooled & 151 & 0.049 & 0.144 & 0.192 & qwen2.5-7b \\
+bn & gate\_pooled & 151 & 0.047 & 0.236 & 0.245 & qwen2.5-7b \\
+en & probe\_en & 151 & 0.038 & 0.239 & 0.225 & qwen2.5-7b \\
+hi & probe\_en & 151 & 0.055 & 0.296 & 0.351 & qwen2.5-7b \\
+te & probe\_en & 151 & 0.117 & 0.309 & 0.192 & qwen2.5-7b \\
+bn & probe\_en & 151 & 0.078 & 0.299 & 0.245 & qwen2.5-7b \\
+en & gate\_en & 151 & 0.084 & 0.206 & 0.159 & llama3.1-8b \\
+hi & gate\_en & 151 & 0.153 & 0.254 & 0.305 & llama3.1-8b \\
+te & gate\_en & 151 & 0.083 & 0.282 & 0.232 & llama3.1-8b \\
+bn & gate\_en & 151 & 0.169 & 0.192 & 0.245 & llama3.1-8b \\
+en & gate\_lang & 151 & 0.084 & 0.206 & 0.159 & llama3.1-8b \\
+hi & gate\_lang & 151 & 0.086 & 0.270 & 0.305 & llama3.1-8b \\
+te & gate\_lang & 151 & 0.032 & 0.210 & 0.232 & llama3.1-8b \\
+bn & gate\_lang & 151 & 0.084 & 0.252 & 0.245 & llama3.1-8b \\
+en & gate\_pooled & 151 & 0.059 & 0.200 & 0.159 & llama3.1-8b \\
+hi & gate\_pooled & 151 & 0.075 & 0.284 & 0.305 & llama3.1-8b \\
+te & gate\_pooled & 151 & 0.082 & 0.212 & 0.232 & llama3.1-8b \\
+bn & gate\_pooled & 151 & 0.063 & 0.241 & 0.245 & llama3.1-8b \\
+en & probe\_en & 151 & 0.060 & 0.219 & 0.159 & llama3.1-8b \\
+hi & probe\_en & 151 & 0.113 & 0.245 & 0.305 & llama3.1-8b \\
+te & probe\_en & 151 & 0.037 & 0.266 & 0.232 & llama3.1-8b \\
+bn & probe\_en & 151 & 0.050 & 0.241 & 0.245 & llama3.1-8b \\
+en & gate\_en & 151 & 0.117 & 0.247 & 0.199 & qwen2.5-1.5b \\
+hi & gate\_en & 151 & 0.079 & 0.184 & 0.172 & qwen2.5-1.5b \\
+te & gate\_en & 151 & 0.261 & 0.327 & 0.066 & qwen2.5-1.5b \\
+bn & gate\_en & 151 & 0.132 & 0.255 & 0.159 & qwen2.5-1.5b \\
+en & gate\_lang & 151 & 0.117 & 0.247 & 0.199 & qwen2.5-1.5b \\
+hi & gate\_lang & 151 & 0.036 & 0.136 & 0.172 & qwen2.5-1.5b \\
+te & gate\_lang & 151 & 0.059 & 0.064 & 0.066 & qwen2.5-1.5b \\
+bn & gate\_lang & 151 & 0.045 & 0.151 & 0.159 & qwen2.5-1.5b \\
+en & gate\_pooled & 151 & 0.056 & 0.236 & 0.199 & qwen2.5-1.5b \\
+hi & gate\_pooled & 151 & 0.085 & 0.143 & 0.172 & qwen2.5-1.5b \\
+te & gate\_pooled & 151 & 0.018 & 0.081 & 0.066 & qwen2.5-1.5b \\
+bn & gate\_pooled & 151 & 0.029 & 0.155 & 0.159 & qwen2.5-1.5b \\
+en & probe\_en & 151 & 0.062 & 0.249 & 0.199 & qwen2.5-1.5b \\
+hi & probe\_en & 151 & 0.111 & 0.283 & 0.172 & qwen2.5-1.5b \\
+te & probe\_en & 151 & 0.215 & 0.281 & 0.066 & qwen2.5-1.5b \\
+bn & probe\_en & 151 & 0.136 & 0.295 & 0.159 & qwen2.5-1.5b \\
+\bottomrule
+\end{tabular}
+\end{table}

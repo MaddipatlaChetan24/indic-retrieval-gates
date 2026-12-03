@@ -1,0 +1,60 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Adaptive-RAG classifier paired tests (test split, alpha=0.2)}
+\label{tab:adaptive_rag_tests}
+\begin{tabular}{llrrrrrrrrrrrrrrrrrrr}
+\toprule
+model & lang & baseline & comparator & n & alpha & baseline\_acc & comparator\_acc & acc\_diff & acc\_lo & acc\_hi & p\_boot & n\_boot & mcnemar\_baseline\_only & mcnemar\_comparator\_only & mcnemar\_p & baseline\_retr\_rate & comparator\_retr\_rate & baseline\_lm\_calls & comparator\_lm\_calls & id\_set \\
+\midrule
+qwen2.5-7b & en & adaptive\_rag & always\_rag & 151 & 0.200 & 0.364 & 0.377 & -0.013 & -0.053 & 0.020 & 0.586 & 1000 & 3 & 5 & 0.727 & 0.755 & 1.000 & 1.755 & 1.000 & full test split \\
+qwen2.5-7b & en & adaptive\_rag & max\_entropy@matched\_budget & 151 & 0.200 & 0.364 & 0.417 & -0.053 & -0.099 & -0.013 & 0.018 & 1000 & 2 & 10 & 0.039 & 0.755 & 0.755 & 1.755 & 1.755 & full test split \\
+qwen2.5-7b & en & adaptive\_rag & LAG full\_lang (alpha=0.2) & 151 & 0.200 & 0.364 & 0.358 & 0.007 & -0.040 & 0.060 & 0.872 & 1000 & 8 & 7 & 1.000 & 0.755 & 0.616 & 1.755 & 1.616 & full test split \\
+qwen2.5-7b & en & adaptive\_rag & max\_entropy lang\_thr (alpha=0.2) & 151 & 0.200 & 0.364 & 0.411 & -0.046 & -0.099 & 0.000 & 0.068 & 1000 & 3 & 10 & 0.092 & 0.755 & 0.742 & 1.755 & 1.742 & full test split \\
+qwen2.5-7b & hi & adaptive\_rag & always\_rag & 151 & 0.200 & 0.344 & 0.424 & -0.079 & -0.132 & -0.033 & 0.000 & 1000 & 1 & 13 & 0.002 & 0.768 & 1.000 & 1.768 & 1.000 & full test split \\
+qwen2.5-7b & hi & adaptive\_rag & max\_entropy@matched\_budget & 151 & 0.200 & 0.344 & 0.391 & -0.046 & -0.100 & 0.007 & 0.144 & 1000 & 6 & 13 & 0.167 & 0.768 & 0.768 & 1.768 & 1.768 & full test split \\
+qwen2.5-7b & hi & adaptive\_rag & LAG full\_lang (alpha=0.2) & 151 & 0.200 & 0.344 & 0.364 & -0.020 & -0.073 & 0.033 & 0.550 & 1000 & 7 & 10 & 0.629 & 0.768 & 0.755 & 1.768 & 2.755 & full test split \\
+qwen2.5-7b & hi & adaptive\_rag & max\_entropy lang\_thr (alpha=0.2) & 151 & 0.200 & 0.344 & 0.430 & -0.086 & -0.139 & -0.040 & 0.000 & 1000 & 1 & 14 & 0.001 & 0.768 & 0.914 & 1.768 & 1.914 & full test split \\
+qwen2.5-7b & te & adaptive\_rag & always\_rag & 151 & 0.200 & 0.205 & 0.219 & -0.013 & -0.053 & 0.020 & 0.592 & 1000 & 3 & 5 & 0.727 & 0.828 & 1.000 & 1.828 & 1.000 & full test split \\
+qwen2.5-7b & te & adaptive\_rag & max\_entropy@matched\_budget & 151 & 0.200 & 0.205 & 0.205 & 0.000 & -0.033 & 0.040 & 1.000 & 1000 & 4 & 4 & 1.000 & 0.828 & 0.828 & 1.828 & 1.828 & full test split \\
+qwen2.5-7b & te & adaptive\_rag & LAG full\_lang (alpha=0.2) & 151 & 0.200 & 0.205 & 0.219 & -0.013 & -0.060 & 0.026 & 0.680 & 1000 & 4 & 6 & 0.754 & 0.828 & 0.854 & 1.828 & 2.854 & full test split \\
+qwen2.5-7b & te & adaptive\_rag & max\_entropy lang\_thr (alpha=0.2) & 151 & 0.200 & 0.205 & 0.199 & 0.007 & -0.020 & 0.033 & 0.888 & 1000 & 3 & 2 & 1.000 & 0.828 & 0.755 & 1.828 & 1.755 & full test split \\
+qwen2.5-7b & bn & adaptive\_rag & always\_rag & 151 & 0.200 & 0.291 & 0.338 & -0.046 & -0.099 & 0.000 & 0.080 & 1000 & 4 & 11 & 0.118 & 0.728 & 1.000 & 1.728 & 1.000 & full test split \\
+qwen2.5-7b & bn & adaptive\_rag & max\_entropy@matched\_budget & 151 & 0.200 & 0.291 & 0.338 & -0.046 & -0.093 & -0.007 & 0.026 & 1000 & 2 & 9 & 0.065 & 0.728 & 0.728 & 1.728 & 1.728 & full test split \\
+qwen2.5-7b & bn & adaptive\_rag & LAG full\_lang (alpha=0.2) & 151 & 0.200 & 0.291 & 0.311 & -0.020 & -0.079 & 0.033 & 0.562 & 1000 & 8 & 11 & 0.648 & 0.728 & 0.649 & 1.728 & 2.649 & full test split \\
+qwen2.5-7b & bn & adaptive\_rag & max\_entropy lang\_thr (alpha=0.2) & 151 & 0.200 & 0.291 & 0.338 & -0.046 & -0.093 & 0.000 & 0.066 & 1000 & 3 & 10 & 0.092 & 0.728 & 0.861 & 1.728 & 1.861 & full test split \\
+llama3.1-8b & en & adaptive\_rag & always\_rag & 151 & 0.200 & 0.397 & 0.364 & 0.033 & 0.000 & 0.066 & 0.056 & 1000 & 6 & 1 & 0.125 & 0.788 & 1.000 & 1.788 & 1.000 & full test split \\
+llama3.1-8b & en & adaptive\_rag & max\_entropy@matched\_budget & 151 & 0.200 & 0.397 & 0.377 & 0.020 & -0.013 & 0.053 & 0.308 & 1000 & 5 & 2 & 0.453 & 0.788 & 0.788 & 1.788 & 1.788 & full test split \\
+llama3.1-8b & en & adaptive\_rag & LAG full\_lang (alpha=0.2) & 151 & 0.200 & 0.397 & 0.358 & 0.040 & 0.007 & 0.073 & 0.032 & 1000 & 7 & 1 & 0.070 & 0.788 & 0.709 & 1.788 & 1.709 & full test split \\
+llama3.1-8b & en & adaptive\_rag & max\_entropy lang\_thr (alpha=0.2) & 151 & 0.200 & 0.397 & 0.371 & 0.026 & 0.000 & 0.060 & 0.124 & 1000 & 5 & 1 & 0.219 & 0.788 & 0.801 & 1.788 & 1.801 & full test split \\
+llama3.1-8b & hi & adaptive\_rag & always\_rag & 151 & 0.200 & 0.430 & 0.437 & -0.007 & -0.046 & 0.026 & 0.862 & 1000 & 3 & 4 & 1.000 & 0.861 & 1.000 & 1.861 & 1.000 & full test split \\
+llama3.1-8b & hi & adaptive\_rag & max\_entropy@matched\_budget & 151 & 0.200 & 0.430 & 0.437 & -0.007 & -0.046 & 0.027 & 0.824 & 1000 & 3 & 4 & 1.000 & 0.861 & 0.861 & 1.861 & 1.861 & full test split \\
+llama3.1-8b & hi & adaptive\_rag & LAG full\_lang (alpha=0.2) & 151 & 0.200 & 0.430 & 0.411 & 0.020 & -0.033 & 0.073 & 0.534 & 1000 & 9 & 6 & 0.607 & 0.861 & 0.609 & 1.861 & 2.609 & full test split \\
+llama3.1-8b & hi & adaptive\_rag & max\_entropy lang\_thr (alpha=0.2) & 151 & 0.200 & 0.430 & 0.444 & -0.013 & -0.053 & 0.026 & 0.604 & 1000 & 3 & 5 & 0.727 & 0.861 & 0.808 & 1.861 & 1.808 & full test split \\
+llama3.1-8b & te & adaptive\_rag & always\_rag & 151 & 0.200 & 0.325 & 0.318 & 0.007 & -0.033 & 0.046 & 0.854 & 1000 & 5 & 4 & 1.000 & 0.762 & 1.000 & 1.762 & 1.000 & full test split \\
+llama3.1-8b & te & adaptive\_rag & max\_entropy@matched\_budget & 151 & 0.200 & 0.325 & 0.305 & 0.020 & -0.013 & 0.053 & 0.302 & 1000 & 5 & 2 & 0.453 & 0.762 & 0.762 & 1.762 & 1.762 & full test split \\
+llama3.1-8b & te & adaptive\_rag & LAG full\_lang (alpha=0.2) & 151 & 0.200 & 0.325 & 0.311 & 0.013 & -0.033 & 0.060 & 0.694 & 1000 & 7 & 5 & 0.774 & 0.762 & 0.848 & 1.762 & 2.848 & full test split \\
+llama3.1-8b & te & adaptive\_rag & max\_entropy lang\_thr (alpha=0.2) & 151 & 0.200 & 0.325 & 0.311 & 0.013 & -0.020 & 0.046 & 0.502 & 1000 & 4 & 2 & 0.688 & 0.762 & 0.781 & 1.762 & 1.781 & full test split \\
+llama3.1-8b & bn & adaptive\_rag & always\_rag & 151 & 0.200 & 0.391 & 0.417 & -0.026 & -0.060 & 0.000 & 0.132 & 1000 & 1 & 5 & 0.219 & 0.841 & 1.000 & 1.841 & 1.000 & full test split \\
+llama3.1-8b & bn & adaptive\_rag & max\_entropy@matched\_budget & 151 & 0.200 & 0.391 & 0.430 & -0.040 & -0.079 & -0.007 & 0.030 & 1000 & 1 & 7 & 0.070 & 0.841 & 0.841 & 1.841 & 1.841 & full test split \\
+llama3.1-8b & bn & adaptive\_rag & LAG full\_lang (alpha=0.2) & 151 & 0.200 & 0.391 & 0.404 & -0.013 & -0.066 & 0.040 & 0.656 & 1000 & 7 & 9 & 0.804 & 0.841 & 0.616 & 1.841 & 2.616 & full test split \\
+llama3.1-8b & bn & adaptive\_rag & max\_entropy lang\_thr (alpha=0.2) & 151 & 0.200 & 0.391 & 0.437 & -0.046 & -0.093 & -0.007 & 0.034 & 1000 & 2 & 9 & 0.065 & 0.841 & 0.781 & 1.841 & 1.781 & full test split \\
+qwen2.5-1.5b & en & adaptive\_rag & always\_rag & 151 & 0.200 & 0.291 & 0.291 & 0.000 & -0.040 & 0.046 & 1.000 & 1000 & 5 & 5 & 1.000 & 0.702 & 1.000 & 1.702 & 1.000 & full test split \\
+qwen2.5-1.5b & en & adaptive\_rag & max\_entropy@matched\_budget & 151 & 0.200 & 0.291 & 0.278 & 0.013 & -0.026 & 0.053 & 0.626 & 1000 & 6 & 4 & 0.754 & 0.702 & 0.702 & 1.702 & 1.702 & full test split \\
+qwen2.5-1.5b & en & adaptive\_rag & LAG full\_lang (alpha=0.2) & 151 & 0.200 & 0.291 & 0.258 & 0.033 & 0.000 & 0.066 & 0.062 & 1000 & 6 & 1 & 0.125 & 0.702 & 0.576 & 1.702 & 1.576 & full test split \\
+qwen2.5-1.5b & en & adaptive\_rag & max\_entropy lang\_thr (alpha=0.2) & 151 & 0.200 & 0.291 & 0.291 & 0.000 & -0.033 & 0.040 & 1.000 & 1000 & 4 & 4 & 1.000 & 0.702 & 0.788 & 1.702 & 1.788 & full test split \\
+qwen2.5-1.5b & hi & adaptive\_rag & always\_rag & 151 & 0.200 & 0.192 & 0.232 & -0.040 & -0.079 & 0.000 & 0.086 & 1000 & 2 & 8 & 0.109 & 0.801 & 1.000 & 1.801 & 1.000 & full test split \\
+qwen2.5-1.5b & hi & adaptive\_rag & max\_entropy@matched\_budget & 151 & 0.200 & 0.192 & 0.192 & 0.000 & -0.046 & 0.046 & 1.000 & 1000 & 6 & 6 & 1.000 & 0.801 & 0.801 & 1.801 & 1.801 & full test split \\
+qwen2.5-1.5b & hi & adaptive\_rag & LAG full\_lang (alpha=0.2) & 151 & 0.200 & 0.192 & 0.199 & -0.007 & -0.053 & 0.040 & 0.944 & 1000 & 6 & 7 & 1.000 & 0.801 & 0.768 & 1.801 & 2.768 & full test split \\
+qwen2.5-1.5b & hi & adaptive\_rag & max\_entropy lang\_thr (alpha=0.2) & 151 & 0.200 & 0.192 & 0.205 & -0.013 & -0.053 & 0.033 & 0.654 & 1000 & 5 & 7 & 0.774 & 0.801 & 0.934 & 1.801 & 1.934 & full test split \\
+qwen2.5-1.5b & te & adaptive\_rag & always\_rag & 151 & 0.200 & 0.079 & 0.086 & -0.007 & -0.020 & 0.000 & 0.758 & 1000 & 0 & 1 & 1.000 & 0.868 & 1.000 & 1.868 & 1.000 & full test split \\
+qwen2.5-1.5b & te & adaptive\_rag & max\_entropy@matched\_budget & 151 & 0.200 & 0.079 & 0.079 & 0.000 & -0.020 & 0.020 & 1.000 & 1000 & 1 & 1 & 1.000 & 0.868 & 0.868 & 1.868 & 1.868 & full test split \\
+qwen2.5-1.5b & te & adaptive\_rag & LAG full\_lang (alpha=0.2) & 151 & 0.200 & 0.079 & 0.060 & 0.020 & -0.007 & 0.053 & 0.254 & 1000 & 4 & 1 & 0.375 & 0.868 & 0.735 & 1.868 & 2.735 & full test split \\
+qwen2.5-1.5b & te & adaptive\_rag & max\_entropy lang\_thr (alpha=0.2) & 151 & 0.200 & 0.079 & 0.086 & -0.007 & -0.020 & 0.000 & 0.758 & 1000 & 0 & 1 & 1.000 & 0.868 & 0.907 & 1.868 & 1.907 & full test split \\
+qwen2.5-1.5b & bn & adaptive\_rag & always\_rag & 151 & 0.200 & 0.146 & 0.192 & -0.046 & -0.086 & -0.013 & 0.012 & 1000 & 1 & 8 & 0.039 & 0.755 & 1.000 & 1.755 & 1.000 & full test split \\
+qwen2.5-1.5b & bn & adaptive\_rag & max\_entropy@matched\_budget & 151 & 0.200 & 0.146 & 0.166 & -0.020 & -0.066 & 0.020 & 0.434 & 1000 & 4 & 7 & 0.549 & 0.755 & 0.755 & 1.755 & 1.755 & full test split \\
+qwen2.5-1.5b & bn & adaptive\_rag & LAG full\_lang (alpha=0.2) & 151 & 0.200 & 0.146 & 0.159 & -0.013 & -0.053 & 0.026 & 0.630 & 1000 & 3 & 5 & 0.727 & 0.755 & 0.702 & 1.755 & 2.702 & full test split \\
+qwen2.5-1.5b & bn & adaptive\_rag & max\_entropy lang\_thr (alpha=0.2) & 151 & 0.200 & 0.146 & 0.172 & -0.026 & -0.073 & 0.013 & 0.244 & 1000 & 3 & 7 & 0.344 & 0.755 & 0.834 & 1.755 & 1.834 & full test split \\
+\bottomrule
+\end{tabular}
+\end{table}

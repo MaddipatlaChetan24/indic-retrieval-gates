@@ -1,0 +1,60 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Cells within alpha when calibration and test questions come from different sources}
+\label{tab:guarantee_shift_counts}
+\begin{tabular}{llrrrrrrrrrrrrrrr}
+\toprule
+models & rows & direction & setting & n\_cells & n\_cells\_with\_test\_pos & within\_alpha & within\_alpha\_indic & n\_cells\_indic & n\_exceed\_p05 & n\_cells\_few\_test\_pos & test\_pos\_range & cal\_pos\_range & mean\_miss & max\_miss\_minus\_alpha & mean\_budget & mean\_acc \\
+\midrule
+all models & cal->test & native->parallel & full\_lang & 36 & 33 & 15 & 7 & 24 & 2 & 21 & 0-14 & 13-39 & 0.299 & 0.700 & 0.690 & 0.218 \\
+all models & cal->test & native->parallel & en\_gate+lang\_thr & 36 & 33 & 22 & 14 & 24 & 3 & 21 & 0-14 & 13-39 & 0.203 & 0.533 & 0.742 & 0.230 \\
+all models & cal->test & native->parallel & pooled+mondrian & 36 & 33 & 20 & 11 & 24 & 5 & 21 & 0-14 & 13-39 & 0.270 & 0.700 & 0.698 & 0.227 \\
+all models & cal->test & native->parallel & lang\_thr:max\_entropy & 36 & 33 & 30 & 21 & 24 & 0 & 21 & 0-14 & 13-39 & 0.080 & 0.200 & 0.855 & 0.244 \\
+all models & cal->test & native->parallel & en\_only & 36 & 33 & 27 & 19 & 24 & 1 & 21 & 0-14 & 17-21 & 0.137 & 0.533 & 0.804 & 0.230 \\
+all models & cal->test & native->parallel & pooled+global & 36 & 33 & 16 & 10 & 24 & 8 & 21 & 0-14 & 80-122 & 0.372 & 0.900 & 0.596 & 0.225 \\
+all models & cal->test & parallel->native & full\_lang & 36 & 36 & 31 & 27 & 27 & 0 & 0 & 10-43 & 2-22 & 0.071 & 0.233 & 0.897 & 0.338 \\
+all models & cal->test & parallel->native & en\_gate+lang\_thr & 36 & 36 & 29 & 25 & 27 & 0 & 0 & 10-43 & 2-22 & 0.085 & 0.233 & 0.876 & 0.334 \\
+all models & cal->test & parallel->native & pooled+mondrian & 36 & 36 & 28 & 26 & 27 & 1 & 0 & 10-43 & 2-22 & 0.097 & 0.242 & 0.868 & 0.331 \\
+all models & cal->test & parallel->native & lang\_thr:max\_entropy & 36 & 36 & 33 & 27 & 27 & 1 & 0 & 10-43 & 2-22 & 0.054 & 0.267 & 0.931 & 0.344 \\
+all models & cal->test & parallel->native & en\_only & 36 & 36 & 18 & 14 & 27 & 7 & 0 & 10-43 & 17-22 & 0.247 & 0.410 & 0.693 & 0.294 \\
+all models & cal->test & parallel->native & pooled+global & 36 & 36 & 22 & 16 & 27 & 5 & 0 & 10-43 & 33-40 & 0.217 & 0.400 & 0.686 & 0.311 \\
+all models & nontrain & native->parallel & full\_lang & 36 & 36 & 15 & 6 & 27 & 9 & 15 & 4-36 & 23-82 & 0.318 & 0.657 & 0.603 & 0.212 \\
+all models & nontrain & native->parallel & en\_gate+lang\_thr & 36 & 36 & 21 & 12 & 27 & 3 & 15 & 4-36 & 23-82 & 0.202 & 0.557 & 0.684 & 0.219 \\
+all models & nontrain & native->parallel & pooled+mondrian & 36 & 36 & 19 & 10 & 27 & 7 & 15 & 4-36 & 23-82 & 0.270 & 0.657 & 0.623 & 0.218 \\
+all models & nontrain & native->parallel & lang\_thr:max\_entropy & 36 & 36 & 24 & 15 & 27 & 0 & 15 & 4-36 & 23-82 & 0.157 & 0.185 & 0.785 & 0.228 \\
+all models & nontrain & native->parallel & en\_only & 36 & 36 & 28 & 19 & 27 & 2 & 15 & 4-36 & 35-41 & 0.149 & 0.414 & 0.728 & 0.220 \\
+all models & nontrain & native->parallel & pooled+global & 36 & 36 & 16 & 10 & 27 & 11 & 15 & 4-36 & 153-247 & 0.333 & 0.800 & 0.558 & 0.216 \\
+all models & nontrain & parallel->native & full\_lang & 36 & 36 & 33 & 27 & 27 & 0 & 0 & 23-82 & 4-36 & 0.081 & 0.117 & 0.869 & 0.332 \\
+all models & nontrain & parallel->native & en\_gate+lang\_thr & 36 & 36 & 27 & 21 & 27 & 2 & 0 & 23-82 & 4-36 & 0.115 & 0.227 & 0.831 & 0.323 \\
+all models & nontrain & parallel->native & pooled+mondrian & 36 & 36 & 25 & 23 & 27 & 1 & 0 & 23-82 & 4-36 & 0.118 & 0.171 & 0.825 & 0.325 \\
+all models & nontrain & parallel->native & lang\_thr:max\_entropy & 36 & 36 & 31 & 26 & 27 & 2 & 0 & 23-82 & 4-36 & 0.099 & 0.217 & 0.871 & 0.329 \\
+all models & nontrain & parallel->native & en\_only & 36 & 36 & 22 & 16 & 27 & 6 & 0 & 23-82 & 28-36 & 0.198 & 0.269 & 0.731 & 0.306 \\
+all models & nontrain & parallel->native & pooled+global & 36 & 36 & 25 & 18 & 27 & 6 & 0 & 23-82 & 55-74 & 0.192 & 0.439 & 0.726 & 0.310 \\
+7B+8B & cal->test & native->parallel & full\_lang & 24 & 21 & 9 & 4 & 15 & 1 & 15 & 0-13 & 17-39 & 0.296 & 0.400 & 0.671 & 0.246 \\
+7B+8B & cal->test & native->parallel & en\_gate+lang\_thr & 24 & 21 & 13 & 8 & 15 & 2 & 15 & 0-13 & 17-39 & 0.227 & 0.533 & 0.717 & 0.257 \\
+7B+8B & cal->test & native->parallel & pooled+mondrian & 24 & 21 & 13 & 7 & 15 & 5 & 15 & 0-13 & 17-39 & 0.283 & 0.700 & 0.661 & 0.255 \\
+7B+8B & cal->test & native->parallel & lang\_thr:max\_entropy & 24 & 21 & 19 & 13 & 15 & 0 & 15 & 0-13 & 17-39 & 0.079 & 0.200 & 0.832 & 0.273 \\
+7B+8B & cal->test & native->parallel & en\_only & 24 & 21 & 15 & 10 & 15 & 1 & 15 & 0-13 & 17-21 & 0.170 & 0.533 & 0.794 & 0.254 \\
+7B+8B & cal->test & native->parallel & pooled+global & 24 & 21 & 9 & 6 & 15 & 6 & 15 & 0-13 & 101-122 & 0.380 & 0.800 & 0.564 & 0.254 \\
+7B+8B & cal->test & parallel->native & full\_lang & 24 & 24 & 21 & 18 & 18 & 0 & 0 & 15-43 & 4-19 & 0.072 & 0.233 & 0.896 & 0.409 \\
+7B+8B & cal->test & parallel->native & en\_gate+lang\_thr & 24 & 24 & 20 & 17 & 18 & 0 & 0 & 15-43 & 4-19 & 0.084 & 0.233 & 0.874 & 0.405 \\
+7B+8B & cal->test & parallel->native & pooled+mondrian & 24 & 24 & 20 & 18 & 18 & 1 & 0 & 15-43 & 4-19 & 0.088 & 0.242 & 0.867 & 0.403 \\
+7B+8B & cal->test & parallel->native & lang\_thr:max\_entropy & 24 & 24 & 22 & 18 & 18 & 1 & 0 & 15-43 & 4-19 & 0.059 & 0.267 & 0.919 & 0.415 \\
+7B+8B & cal->test & parallel->native & en\_only & 24 & 24 & 13 & 10 & 18 & 5 & 0 & 15-43 & 17-19 & 0.238 & 0.410 & 0.687 & 0.361 \\
+7B+8B & cal->test & parallel->native & pooled+global & 24 & 24 & 19 & 14 & 18 & 0 & 0 & 15-43 & 33-40 & 0.139 & 0.133 & 0.757 & 0.395 \\
+7B+8B & nontrain & native->parallel & full\_lang & 24 & 24 & 10 & 4 & 18 & 8 & 9 & 7-32 & 36-82 & 0.355 & 0.657 & 0.560 & 0.244 \\
+7B+8B & nontrain & native->parallel & en\_gate+lang\_thr & 24 & 24 & 12 & 6 & 18 & 3 & 9 & 7-32 & 36-82 & 0.249 & 0.557 & 0.640 & 0.249 \\
+7B+8B & nontrain & native->parallel & pooled+mondrian & 24 & 24 & 13 & 7 & 18 & 7 & 9 & 7-32 & 36-82 & 0.312 & 0.657 & 0.577 & 0.251 \\
+7B+8B & nontrain & native->parallel & lang\_thr:max\_entropy & 24 & 24 & 16 & 10 & 18 & 0 & 9 & 7-32 & 36-82 & 0.173 & 0.185 & 0.746 & 0.264 \\
+7B+8B & nontrain & native->parallel & en\_only & 24 & 24 & 16 & 10 & 18 & 2 & 9 & 7-32 & 36-41 & 0.197 & 0.414 & 0.681 & 0.249 \\
+7B+8B & nontrain & native->parallel & pooled+global & 24 & 24 & 9 & 6 & 18 & 9 & 9 & 7-32 & 230-247 & 0.357 & 0.700 & 0.519 & 0.249 \\
+7B+8B & nontrain & parallel->native & full\_lang & 24 & 24 & 23 & 18 & 18 & 0 & 0 & 36-82 & 7-32 & 0.084 & 0.117 & 0.865 & 0.392 \\
+7B+8B & nontrain & parallel->native & en\_gate+lang\_thr & 24 & 24 & 19 & 14 & 18 & 2 & 0 & 36-82 & 7-32 & 0.120 & 0.227 & 0.823 & 0.381 \\
+7B+8B & nontrain & parallel->native & pooled+mondrian & 24 & 24 & 17 & 15 & 18 & 0 & 0 & 36-82 & 7-32 & 0.114 & 0.117 & 0.812 & 0.386 \\
+7B+8B & nontrain & parallel->native & lang\_thr:max\_entropy & 24 & 24 & 22 & 18 & 18 & 2 & 0 & 36-82 & 7-32 & 0.106 & 0.217 & 0.847 & 0.389 \\
+7B+8B & nontrain & parallel->native & en\_only & 24 & 24 & 18 & 13 & 18 & 3 & 0 & 36-82 & 28-32 & 0.176 & 0.269 & 0.743 & 0.369 \\
+7B+8B & nontrain & parallel->native & pooled+global & 24 & 24 & 19 & 15 & 18 & 1 & 0 & 36-82 & 55-74 & 0.135 & 0.118 & 0.775 & 0.380 \\
+\bottomrule
+\end{tabular}
+\end{table}

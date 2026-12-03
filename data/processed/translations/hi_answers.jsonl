@@ -1,0 +1,500 @@
+{"id": "hi-nat-0000", "lang": "hi", "answers": ["1822"], "answers_en_mt": ["1822"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0001", "lang": "hi", "answers": ["१७"], "answers_en_mt": ["17"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0002", "lang": "hi", "answers": ["मोदी सरकार"], "answers_en_mt": ["Modi government"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0003", "lang": "hi", "answers": ["अप्रैल 2010"], "answers_en_mt": ["April 2010"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0004", "lang": "hi", "answers": ["अरावली पर्वतमाला"], "answers_en_mt": ["Aravalli mountain range"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0005", "lang": "hi", "answers": ["मालवा"], "answers_en_mt": ["Malwa"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0006", "lang": "hi", "answers": ["मथुरा"], "answers_en_mt": ["mathura"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0007", "lang": "hi", "answers": ["रमाबाई"], "answers_en_mt": ["rambay"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0008", "lang": "hi", "answers": ["अशोकवाटिका"], "answers_en_mt": ["Ashoka"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0009", "lang": "hi", "answers": ["अस्थाई अदालत"], "answers_en_mt": ["temporary court"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0010", "lang": "hi", "answers": ["वकटकों"], "answers_en_mt": ["time travelers"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0011", "lang": "hi", "answers": ["भीमराव आम्बेडकर"], "answers_en_mt": ["Bhimrao Ambedkar"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0012", "lang": "hi", "answers": ["दीक्षाभूमि"], "answers_en_mt": ["land of initiation"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0013", "lang": "hi", "answers": ["तलिकोट के युद्ध"], "answers_en_mt": ["Battle of Talikot"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0014", "lang": "hi", "answers": ["औरंगजेब"], "answers_en_mt": ["Aurangzeb"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0015", "lang": "hi", "answers": ["13880 मेगावॉट"], "answers_en_mt": ["13880 MW"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0016", "lang": "hi", "answers": ["सिखमत"], "answers_en_mt": ["Sikhmat"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0017", "lang": "hi", "answers": ["तीन"], "answers_en_mt": ["three"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0018", "lang": "hi", "answers": ["१६८८"], "answers_en_mt": ["1688"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0019", "lang": "hi", "answers": ["राज्यवर्धन"], "answers_en_mt": ["state enrichment"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0020", "lang": "hi", "answers": ["१८३७"], "answers_en_mt": ["1837"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0021", "lang": "hi", "answers": ["शिवाजी महाराज"], "answers_en_mt": ["Shivaji Maharaj"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0022", "lang": "hi", "answers": ["अंग्रेज अफसर कर्जन"], "answers_en_mt": ["British officer Curzon"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0023", "lang": "hi", "answers": ["बालाजी जी"], "answers_en_mt": ["Balaji is"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0024", "lang": "hi", "answers": ["95 मील"], "answers_en_mt": ["95 miles"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0025", "lang": "hi", "answers": ["मगध"], "answers_en_mt": ["magdha"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0026", "lang": "hi", "answers": ["ऋग्वेद"], "answers_en_mt": ["Rigveda"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0027", "lang": "hi", "answers": ["गुजरात और मालवा"], "answers_en_mt": ["Gujarat and Malwa"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0028", "lang": "hi", "answers": ["यजुर्वेद"], "answers_en_mt": ["Yajurveda"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0029", "lang": "hi", "answers": ["1 सीई"], "answers_en_mt": ["1 C.E."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0030", "lang": "hi", "answers": ["700 घोड़े"], "answers_en_mt": ["700 horses"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0031", "lang": "hi", "answers": ["750 करोड़ रुपये"], "answers_en_mt": ["Rs. 750 crore"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0032", "lang": "hi", "answers": ["१५ अगस्त, १९४७"], "answers_en_mt": ["August 15, 1947"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0033", "lang": "hi", "answers": ["माता सुन्दरी"], "answers_en_mt": ["mother beautiful"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0034", "lang": "hi", "answers": ["सीता"], "answers_en_mt": ["seeth"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0035", "lang": "hi", "answers": ["चार"], "answers_en_mt": ["four"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0036", "lang": "hi", "answers": ["१९४२"], "answers_en_mt": ["1942"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0037", "lang": "hi", "answers": ["ज़ेन"], "answers_en_mt": ["Zen"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0038", "lang": "hi", "answers": ["भट्टाचार्य"], "answers_en_mt": ["Bhattacharya"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0039", "lang": "hi", "answers": ["१९४७"], "answers_en_mt": ["1947"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0040", "lang": "hi", "answers": ["महाराष्ट्र"], "answers_en_mt": ["Maharashtra"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0041", "lang": "hi", "answers": ["10 प्रतिशत"], "answers_en_mt": ["10 percent"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0042", "lang": "hi", "answers": ["स्वर्ण युग"], "answers_en_mt": ["golden age"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0043", "lang": "hi", "answers": ["हिन्दी"], "answers_en_mt": ["Hindi"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0044", "lang": "hi", "answers": ["बुद्ध मुस्कराए"], "answers_en_mt": ["Buddha smiled"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0045", "lang": "hi", "answers": ["मदनलाल ढींगरा"], "answers_en_mt": ["Madanalal Dhingra"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0046", "lang": "hi", "answers": ["भक्ति के सर्वोच्च रूप"], "answers_en_mt": ["The Highest Form of Devotion"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0047", "lang": "hi", "answers": ["सन् 1799"], "answers_en_mt": ["The year 1799"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0048", "lang": "hi", "answers": ["1946 ई."], "answers_en_mt": ["1946 C.E."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0049", "lang": "hi", "answers": ["एलफिंस्टन कॉलेज"], "answers_en_mt": ["Elphinstone college"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0050", "lang": "hi", "answers": ["योगकारा"], "answers_en_mt": ["yogacara"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0051", "lang": "hi", "answers": ["हिमाचल प्रदेश"], "answers_en_mt": ["state of Himachal Pradesh"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0052", "lang": "hi", "answers": ["1959"], "answers_en_mt": ["1959"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0053", "lang": "hi", "answers": ["माण्डले (बर्मा) जेल"], "answers_en_mt": ["Mandalay (Burma) prison"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0054", "lang": "hi", "answers": ["लाल बहादुर शास्त्री"], "answers_en_mt": ["Lal Bahadur Shastri"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0055", "lang": "hi", "answers": ["गोविंद वल्लभ पंत"], "answers_en_mt": ["Govind Vallabh Pant"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0056", "lang": "hi", "answers": ["18 बालश्रमिक परियोजनाएं"], "answers_en_mt": ["18 Child labour projects"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0057", "lang": "hi", "answers": ["साउथबरो समिति के समक्ष"], "answers_en_mt": ["Before the Southborough Committee"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0058", "lang": "hi", "answers": ["राजा बिम्बसार"], "answers_en_mt": ["King Bimbasar"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0059", "lang": "hi", "answers": ["मैसूर युद्ध में"], "answers_en_mt": ["in the battle of Mysore"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0060", "lang": "hi", "answers": ["चार"], "answers_en_mt": ["four"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0061", "lang": "hi", "answers": ["1577"], "answers_en_mt": ["1577"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0062", "lang": "hi", "answers": ["1923 ई."], "answers_en_mt": ["1923 C.E."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0063", "lang": "hi", "answers": ["हरख देव जोशी"], "answers_en_mt": ["Hark Dev Joshi"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0064", "lang": "hi", "answers": ["पांच"], "answers_en_mt": ["five"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0065", "lang": "hi", "answers": ["मलिक मुहम्म्द"], "answers_en_mt": ["Malik Muhammad"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0066", "lang": "hi", "answers": ["पाणिनि"], "answers_en_mt": ["waterfall"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0067", "lang": "hi", "answers": ["जयस्तंभ"], "answers_en_mt": ["Jayasthambha"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0068", "lang": "hi", "answers": ["47 नरों के अनुपात में 100 मादाएं"], "answers_en_mt": ["47 males to 100 females"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0069", "lang": "hi", "answers": ["पंखों की गुणवत्ता"], "answers_en_mt": ["Quality of wings"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0070", "lang": "hi", "answers": ["अजातशत्रु"], "answers_en_mt": ["enemy"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0071", "lang": "hi", "answers": ["सूर्योदय पर"], "answers_en_mt": ["at sunrise"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0072", "lang": "hi", "answers": ["खगोलीय गणनाओं"], "answers_en_mt": ["astronomical calculations"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0073", "lang": "hi", "answers": ["धननंद"], "answers_en_mt": ["wealthy"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0074", "lang": "hi", "answers": ["रथ रूप में"], "answers_en_mt": ["chariot form"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0075", "lang": "hi", "answers": ["यमन"], "answers_en_mt": ["the Yemen"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0076", "lang": "hi", "answers": ["शिवस्कंदवर्मन"], "answers_en_mt": ["Shivskandvarman"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0077", "lang": "hi", "answers": ["आगरा"], "answers_en_mt": ["agra"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0078", "lang": "hi", "answers": ["परवर्ती गुप्त वंश"], "answers_en_mt": ["Successive secret lineage"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0079", "lang": "hi", "answers": ["नरेन्द्र मोदी"], "answers_en_mt": ["Narendra Modi"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0080", "lang": "hi", "answers": ["तेलंगाना और रायलसीमा"], "answers_en_mt": ["Telangana and Rayalaseema"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0081", "lang": "hi", "answers": ["12,742"], "answers_en_mt": ["12,742"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0082", "lang": "hi", "answers": ["१७६७"], "answers_en_mt": ["1767"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0083", "lang": "hi", "answers": ["गुर्जर परमार वंश"], "answers_en_mt": ["Gurjar Parmar dynasty"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0084", "lang": "hi", "answers": ["श्रीलंका के राजा तिस्स"], "answers_en_mt": ["King Tissus of Sri Lanka"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0085", "lang": "hi", "answers": ["देहली और लखनऊ"], "answers_en_mt": ["Dehli and Lucknow"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0086", "lang": "hi", "answers": ["कदंब रविवर्मन्"], "answers_en_mt": ["Kadhamb Ravivarman"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0087", "lang": "hi", "answers": ["डाक्टर अर्चिबाल्ड"], "answers_en_mt": ["Dr. Archibald was a doctor."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0088", "lang": "hi", "answers": ["कोलकाता"], "answers_en_mt": ["Calcutta city"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0089", "lang": "hi", "answers": ["१९५६"], "answers_en_mt": ["1956"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0090", "lang": "hi", "answers": ["धमेख स्तूप"], "answers_en_mt": ["thamech stupa"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0091", "lang": "hi", "answers": ["मद्रास"], "answers_en_mt": ["Madras"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0092", "lang": "hi", "answers": ["काली"], "answers_en_mt": ["black"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0093", "lang": "hi", "answers": ["ललिता के आँसू"], "answers_en_mt": ["Lalita's tears"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0094", "lang": "hi", "answers": ["वैश्य समुदाय"], "answers_en_mt": ["Vaishya community"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0095", "lang": "hi", "answers": ["बैरम खां"], "answers_en_mt": ["baram khan"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0096", "lang": "hi", "answers": ["क्रान्तिकारियों का वकील"], "answers_en_mt": ["Advocate for the Revolutionaries"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0097", "lang": "hi", "answers": ["सारनाथ"], "answers_en_mt": ["sarnath"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0098", "lang": "hi", "answers": ["जुलाई 1917"], "answers_en_mt": ["July 1917"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0099", "lang": "hi", "answers": ["उष्णकटिबंधीय मानसूनी"], "answers_en_mt": ["tropical monsoon"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0100", "lang": "hi", "answers": ["चेन्नई पोर्ट"], "answers_en_mt": ["Chennai Port"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0101", "lang": "hi", "answers": ["केम्ब्रिया-पूर्व(Precambrian) चट्टानों"], "answers_en_mt": ["Cambrian-East ((Precambrian)) rocks"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0102", "lang": "hi", "answers": ["७.५० से १५ रु"], "answers_en_mt": ["Rs. 7.50 to Rs. 15"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0103", "lang": "hi", "answers": ["शाहजहाँनाबाद"], "answers_en_mt": ["Shahjahanbad"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0104", "lang": "hi", "answers": ["दशहरी आम"], "answers_en_mt": ["deciduous common"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0105", "lang": "hi", "answers": ["हूण शासक मिहिरकुल"], "answers_en_mt": ["Hun ruler Mihirkul"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0106", "lang": "hi", "answers": ["915 मीटर"], "answers_en_mt": ["915 m"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0107", "lang": "hi", "answers": ["छ:"], "answers_en_mt": ["six:"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0108", "lang": "hi", "answers": ["8 लाख"], "answers_en_mt": ["eight million"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0109", "lang": "hi", "answers": ["पश्चिमी तथा दक्षिणी"], "answers_en_mt": ["western and southern"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0110", "lang": "hi", "answers": ["बीस हजा़र मज़दूरों"], "answers_en_mt": ["Twenty thousand workers"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0111", "lang": "hi", "answers": ["राजेंद्र प्रथम"], "answers_en_mt": ["Rajendra I"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0112", "lang": "hi", "answers": ["3 अरब 20 करोड़ रुपए,"], "answers_en_mt": ["3 billion 20 crore rupees,"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0113", "lang": "hi", "answers": ["दीपावली"], "answers_en_mt": ["diwali"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0114", "lang": "hi", "answers": ["600 साल"], "answers_en_mt": ["600 years"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0115", "lang": "hi", "answers": ["कामदा किंकर मुखर्जी"], "answers_en_mt": ["Kamda Kinkar Mukherjee was born"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0116", "lang": "hi", "answers": ["१४ फ़रवरी, १५५६"], "answers_en_mt": ["February 14, 1556"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0117", "lang": "hi", "answers": ["श्वेत संगमर्मर का मक़बरा"], "answers_en_mt": ["Tomb of white marble"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0118", "lang": "hi", "answers": ["ज़फ़रनामा"], "answers_en_mt": ["saffron"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0119", "lang": "hi", "answers": ["64"], "answers_en_mt": ["64"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0120", "lang": "hi", "answers": ["नरेंद मोदी"], "answers_en_mt": ["Narendra Modi"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0121", "lang": "hi", "answers": ["1969"], "answers_en_mt": ["1969"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0122", "lang": "hi", "answers": ["बी आर टी कॉरिडोर"], "answers_en_mt": ["BRT corridor"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0123", "lang": "hi", "answers": ["नेपाल के कपिलवस्तु"], "answers_en_mt": ["Kapilwastu of Nepal"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0124", "lang": "hi", "answers": ["१.२३१ करोड़ हेक्टेयर"], "answers_en_mt": ["1. 231 crore hectares"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0125", "lang": "hi", "answers": ["चार्ल्स"], "answers_en_mt": ["charles"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0126", "lang": "hi", "answers": ["27 जुलाई 1897"], "answers_en_mt": ["July 27, 1897"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0127", "lang": "hi", "answers": ["कार्य/रोजगार"], "answers_en_mt": ["work / employment"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0128", "lang": "hi", "answers": ["शक्तिवर्मन्"], "answers_en_mt": ["power"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0129", "lang": "hi", "answers": ["विक्रमादित्य"], "answers_en_mt": ["wickramaditya"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0130", "lang": "hi", "answers": ["सन्‌ १५६०"], "answers_en_mt": ["The year 1560"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0131", "lang": "hi", "answers": ["जयपुर"], "answers_en_mt": ["Jaipur"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0132", "lang": "hi", "answers": ["३०जन्वरी, १९४८"], "answers_en_mt": ["January 30, 1948"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0133", "lang": "hi", "answers": ["2,000 फीट"], "answers_en_mt": ["2,000 feet"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0134", "lang": "hi", "answers": ["1921"], "answers_en_mt": ["1921"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0135", "lang": "hi", "answers": ["हर्षवर्धन"], "answers_en_mt": ["Harsh Vardhan"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0136", "lang": "hi", "answers": ["१५३७"], "answers_en_mt": ["1537"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0137", "lang": "hi", "answers": ["विवर्तनिक प्लेट्स"], "answers_en_mt": ["diffraction plates"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0138", "lang": "hi", "answers": ["नंद वंश"], "answers_en_mt": ["Nanda dynasty"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0139", "lang": "hi", "answers": ["मराठा समूहों"], "answers_en_mt": ["Maratha groups"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0140", "lang": "hi", "answers": ["1,50,000 फ़ौज"], "answers_en_mt": ["150,000 soldiers"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0141", "lang": "hi", "answers": ["हृदयाघात"], "answers_en_mt": ["heart attack"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0142", "lang": "hi", "answers": ["उत्तर प्रदेश"], "answers_en_mt": ["state of Uttar Pradesh"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0143", "lang": "hi", "answers": ["एमएसएमई क्षेत्र"], "answers_en_mt": ["MSME sector"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0144", "lang": "hi", "answers": ["5000 सैनिकों"], "answers_en_mt": ["5000 soldiers"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0145", "lang": "hi", "answers": ["चंद्रगुप्त मौर्य"], "answers_en_mt": ["Chandragupta Maurya"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0146", "lang": "hi", "answers": ["वेदव्यास जी"], "answers_en_mt": ["Vedavyas Ji"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0147", "lang": "hi", "answers": ["जेसोर"], "answers_en_mt": ["jessor"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0148", "lang": "hi", "answers": ["१७५"], "answers_en_mt": ["175"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0149", "lang": "hi", "answers": ["बिस्मिल"], "answers_en_mt": ["Bismil"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0150", "lang": "hi", "answers": ["1526"], "answers_en_mt": ["1526"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0151", "lang": "hi", "answers": ["अथर्ववेद"], "answers_en_mt": ["Atharvaveda"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0152", "lang": "hi", "answers": ["2007"], "answers_en_mt": ["2007"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0153", "lang": "hi", "answers": ["वाकणकर और काजरेकर"], "answers_en_mt": ["Wakhankar and Kajarekar"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0154", "lang": "hi", "answers": ["डॉ॰भीमराव अम्बेडकर बस टर्मिनस"], "answers_en_mt": ["Dr. Bhimrao Ambedkar bus terminal"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0155", "lang": "hi", "answers": ["पितृहन्ता वंश"], "answers_en_mt": ["patriarchal lineage"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0156", "lang": "hi", "answers": ["११२ लाख"], "answers_en_mt": ["one hundred and twelve million"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0157", "lang": "hi", "answers": ["148,000 किमी"], "answers_en_mt": ["one hundred and forty-eight thousand kilometers"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0158", "lang": "hi", "answers": ["१८"], "answers_en_mt": ["18"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0159", "lang": "hi", "answers": ["इंडियन ओपिनियन"], "answers_en_mt": ["Indian Opinion"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0160", "lang": "hi", "answers": ["ज्ञानेंद्रिय"], "answers_en_mt": ["sensory"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0161", "lang": "hi", "answers": ["संस्कृत"], "answers_en_mt": ["Sanskrit language"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0162", "lang": "hi", "answers": ["24 अक्टूबर 2006"], "answers_en_mt": ["24th of October 2006"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0163", "lang": "hi", "answers": ["अकबर"], "answers_en_mt": ["Akbar"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0164", "lang": "hi", "answers": ["बाबर"], "answers_en_mt": ["Babar"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0165", "lang": "hi", "answers": ["धन और समृद्धि की देवी"], "answers_en_mt": ["Goddess of wealth and prosperity"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0166", "lang": "hi", "answers": ["वेकंटपतिदेव"], "answers_en_mt": ["Vaikunthapatyadev"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0167", "lang": "hi", "answers": ["पुत्रकामेष्टि यज्ञ"], "answers_en_mt": ["Sonameshti Yajna"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0168", "lang": "hi", "answers": ["सन 1606"], "answers_en_mt": ["year 1606"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0169", "lang": "hi", "answers": ["रक्षा मंत्री"], "answers_en_mt": ["Minister of Defence"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0170", "lang": "hi", "answers": ["1947"], "answers_en_mt": ["1947"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0171", "lang": "hi", "answers": ["सुबेल पर्वत"], "answers_en_mt": ["Subel Mountains"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0172", "lang": "hi", "answers": ["मोर"], "answers_en_mt": ["moor"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0173", "lang": "hi", "answers": ["गोनेर"], "answers_en_mt": ["gowner"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0174", "lang": "hi", "answers": ["नेपाली प्रधानमंत्री सुशील कोइराला"], "answers_en_mt": ["Nepali Prime Minister Sushil Koirala"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0175", "lang": "hi", "answers": ["नेशनल पार्टी ऑफ़ इंडिया"], "answers_en_mt": ["National Party of India"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0176", "lang": "hi", "answers": ["5,000 मीटर"], "answers_en_mt": ["5,000 meters"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0177", "lang": "hi", "answers": ["विजया लक्ष्मी"], "answers_en_mt": ["Vijaya Lakshmi"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0178", "lang": "hi", "answers": ["अजातशत्रु"], "answers_en_mt": ["enemy"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0179", "lang": "hi", "answers": ["यमुनाबाई"], "answers_en_mt": ["Yamunabai"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0180", "lang": "hi", "answers": ["राजतन्त्र"], "answers_en_mt": ["monarchy"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0181", "lang": "hi", "answers": ["पूर्वरूप, रूप, संप्राप्ति और उपशय"], "answers_en_mt": ["Prefix, form, suffix and suffix"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0182", "lang": "hi", "answers": ["100 घंटे"], "answers_en_mt": ["100 hours"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0183", "lang": "hi", "answers": ["लाल सिंह"], "answers_en_mt": ["red lion"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0184", "lang": "hi", "answers": ["श्‍यामला"], "answers_en_mt": ["shyamla"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0185", "lang": "hi", "answers": ["आम्बेडकर"], "answers_en_mt": ["Ambedkar"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0186", "lang": "hi", "answers": ["पितामह भीष्म"], "answers_en_mt": ["Father Bhishma"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0187", "lang": "hi", "answers": ["जून, 1972"], "answers_en_mt": ["June, 1972"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0188", "lang": "hi", "answers": ["पाटलिपुत्र"], "answers_en_mt": ["patliputra"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0189", "lang": "hi", "answers": ["महाराजा जयसिंह (द्वितीय)"], "answers_en_mt": ["Maharaja Jay Singh (second)"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0190", "lang": "hi", "answers": ["गुरु अर्जुन-देव"], "answers_en_mt": ["Guru Arjuna - dev"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0191", "lang": "hi", "answers": ["6.3 मिलियन"], "answers_en_mt": ["6.3 million"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0192", "lang": "hi", "answers": ["बौद्ध धम्म"], "answers_en_mt": ["Buddhism"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0193", "lang": "hi", "answers": ["सवाई जयसिंह"], "answers_en_mt": ["Sawai Jaisingh"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0194", "lang": "hi", "answers": ["दलाई लामा"], "answers_en_mt": ["the Dalai Lama"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0195", "lang": "hi", "answers": ["सदावाहिनी नदियों"], "answers_en_mt": ["ever flowing rivers"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0196", "lang": "hi", "answers": ["कर्नल कैकेंजी"], "answers_en_mt": ["Colonel Kakanji"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0197", "lang": "hi", "answers": ["नानाराव"], "answers_en_mt": ["narrow"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0198", "lang": "hi", "answers": ["79"], "answers_en_mt": ["79"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0199", "lang": "hi", "answers": ["11 अगस्त 1961"], "answers_en_mt": ["11th of August 1961"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0200", "lang": "hi", "answers": ["विष्णुवर्धन्"], "answers_en_mt": ["Vishnuvardhan"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0201", "lang": "hi", "answers": ["टीस्ता"], "answers_en_mt": ["teaspoon"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0202", "lang": "hi", "answers": ["गुजरात"], "answers_en_mt": ["state of Gujarat"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0203", "lang": "hi", "answers": ["गाय"], "answers_en_mt": ["cow"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0204", "lang": "hi", "answers": ["1938"], "answers_en_mt": ["1938"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0205", "lang": "hi", "answers": ["महाड शहर"], "answers_en_mt": ["great city"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0206", "lang": "hi", "answers": ["40 लाख"], "answers_en_mt": ["40 million"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0207", "lang": "hi", "answers": ["१८ मई १७२४"], "answers_en_mt": ["May 18th, 1724"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0208", "lang": "hi", "answers": ["1.3%"], "answers_en_mt": ["1.3%"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0209", "lang": "hi", "answers": ["लक्ष्मी"], "answers_en_mt": ["Lakshmi"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0210", "lang": "hi", "answers": ["अहमदनगर"], "answers_en_mt": ["Ahmednagar"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0211", "lang": "hi", "answers": ["1898 में"], "answers_en_mt": ["in the year 1898"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0212", "lang": "hi", "answers": ["हावड़ा जंक्शन और सियालदह जंक्शन"], "answers_en_mt": ["Howrah Junction and Sialdah Junction"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0213", "lang": "hi", "answers": ["दिल्ली"], "answers_en_mt": ["city of Delhi"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0214", "lang": "hi", "answers": ["जून 1917"], "answers_en_mt": ["June 1917"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0215", "lang": "hi", "answers": ["१९१८"], "answers_en_mt": ["1918"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0216", "lang": "hi", "answers": ["लक्ष्मण"], "answers_en_mt": ["laxman"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0217", "lang": "hi", "answers": ["इब्राहीम लोदी"], "answers_en_mt": ["Abraham and Lot"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0218", "lang": "hi", "answers": ["6,000 इरावदी"], "answers_en_mt": ["6,000 Irrawaddy"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0219", "lang": "hi", "answers": ["धारा 370"], "answers_en_mt": ["section 370"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0220", "lang": "hi", "answers": ["२२० वर्ग किलोमीटर"], "answers_en_mt": ["220 square kilometers"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0221", "lang": "hi", "answers": ["पशुपतिनाथ ज्योतिर्लिंग"], "answers_en_mt": ["Pashupatinath Jyotirling"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0222", "lang": "hi", "answers": ["1950"], "answers_en_mt": ["1950"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0223", "lang": "hi", "answers": ["बैराम खान"], "answers_en_mt": ["Bayram Khan"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0224", "lang": "hi", "answers": ["रुहेलखण्ड"], "answers_en_mt": ["Rural District"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0225", "lang": "hi", "answers": ["वजाहत मिर्ज़ा"], "answers_en_mt": ["Explained Mirza"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0226", "lang": "hi", "answers": ["महाजन"], "answers_en_mt": ["high priest"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0227", "lang": "hi", "answers": ["आर्यभट्ट"], "answers_en_mt": ["aryabhatta"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0228", "lang": "hi", "answers": ["चीन"], "answers_en_mt": ["China"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0229", "lang": "hi", "answers": ["धर्म महापात्र"], "answers_en_mt": ["Dharma Mahapatra"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0230", "lang": "hi", "answers": ["2,255"], "answers_en_mt": ["2,255"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0231", "lang": "hi", "answers": ["अकबर"], "answers_en_mt": ["Akbar"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0232", "lang": "hi", "answers": ["कर्नल जेम्स टाॅड"], "answers_en_mt": ["Colonel James Tad"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0233", "lang": "hi", "answers": ["पाँच"], "answers_en_mt": ["five"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0234", "lang": "hi", "answers": ["प्रत्यक्ष"], "answers_en_mt": ["direct"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0235", "lang": "hi", "answers": ["कुलंथपीठ"], "answers_en_mt": ["mounted"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0236", "lang": "hi", "answers": ["कौशिरिव-कौशल नामक चन्द्रवंशी"], "answers_en_mt": ["Chandravanshi named Kaushiriv - Kaushal"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0237", "lang": "hi", "answers": ["१८१७"], "answers_en_mt": ["1817"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0238", "lang": "hi", "answers": ["17.55 मी."], "answers_en_mt": ["17.55 m"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0239", "lang": "hi", "answers": ["राजा जनक"], "answers_en_mt": ["father of kings"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0240", "lang": "hi", "answers": ["मैत्रिपाला सिरिसेना"], "answers_en_mt": ["Maithripala Sirisena"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0241", "lang": "hi", "answers": ["चन्द्रगुप्त मौर्य"], "answers_en_mt": ["Chandragupta Maurya"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0242", "lang": "hi", "answers": ["जनवरी 1910"], "answers_en_mt": ["January 1910"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0243", "lang": "hi", "answers": ["गोवर्द्धन"], "answers_en_mt": ["increase"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0244", "lang": "hi", "answers": ["महाप्रभु बल्लभाचार्य"], "answers_en_mt": ["Mahaprabhu Ballabhacharya"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0245", "lang": "hi", "answers": ["अवध"], "answers_en_mt": ["obsolete"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0246", "lang": "hi", "answers": ["तीन"], "answers_en_mt": ["three"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0247", "lang": "hi", "answers": ["१६३८"], "answers_en_mt": ["1638"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0248", "lang": "hi", "answers": ["एक बार"], "answers_en_mt": ["once"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0249", "lang": "hi", "answers": ["‘बाणभट्ट’ और ‘मयूरभट्ट"], "answers_en_mt": ["Banebhutt  and Ayurbhutt"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0250", "lang": "hi", "answers": ["सन्‌ १५६२ में"], "answers_en_mt": ["In the year 1562"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0251", "lang": "hi", "answers": ["काशी"], "answers_en_mt": ["Kashi"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0252", "lang": "hi", "answers": ["हिन्दू कोड बिल"], "answers_en_mt": ["Hindu code bill"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0253", "lang": "hi", "answers": ["पाँच"], "answers_en_mt": ["five"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0254", "lang": "hi", "answers": ["हर्षवर्धन"], "answers_en_mt": ["Harsh Vardhan"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0255", "lang": "hi", "answers": ["4,845.34 मेगावाट"], "answers_en_mt": ["4,845.34 MW"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0256", "lang": "hi", "answers": ["12"], "answers_en_mt": ["12"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0257", "lang": "hi", "answers": ["तैमूर"], "answers_en_mt": ["teymur"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0258", "lang": "hi", "answers": ["विजयनगर साम्राज्य"], "answers_en_mt": ["Vijayanagara Empire"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0259", "lang": "hi", "answers": ["1935 ई०"], "answers_en_mt": ["1935 C.E."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0260", "lang": "hi", "answers": ["जन्माष्टमी"], "answers_en_mt": ["Janmashtami"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0261", "lang": "hi", "answers": ["१८५५"], "answers_en_mt": ["1855"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0262", "lang": "hi", "answers": ["जिज"], "answers_en_mt": ["jizz"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0263", "lang": "hi", "answers": ["दक्षिण"], "answers_en_mt": ["south"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0264", "lang": "hi", "answers": ["1231"], "answers_en_mt": ["1231"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0265", "lang": "hi", "answers": ["२ अक्टूबर"], "answers_en_mt": ["October 2"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0266", "lang": "hi", "answers": ["न्यायी क्षत्रिय"], "answers_en_mt": ["Justice Kshatriya"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0267", "lang": "hi", "answers": ["७ नवंबर"], "answers_en_mt": ["7th of November"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0268", "lang": "hi", "answers": ["महात्मा गांधी"], "answers_en_mt": ["Mahatma Gandhi"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0269", "lang": "hi", "answers": ["१५६३"], "answers_en_mt": ["1563"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0270", "lang": "hi", "answers": ["द्विसदनात्मक संसद वेस्टमिन्स्टर शैली"], "answers_en_mt": ["Westminster style bicameral parliament"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0271", "lang": "hi", "answers": ["चोल देश"], "answers_en_mt": ["Chola country"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0272", "lang": "hi", "answers": ["एपीजे अब्दुल कलाम"], "answers_en_mt": ["A. P. J. Abdul Kalam"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0273", "lang": "hi", "answers": ["दिन में"], "answers_en_mt": ["in the day"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0274", "lang": "hi", "answers": ["स्र्ब्लोह ग्रन्थ"], "answers_en_mt": ["The book of Srebloh"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0275", "lang": "hi", "answers": ["पच्चडी"], "answers_en_mt": ["piglet"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0276", "lang": "hi", "answers": ["326 ईसापूर्व"], "answers_en_mt": ["326 B.C.E."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0277", "lang": "hi", "answers": ["९९०-१२१० ई."], "answers_en_mt": ["990 - 1210 C.E."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0278", "lang": "hi", "answers": ["अट्‌ठाइस पर्वत चोटियाँ"], "answers_en_mt": ["Twenty - eight mountain peaks"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0279", "lang": "hi", "answers": ["00:49 बजे"], "answers_en_mt": ["00:49 in the morning"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0280", "lang": "hi", "answers": ["निर्यात संवर्द्धन औद्योगिक पार्क"], "answers_en_mt": ["Export promotion industrial parks"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0281", "lang": "hi", "answers": ["शुष्क उष्णकटिबंधीय"], "answers_en_mt": ["dry tropical"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0282", "lang": "hi", "answers": ["मुग़लों"], "answers_en_mt": ["Mughals"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0283", "lang": "hi", "answers": ["अकबर"], "answers_en_mt": ["Akbar"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0284", "lang": "hi", "answers": ["दिसम्बर 1929"], "answers_en_mt": ["December of 1929"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0285", "lang": "hi", "answers": ["1930"], "answers_en_mt": ["1930"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0286", "lang": "hi", "answers": ["राजा सुलैमान"], "answers_en_mt": ["King Solomon"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0287", "lang": "hi", "answers": ["विष्णु"], "answers_en_mt": ["Vishnu"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0288", "lang": "hi", "answers": ["सिख"], "answers_en_mt": ["Sikh"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0289", "lang": "hi", "answers": ["उज्जैन"], "answers_en_mt": ["Ujjain"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0290", "lang": "hi", "answers": ["१७४ कि॰मी॰²"], "answers_en_mt": ["174 km2"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0291", "lang": "hi", "answers": ["1799 ई."], "answers_en_mt": ["1799 C.E."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0292", "lang": "hi", "answers": ["80प्रतिशत"], "answers_en_mt": ["eighty percent"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0293", "lang": "hi", "answers": ["1972"], "answers_en_mt": ["1972"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0294", "lang": "hi", "answers": ["सवाई जयसिंह"], "answers_en_mt": ["Sawai Jaisingh"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0295", "lang": "hi", "answers": ["29 अगस्त 1947"], "answers_en_mt": ["29th of August 1947"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0296", "lang": "hi", "answers": ["1964"], "answers_en_mt": ["1964"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0297", "lang": "hi", "answers": ["10 साल"], "answers_en_mt": ["10 years"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0298", "lang": "hi", "answers": ["1975"], "answers_en_mt": ["1975"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0299", "lang": "hi", "answers": ["सिकंदर जहां बेग़म"], "answers_en_mt": ["Alexander where Begum"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0300", "lang": "hi", "answers": ["नेपाल"], "answers_en_mt": ["Nepal"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0301", "lang": "hi", "answers": ["29,029 फीट"], "answers_en_mt": ["29,029 feet"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0302", "lang": "hi", "answers": ["विंष्णु"], "answers_en_mt": ["Vishnu"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0303", "lang": "hi", "answers": ["मिशिगन यूनिवर्सिटी"], "answers_en_mt": ["University of Michigan"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0304", "lang": "hi", "answers": ["कृष्णा"], "answers_en_mt": ["Krishna"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0305", "lang": "hi", "answers": ["श्रीनगर"], "answers_en_mt": ["Srinagar"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0306", "lang": "hi", "answers": ["४.९४%"], "answers_en_mt": ["4.94%"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0307", "lang": "hi", "answers": ["आन्ध्रवासी"], "answers_en_mt": ["Andhra"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0308", "lang": "hi", "answers": ["भगवान शिव"], "answers_en_mt": ["Lord Shiva"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0309", "lang": "hi", "answers": ["मनमोहन सिंह"], "answers_en_mt": ["manmohan singh"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0310", "lang": "hi", "answers": ["8 अगस्त, 1930"], "answers_en_mt": ["August 8, 1930"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0311", "lang": "hi", "answers": ["25 फरवरी, 2013"], "answers_en_mt": ["February 25, 2013"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0312", "lang": "hi", "answers": ["जोशियों"], "answers_en_mt": ["enthusiastic"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0313", "lang": "hi", "answers": ["कर्नूल"], "answers_en_mt": ["colonel"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0314", "lang": "hi", "answers": ["बौद्ध धर्म"], "answers_en_mt": ["Buddhism"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0315", "lang": "hi", "answers": ["फूलों का मैदान"], "answers_en_mt": ["field of flowers"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0316", "lang": "hi", "answers": ["१८वीं शताब्दी"], "answers_en_mt": ["18th century"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0317", "lang": "hi", "answers": ["पूर्व"], "answers_en_mt": ["eastern"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0318", "lang": "hi", "answers": ["सन १९२७"], "answers_en_mt": ["The year was 1927."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0319", "lang": "hi", "answers": ["कन्नौज"], "answers_en_mt": ["cannows"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0320", "lang": "hi", "answers": ["पाटलिपुत्र"], "answers_en_mt": ["patliputra"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0321", "lang": "hi", "answers": ["लखनऊ"], "answers_en_mt": ["city of Lucknow"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0322", "lang": "hi", "answers": ["यूपीए"], "answers_en_mt": ["UPA"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0323", "lang": "hi", "answers": ["१ मई, १९६०"], "answers_en_mt": ["May 1, 1960"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0324", "lang": "hi", "answers": ["1960 और 1970"], "answers_en_mt": ["1960s and 1970s"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0325", "lang": "hi", "answers": ["नए वर्ष"], "answers_en_mt": ["new year"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0326", "lang": "hi", "answers": ["नेहरू पार्क"], "answers_en_mt": ["Nehru Park"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0327", "lang": "hi", "answers": ["541"], "answers_en_mt": ["541"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0328", "lang": "hi", "answers": ["जैन और बौद्ध ग्रंथों"], "answers_en_mt": ["Jain and Buddhist texts"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0329", "lang": "hi", "answers": ["अकबराबाद"], "answers_en_mt": ["Akbarabad"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0330", "lang": "hi", "answers": ["4 करोड़ 70"], "answers_en_mt": ["four hundred and seventy"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0331", "lang": "hi", "answers": ["जून 1915"], "answers_en_mt": ["June 1915"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0332", "lang": "hi", "answers": ["मोतीलाल नेहरू"], "answers_en_mt": ["Motilal Nehru"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0333", "lang": "hi", "answers": ["4 लाख हूण"], "answers_en_mt": ["4 lakh Huns"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0334", "lang": "hi", "answers": ["19 अप्रैल 1975"], "answers_en_mt": ["19th of April 1975"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0335", "lang": "hi", "answers": ["कुलोत्तुंग"], "answers_en_mt": ["cullotung"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0336", "lang": "hi", "answers": ["1765 ईस्वी"], "answers_en_mt": ["1765 C.E."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0337", "lang": "hi", "answers": ["जाम्बवन्त"], "answers_en_mt": ["perpendicular"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0338", "lang": "hi", "answers": ["बालोद"], "answers_en_mt": ["whip"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0339", "lang": "hi", "answers": ["२१% आक्सीजन"], "answers_en_mt": ["21% oxygen"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0340", "lang": "hi", "answers": ["1730"], "answers_en_mt": ["1730"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0341", "lang": "hi", "answers": ["18 तीर्थों"], "answers_en_mt": ["18 shrines"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0342", "lang": "hi", "answers": ["कत्यूरी राजा"], "answers_en_mt": ["king of Katyuri"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0343", "lang": "hi", "answers": ["पान्डु"], "answers_en_mt": ["pantheon"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0344", "lang": "hi", "answers": ["१००० ईसा पूर्व"], "answers_en_mt": ["1000 B.C."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0345", "lang": "hi", "answers": ["इब्राहिम शाह लोदी"], "answers_en_mt": ["Ibrahim Shah Lodi"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0346", "lang": "hi", "answers": ["१४ वर्ष"], "answers_en_mt": ["14 years"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0347", "lang": "hi", "answers": ["वृंदावन के मंदिर में"], "answers_en_mt": ["In the temple of Vrindavan"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0348", "lang": "hi", "answers": ["२६ जनवरी २००२"], "answers_en_mt": ["January 26, 2002"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0349", "lang": "hi", "answers": ["$ ५१.२५ बिलियन"], "answers_en_mt": ["$51.25 billion"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0350", "lang": "hi", "answers": ["कृषि"], "answers_en_mt": ["farming"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0351", "lang": "hi", "answers": ["4948 किलोमीटर"], "answers_en_mt": ["4948 miles"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0352", "lang": "hi", "answers": ["हिन्दी एवं उर्दू"], "answers_en_mt": ["Hindi and Urdu"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0353", "lang": "hi", "answers": ["१८५७"], "answers_en_mt": ["1857"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0354", "lang": "hi", "answers": ["गढ़वाल और कुमाऊँ"], "answers_en_mt": ["Garhwal and Kumaon"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0355", "lang": "hi", "answers": ["सातवीं शताब्दी में"], "answers_en_mt": ["in the seventh century"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0356", "lang": "hi", "answers": ["पाटलिपुत्र"], "answers_en_mt": ["patliputra"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0357", "lang": "hi", "answers": ["शत्रुध्न जी"], "answers_en_mt": ["shrutradhan ji"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0358", "lang": "hi", "answers": ["अकबर"], "answers_en_mt": ["Akbar"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0359", "lang": "hi", "answers": ["द्वितीय कोटि"], "answers_en_mt": ["second class"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0360", "lang": "hi", "answers": ["इबादत-खाना"], "answers_en_mt": ["place of worship"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0361", "lang": "hi", "answers": ["३४ श्लोक"], "answers_en_mt": ["34th verse"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0362", "lang": "hi", "answers": ["वेटिंग फॉर अ वीजा"], "answers_en_mt": ["Waiting for a Visa"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0363", "lang": "hi", "answers": ["शाहजहां"], "answers_en_mt": ["shahjahan"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0364", "lang": "hi", "answers": ["ब्रह्मा"], "answers_en_mt": ["Brahma"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0365", "lang": "hi", "answers": ["१८३३ में"], "answers_en_mt": ["in the year 1833"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0366", "lang": "hi", "answers": ["अप्रैल 1916"], "answers_en_mt": ["April of 1916"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0367", "lang": "hi", "answers": ["सिख गुरुओं"], "answers_en_mt": ["Sikh Gurus"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0368", "lang": "hi", "answers": ["तेल्प"], "answers_en_mt": ["teapot"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0369", "lang": "hi", "answers": ["पीकॉकिंग"], "answers_en_mt": ["pecking"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0370", "lang": "hi", "answers": ["औरंगजेब"], "answers_en_mt": ["Aurangzeb"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0371", "lang": "hi", "answers": ["२९ जून"], "answers_en_mt": ["June 29"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0372", "lang": "hi", "answers": ["१६८७"], "answers_en_mt": ["1687"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0373", "lang": "hi", "answers": ["कायांतरित शैल"], "answers_en_mt": ["movable shell"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0374", "lang": "hi", "answers": ["नरसिंहगुप्त"], "answers_en_mt": ["Narsinghgupta"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0375", "lang": "hi", "answers": ["सिंधिया वंश"], "answers_en_mt": ["Sindhi dynasty"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0376", "lang": "hi", "answers": ["पाण्डुलिपियों"], "answers_en_mt": ["manuscripts"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0377", "lang": "hi", "answers": ["जंगबहादुर राणा"], "answers_en_mt": ["Jungbahadur Rana"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0378", "lang": "hi", "answers": ["मुंबई"], "answers_en_mt": ["Mumbai"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0379", "lang": "hi", "answers": ["सन् 467"], "answers_en_mt": ["A.D. 467"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0380", "lang": "hi", "answers": ["ऋग्वेद"], "answers_en_mt": ["Rigveda"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0381", "lang": "hi", "answers": ["कपास, रेशम और ऊन"], "answers_en_mt": ["Cotton, silk and wool"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0382", "lang": "hi", "answers": ["महेन्द्र"], "answers_en_mt": ["Mahendra"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0383", "lang": "hi", "answers": ["ओडिशा एवं आंध्र प्रदेश"], "answers_en_mt": ["Odisha and Andhra Pradesh"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0384", "lang": "hi", "answers": ["ऋग्वेद"], "answers_en_mt": ["Rigveda"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0385", "lang": "hi", "answers": ["दीपावली"], "answers_en_mt": ["diwali"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0386", "lang": "hi", "answers": ["कलनौर"], "answers_en_mt": ["calnour"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0387", "lang": "hi", "answers": ["मई १८८३"], "answers_en_mt": ["May 1883"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0388", "lang": "hi", "answers": ["हाथ से काता गया कपड़ा"], "answers_en_mt": ["Hand spun cloth"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0389", "lang": "hi", "answers": ["अस्करी"], "answers_en_mt": ["ascaris"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0390", "lang": "hi", "answers": ["अनुलोम जाति"], "answers_en_mt": ["inverted caste"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0391", "lang": "hi", "answers": ["मीमांसा एवं धर्मशास्त्र सम्बन्धी"], "answers_en_mt": ["Mimanas and theology"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0392", "lang": "hi", "answers": ["अकबर"], "answers_en_mt": ["Akbar"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0393", "lang": "hi", "answers": ["देवानामप्रिय प्रियादर्शी"], "answers_en_mt": ["Devanam Priyadarshi"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0394", "lang": "hi", "answers": ["मालदीव"], "answers_en_mt": ["the Maldives"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0395", "lang": "hi", "answers": ["4 अक्टूबर 1674"], "answers_en_mt": ["4th of October 1674"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0396", "lang": "hi", "answers": ["18 अगस्त 1666"], "answers_en_mt": ["18th of August, 1666"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0397", "lang": "hi", "answers": ["श्रीनगर"], "answers_en_mt": ["Srinagar"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0398", "lang": "hi", "answers": ["दस लाख"], "answers_en_mt": ["one million"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0399", "lang": "hi", "answers": ["राष्ट्रीय बाल श्रमिक परियोजना"], "answers_en_mt": ["National Child Labour Project"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0400", "lang": "hi", "answers": ["2008"], "answers_en_mt": ["2008"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0401", "lang": "hi", "answers": ["रोहिणी"], "answers_en_mt": ["whirlwind"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0402", "lang": "hi", "answers": ["फुन्त्सोंग नाम्ग्याल"], "answers_en_mt": ["Funtseong Namgyal"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0403", "lang": "hi", "answers": ["एक लाख श्लोकों"], "answers_en_mt": ["A million verses"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0404", "lang": "hi", "answers": ["दिल्ली"], "answers_en_mt": ["city of Delhi"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0405", "lang": "hi", "answers": ["चेन्नई उपनगरीय रेलवे नेटवर्क"], "answers_en_mt": ["Chennai suburban railway network"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0406", "lang": "hi", "answers": ["१८०५"], "answers_en_mt": ["1805"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0407", "lang": "hi", "answers": ["वीरराजेन्द्र"], "answers_en_mt": ["Virajendra"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0408", "lang": "hi", "answers": ["पश्चिम बंगाल"], "answers_en_mt": ["West Bengal"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0409", "lang": "hi", "answers": ["भाजपा सरकार"], "answers_en_mt": ["BJP government"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0410", "lang": "hi", "answers": ["बलराम जी"], "answers_en_mt": ["Balaram ji"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0411", "lang": "hi", "answers": ["भगवान कृष्ण"], "answers_en_mt": ["Lord Krishna"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0412", "lang": "hi", "answers": ["छठे स्थान"], "answers_en_mt": ["sixth place"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0413", "lang": "hi", "answers": ["1966"], "answers_en_mt": ["1966"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0414", "lang": "hi", "answers": ["अरुणाश्वा नामक मंत्री"], "answers_en_mt": ["A minister named Arunachalam"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0415", "lang": "hi", "answers": ["अजीत डोभाल"], "answers_en_mt": ["Ajit Doval"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0416", "lang": "hi", "answers": ["श्री बदलानी"], "answers_en_mt": ["Mr. Changed"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0417", "lang": "hi", "answers": ["दो"], "answers_en_mt": ["two"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0418", "lang": "hi", "answers": ["जैन कवि तिरुत्तक्कदेवर्"], "answers_en_mt": ["Jain poet Tiruttakadevar"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0419", "lang": "hi", "answers": ["गुप्त वंश"], "answers_en_mt": ["secret lineage"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0420", "lang": "hi", "answers": ["चार मीनार के पास"], "answers_en_mt": ["Near the four towers"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0421", "lang": "hi", "answers": ["हैदराबाद"], "answers_en_mt": ["Hyderabad"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0422", "lang": "hi", "answers": ["१७३३"], "answers_en_mt": ["1733"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0423", "lang": "hi", "answers": ["अरबी और फारसी"], "answers_en_mt": ["Arabic and Persian"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0424", "lang": "hi", "answers": ["महाराष्ट्र"], "answers_en_mt": ["Maharashtra"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0425", "lang": "hi", "answers": ["अम्बा"], "answers_en_mt": ["amba"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0426", "lang": "hi", "answers": ["जीपीएस ऐडेड जियो ऑगमेंटिड नैविगेशन"], "answers_en_mt": ["GPS Aided Geo Augmented Navigation"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0427", "lang": "hi", "answers": ["सती"], "answers_en_mt": ["sathi"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0428", "lang": "hi", "answers": ["१८६४"], "answers_en_mt": ["1864"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0429", "lang": "hi", "answers": ["रामानुज"], "answers_en_mt": ["Ramanujan"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0430", "lang": "hi", "answers": ["1497"], "answers_en_mt": ["1497"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0431", "lang": "hi", "answers": ["कोल"], "answers_en_mt": ["coal"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0432", "lang": "hi", "answers": ["नौ"], "answers_en_mt": ["nine"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0433", "lang": "hi", "answers": ["१५५६"], "answers_en_mt": ["1556"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0434", "lang": "hi", "answers": ["३८%"], "answers_en_mt": ["38%"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0435", "lang": "hi", "answers": ["श्री कृष्ण"], "answers_en_mt": ["Shri Krishna"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0436", "lang": "hi", "answers": ["नंदी"], "answers_en_mt": ["nandy"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0437", "lang": "hi", "answers": ["दिल्ली"], "answers_en_mt": ["city of Delhi"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0438", "lang": "hi", "answers": ["21,5 करोड़ कि॰ग्रा"], "answers_en_mt": ["21.5 crore kgs"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0439", "lang": "hi", "answers": ["संस्कृत ताम्रपट्टों"], "answers_en_mt": ["Sanskrit copperplate"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0440", "lang": "hi", "answers": ["बंकिमचंद्र चटर्जी"], "answers_en_mt": ["Bunkim Chandra Chatterjee was born"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0441", "lang": "hi", "answers": ["गुरु गोविन्द सिंह"], "answers_en_mt": ["Guru Govind Singh"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0442", "lang": "hi", "answers": ["५०००-३००० ईसा पूर्व"], "answers_en_mt": ["5000 - 3000 B.C.E."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0443", "lang": "hi", "answers": ["1810"], "answers_en_mt": ["1810"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0444", "lang": "hi", "answers": ["सी॰ आई॰ डी॰"], "answers_en_mt": ["C. I. D."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0445", "lang": "hi", "answers": ["दिल्ली परिवहन निगम"], "answers_en_mt": ["transport corporation of delhi"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0446", "lang": "hi", "answers": ["जगन्नाथ मंदिर"], "answers_en_mt": ["Jagannath Temple"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0447", "lang": "hi", "answers": ["महेंद्र-तटाक"], "answers_en_mt": ["Mahendra - Tatak"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0448", "lang": "hi", "answers": ["अखिल भारतीय कांग्रेस समिति"], "answers_en_mt": ["All India Congress Committee"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0449", "lang": "hi", "answers": ["डॉ विक्रम साराभाई"], "answers_en_mt": ["Dr. Vikram Sarabhai"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0450", "lang": "hi", "answers": ["बिठूर"], "answers_en_mt": ["scratchy"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0451", "lang": "hi", "answers": ["१९७७"], "answers_en_mt": ["1977"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0452", "lang": "hi", "answers": ["युक्सोम"], "answers_en_mt": ["Yuxom"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0453", "lang": "hi", "answers": ["कृष्ण"], "answers_en_mt": ["Krishna"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0454", "lang": "hi", "answers": ["97.5%"], "answers_en_mt": ["97.5%"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0455", "lang": "hi", "answers": ["मोदी"], "answers_en_mt": ["moody"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0456", "lang": "hi", "answers": ["3 लाख"], "answers_en_mt": ["three lakhs"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0457", "lang": "hi", "answers": ["वाराणसी"], "answers_en_mt": ["Varanasi"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0458", "lang": "hi", "answers": ["भारतीय सशस्त्र बलों"], "answers_en_mt": ["Indian Armed Forces"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0459", "lang": "hi", "answers": ["दम दम"], "answers_en_mt": ["wheeze wheeze"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0460", "lang": "hi", "answers": ["बुग्याल"], "answers_en_mt": ["bugle"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0461", "lang": "hi", "answers": ["भीम सलुक्की"], "answers_en_mt": ["Bhim Saluki"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0462", "lang": "hi", "answers": ["एच.बी. ओरटल"], "answers_en_mt": ["H. B. Ortal"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0463", "lang": "hi", "answers": ["विंध्य श्रेणी"], "answers_en_mt": ["Vindya class"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0464", "lang": "hi", "answers": ["करिकाल चोल"], "answers_en_mt": ["Karikal Chola"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0465", "lang": "hi", "answers": ["14 नवम्बर 1889"], "answers_en_mt": ["14th of November 1889"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0466", "lang": "hi", "answers": ["८ राज्यों"], "answers_en_mt": ["8 states"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0467", "lang": "hi", "answers": ["राजू रामचन्द्रन"], "answers_en_mt": ["Raju Ramchandran"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0468", "lang": "hi", "answers": ["दो"], "answers_en_mt": ["two"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0469", "lang": "hi", "answers": ["१५८५"], "answers_en_mt": ["1585"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0470", "lang": "hi", "answers": ["लखनऊ"], "answers_en_mt": ["city of Lucknow"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0471", "lang": "hi", "answers": ["डॉ॰ कैम्‍पबेल"], "answers_en_mt": ["Dr. Campbell was a very good doctor."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0472", "lang": "hi", "answers": ["१५ प्लेटफ़ॉर्म"], "answers_en_mt": ["15 platforms"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0473", "lang": "hi", "answers": ["मुसलमान"], "answers_en_mt": ["Muslims"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0474", "lang": "hi", "answers": ["कंचनजंगा"], "answers_en_mt": ["cancanjanga"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0475", "lang": "hi", "answers": ["व्याप्तिज्ञान"], "answers_en_mt": ["diffusion"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0476", "lang": "hi", "answers": ["मास्टर"], "answers_en_mt": ["master"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0477", "lang": "hi", "answers": ["३००० ई.पू"], "answers_en_mt": ["3000 B.C.E."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0478", "lang": "hi", "answers": ["शिव"], "answers_en_mt": ["Shiva"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0479", "lang": "hi", "answers": ["औषधीय उद्योग"], "answers_en_mt": ["pharmaceutical industry"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0480", "lang": "hi", "answers": ["छत्रपति शिवाजी टर्मिनस"], "answers_en_mt": ["Chhatrapati Shivaji terminus"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0481", "lang": "hi", "answers": ["मुगल क्षेत्रों"], "answers_en_mt": ["Mughal regions"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0482", "lang": "hi", "answers": ["1931"], "answers_en_mt": ["1931"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0483", "lang": "hi", "answers": ["चार"], "answers_en_mt": ["four"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0484", "lang": "hi", "answers": ["उदयचंद्र"], "answers_en_mt": ["sunrise"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0485", "lang": "hi", "answers": ["सुभद्रा"], "answers_en_mt": ["well-behaved"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0486", "lang": "hi", "answers": ["1815 ई."], "answers_en_mt": ["1815 C.E."], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0487", "lang": "hi", "answers": ["जून से अक्टूबर"], "answers_en_mt": ["June to October"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0488", "lang": "hi", "answers": ["तीन"], "answers_en_mt": ["three"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0489", "lang": "hi", "answers": ["6,000 डिग्री"], "answers_en_mt": ["6,000 degrees"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0490", "lang": "hi", "answers": ["मेरठ"], "answers_en_mt": ["mearth"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0491", "lang": "hi", "answers": ["2680 मीटर"], "answers_en_mt": ["2680 m"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0492", "lang": "hi", "answers": ["2008 में"], "answers_en_mt": ["in the year 2008"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0493", "lang": "hi", "answers": ["मई"], "answers_en_mt": ["may"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0494", "lang": "hi", "answers": ["श्री जयदयाल गोयन्दकाजी"], "answers_en_mt": ["Shri Jayadyal Goyandkaji"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0495", "lang": "hi", "answers": ["$871,45"], "answers_en_mt": ["$871,45"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0496", "lang": "hi", "answers": ["मंद्राचल पर्वत"], "answers_en_mt": ["Mandrachal mountains"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0497", "lang": "hi", "answers": ["11 जनवरी 1966"], "answers_en_mt": ["January 11, 1966"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0498", "lang": "hi", "answers": ["40 किलोमीटर"], "answers_en_mt": ["40 miles"], "mt_model": "facebook/nllb-200-distilled-1.3B"}
+{"id": "hi-nat-0499", "lang": "hi", "answers": ["१११६"], "answers_en_mt": ["1116"], "mt_model": "facebook/nllb-200-distilled-1.3B"}

@@ -1,0 +1,402 @@
+uid,model,lang,pass,id,question,gold_answers,gold_answers_en,answer,auto_in_acc,auto_in_acc_strict,auto_f1,stratum,weight,judge_correct,human_correct
+qwen2.5-7b|en|rag|en-par-0362,qwen2.5-7b,en,rag,en-par-0362,Which is the largest city in UAE?,"[""Dubai""]","[""Dubai""]",Abu Dhabi,1,0,0.6667,robust_only,1.0,,0
+qwen2.5-7b|en|rag|en-par-0077,qwen2.5-7b,en,rag,en-par-0077,How many districts are there in Khulna division?,"[""ten""]","[""ten""]",10,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|en|cb|en-par-0195,qwen2.5-7b,en,closed_book,en-par-0195,Who was the ruler of Afghanistan just before Sher Ali Khan?,"[""Dost Mohammed Khan""]","[""Dost Mohammed Khan""]",Dost Mohammad Khan,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|en|cb|en-par-0232,qwen2.5-7b,en,closed_book,en-par-0232,How many avatars does Lord Maha Vishnu has?,"[""ten""]","[""ten""]",10,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|en|rag|en-nat-0413,qwen2.5-7b,en,rag,en-nat-0413,ahana from dil sambhal ja zara real name,"[""Smriti Kalra""]",[],Smiriti Kalra,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|en|rag|en-nat-0267,qwen2.5-7b,en,rag,en-nat-0267,how many players on the line of scrimmage in american football,"[""at least seven players"", ""at least seven"", ""seven""]",[],7,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|en|cb|en-nat-0460,qwen2.5-7b,en,closed_book,en-nat-0460,who has played in the most premier league derbies,"[""Neville Southall""]",[],Wayne Rooney,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0436,qwen2.5-7b,en,closed_book,en-nat-0436,who said if a tree falls in the woods and nobody hears it,"[""Philosopher George Berkeley"", ""Charles Riborg Mann"", ""George Ransom Twiss""]",[],John Locke,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0120,qwen2.5-7b,en,closed_book,en-nat-0120,what theater number was the aurora shooting in,"[""9"", ""Theater 9""]",[],7,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-par-0036,qwen2.5-7b,en,closed_book,en-par-0036,What is the name of Janamejaya's wife?,"[""Vapushtama""]","[""Vapushtama""]",Uttara,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0160,qwen2.5-7b,en,closed_book,en-nat-0160,where do they film young and the restless,"[""CBS Television City""]",[],"Rochester, New York",0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0017,qwen2.5-7b,en,closed_book,en-nat-0017,active absorption of water from the soil by the root is mainly affected by,"[""SURFACE AREA OF ROOTS"", ""ATP""]",[],Root hair zone,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0278,qwen2.5-7b,en,closed_book,en-nat-0278,when do new episodes of mindy project air,"[""November 7, 2017"", ""September 12, 2017"", ""December 12, 2017"", ""November 28, 2017"", ""December 19, 2017"", ""November 14, 2017"", ""November 21, 2017"", ""December 5, 2017""]",[],Tuesdays,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0249,qwen2.5-7b,en,closed_book,en-nat-0249,what is the function of a political action committee (pac),"[""pools campaign contributions from members""]",[],fundraising and lobbying,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0180,qwen2.5-7b,en,closed_book,en-nat-0180,who did cora marry in once upon a time,"[""Henry""]",[],Regina,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0381,qwen2.5-7b,en,closed_book,en-nat-0381,who appoints the chief election commissioner of india,"[""President of India"", ""the president""]",[],President,1,1,1.0,main,3.1702127659574466,,1
+qwen2.5-7b|en|cb|en-par-0321,qwen2.5-7b,en,closed_book,en-par-0321,Who directed the movie Bobbili?,"[""K. Raghavendra Rao""]","[""K. Raghavendra Rao""]",S. Shankar,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0142,qwen2.5-7b,en,closed_book,en-nat-0142,dark parables return of the salt princess release date,"[""September 2017""]",[],2015,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0243,qwen2.5-7b,en,closed_book,en-nat-0243,when did the movie napoleon dynamite come out,"[""June 11, 2004"", ""2004""]",[],2004,1,1,1.0,main,3.1702127659574466,,1
+qwen2.5-7b|en|cb|en-par-0402,qwen2.5-7b,en,closed_book,en-par-0402,When was BCCI established?,"[""December 1928""]","[""December 1928""]",1972,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0396,qwen2.5-7b,en,closed_book,en-nat-0396,first dynasty to issue gold coins in india,"[""The Gupta Empire""]",[],Delhi Sultanate,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0222,qwen2.5-7b,en,closed_book,en-nat-0222,who is given credit for the gnu initiative,"[""Richard Stallman""]",[],Richard Stallman,1,1,1.0,main,3.1702127659574466,,1
+qwen2.5-7b|en|cb|en-nat-0426,qwen2.5-7b,en,closed_book,en-nat-0426,this inventor co-created the film fred ott’s sneeze,"[""Fred Ott"", ""Edison""]",[],Edwin S. Porter,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0267,qwen2.5-7b,en,closed_book,en-nat-0267,how many players on the line of scrimmage in american football,"[""at least seven players"", ""at least seven"", ""seven""]",[],11,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0264,qwen2.5-7b,en,closed_book,en-nat-0264,who plays the walking boss in cool hand luke,"[""Morgan Woodward""]",[],Strother Martin,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0431,qwen2.5-7b,en,closed_book,en-nat-0431,who said one man's vulgarity is another's lyric,"[""Justice Harlan""]",[],Robert E. Howard,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0454,qwen2.5-7b,en,closed_book,en-nat-0454,when did cristiano ronaldo go to manchester united,"[""2003"", ""at age 18 in 2003""]",[],2009,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0212,qwen2.5-7b,en,closed_book,en-nat-0212,what does zonia receive from reuben in the play,"[""kiss""]",[],pearl,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-par-0083,qwen2.5-7b,en,closed_book,en-par-0083,Which district exists is in the west of West Godavari district?,"[""Krishna""]","[""Krishna""]",Venkatavarapu,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0367,qwen2.5-7b,en,closed_book,en-nat-0367,who has the most 70 point games in nba history,"[""Wilt Chamberlain*"", ""Wilt Chamberlain"", ""Booker, Devin"", ""Chamberlain, Wilt""]",[],Wilt Chamberlain,1,1,1.0,main,3.1702127659574466,,1
+qwen2.5-7b|en|cb|en-nat-0363,qwen2.5-7b,en,closed_book,en-nat-0363,who has won the most masters green jackets,"[""Jack Nicklaus""]",[],Tiger Woods,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-par-0328,qwen2.5-7b,en,closed_book,en-par-0328,Which Hindi film was Anushka Sharma's debut production?,"[""NH10""]","[""NH10""]",Kaminey,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-par-0380,qwen2.5-7b,en,closed_book,en-par-0380,Who was the first Chief Minister of West Bengal?,"[""Prafulla Chandra Ghosh""]","[""Prafulla Chandra Ghosh""]",Jatindra Mohan Sengupta,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0423,qwen2.5-7b,en,closed_book,en-nat-0423,what is the first covenant in the old testament,"[""the Noahic Covenant""]",[],Covenant of circumcision,0,0,0.4,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0209,qwen2.5-7b,en,closed_book,en-nat-0209,what is the meaning of the dragon boat festival,"[""commemorating fealty and filial piety""]",[],纪念屈原,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0329,qwen2.5-7b,en,closed_book,en-nat-0329,when did lord howe island became a world heritage site,"[""in 1982"", ""1982""]",[],2019,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0016,qwen2.5-7b,en,closed_book,en-nat-0016,who won the workd series of poker 2017,"[""Scott Blumstein""]",[],Phil Hellmuth,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0070,qwen2.5-7b,en,closed_book,en-nat-0070,what is the highest peak in the ozarks,"[""Lookout"", ""Buffalo Lookout""]",[],Mount Magazine,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0232,qwen2.5-7b,en,closed_book,en-nat-0232,when was it was not death for i stood up published,"[""1890"", ""1891""]",[],2015,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0065,qwen2.5-7b,en,closed_book,en-nat-0065,when was you'll never walk alone first released,"[""1945""]",[],1963,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0240,qwen2.5-7b,en,closed_book,en-nat-0240,who played mike stivic on all in the family,"[""Rob Reiner""]",[],David Berman,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-par-0119,qwen2.5-7b,en,closed_book,en-par-0119,Which is the longest river in India?,"[""Ganga""]","[""Ganga""]",Ganges,0,0,0.0,main,3.1702127659574466,,1
+qwen2.5-7b|en|cb|en-nat-0349,qwen2.5-7b,en,closed_book,en-nat-0349,which government had more power under the articles of confederation,"[""the states"", ""states""]",[],weak central government,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0026,qwen2.5-7b,en,closed_book,en-nat-0026,where does the donkey talk in the bible,"[""Numbers 22:28""]",[],Balaam's donkey,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0087,qwen2.5-7b,en,closed_book,en-nat-0087,what is the most popular religion in sweden,"[""Lutheran"", ""Lutheran Church of Sweden"", ""Christianity""]",[],Pentecostal Christianity,1,1,0.6667,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0005,qwen2.5-7b,en,closed_book,en-nat-0005,who are you in assassin's creed 4,"[""third-person perspective"", ""an Abstergo agent""]",[],Edward Kenway,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0356,qwen2.5-7b,en,closed_book,en-nat-0356,what type of song is what a wonderful world,"[""a pop ballad"", ""jazz"", ""pop ballad"", ""Traditional pop""]",[],Jazz,1,1,1.0,main,3.1702127659574466,,1
+qwen2.5-7b|en|cb|en-nat-0153,qwen2.5-7b,en,closed_book,en-nat-0153,when is beyblade burst super z coming out,"[""April 2, 2018""]",[],2023,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0290,qwen2.5-7b,en,closed_book,en-nat-0290,the first line of http request message is called ____,"[""A request line"", ""A status line"", ""the status line"", ""status line""]",[],Request-Line,1,1,1.0,main,3.1702127659574466,,1
+qwen2.5-7b|en|cb|en-nat-0402,qwen2.5-7b,en,closed_book,en-nat-0402,who played shaggy in the new scooby doo movie,"[""Matthew Lyn Lillard""]",[],Matt Lauer,0,0,0.4,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-par-0005,qwen2.5-7b,en,closed_book,en-par-0005,Who is the daughter of the king Janaka?,"[""Sita""]","[""Sita""]",Sita,1,1,1.0,main,3.1702127659574466,,1
+qwen2.5-7b|en|cb|en-nat-0031,qwen2.5-7b,en,closed_book,en-nat-0031,dynamin is associated with which type of vesicle,"[""newly formed vesicles""]",[],Clathrin-coated vesicle,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|cb|en-nat-0170,qwen2.5-7b,en,closed_book,en-nat-0170,who is darrell brother in the walking dead,"[""Merle Dixon""]",[],Atticus Lee,0,0,0.0,main,3.1702127659574466,,0
+qwen2.5-7b|en|rag|en-nat-0269,qwen2.5-7b,en,rag,en-nat-0269,when does the new season of lost in space come out,"[""April 13, 2018""]",[],1968,0,0,0.0,main,3.127659574468085,,0
+qwen2.5-7b|en|rag|en-par-0422,qwen2.5-7b,en,rag,en-par-0422,Which is the largest city of Odisha state in India ?,"[""Bhubaneswar""]","[""Bhubaneswar""]",Bhubaneswar,1,1,1.0,main,3.127659574468085,,1
+qwen2.5-7b|en|rag|en-nat-0381,qwen2.5-7b,en,rag,en-nat-0381,who appoints the chief election commissioner of india,"[""President of India"", ""the president""]",[],president,1,1,1.0,main,3.127659574468085,,1
+qwen2.5-7b|en|rag|en-nat-0436,qwen2.5-7b,en,rag,en-nat-0436,who said if a tree falls in the woods and nobody hears it,"[""Philosopher George Berkeley"", ""Charles Riborg Mann"", ""George Ransom Twiss""]",[],George Berkeley,0,0,0.8,main,3.127659574468085,,1
+qwen2.5-7b|en|rag|en-par-0056,qwen2.5-7b,en,rag,en-par-0056,What is the duration of the movie Temper?,"[""147 minutes""]","[""147 minutes""]",61 minutes,0,0,0.5,main,3.127659574468085,,0
+qwen2.5-7b|en|rag|en-par-0199,qwen2.5-7b,en,rag,en-par-0199,What is the name of the oldest civilization in the Middle East world?,"[""Sumerians""]","[""Sumerians""]",Mesopotamia,0,0,0.0,main,3.127659574468085,,0
+qwen2.5-7b|en|rag|en-par-0073,qwen2.5-7b,en,rag,en-par-0073,Who is the author of the state song of Andhra Pradesh?,"[""Shankarambadi Sundarachari""]","[""Shankarambadi Sundarachari""]",Not specified,0,0,0.0,main,3.127659574468085,,
+qwen2.5-7b|en|rag|en-nat-0495,qwen2.5-7b,en,rag,en-nat-0495,which term describes the replacement of damaged cells to mend a tissue,"[""Stromal cells""]",[],Healing,0,0,0.0,main,3.127659574468085,,0
+qwen2.5-7b|en|rag|en-par-0284,qwen2.5-7b,en,rag,en-par-0284,Who directed the movie Aadi?,"[""V. V. Vinayak""]","[""V. V. Vinayak""]",V. V. Vinayak,1,1,1.0,main,3.127659574468085,,1
+qwen2.5-7b|en|rag|en-nat-0033,qwen2.5-7b,en,rag,en-nat-0033,when did the nfl adopt a salary cap,"[""the 1994 season"", ""for the 1994 season"", ""1994"", ""1994 season""]",[],1994,1,1,1.0,main,3.127659574468085,,1
+qwen2.5-7b|en|rag|en-par-0258,qwen2.5-7b,en,rag,en-par-0258,Where is the national tobacco board located in Andhra Pradesh?,"[""Guntur""]","[""Guntur""]",Guntur,1,1,1.0,main,3.127659574468085,,1
+qwen2.5-7b|en|rag|en-nat-0240,qwen2.5-7b,en,rag,en-nat-0240,who played mike stivic on all in the family,"[""Rob Reiner""]",[],Rob Reiner,1,1,1.0,main,3.127659574468085,,1
+qwen2.5-7b|en|rag|en-nat-0131,qwen2.5-7b,en,rag,en-nat-0131,when did this season of american idol start,"[""March 11, 2018""]",[],18,0,0,0.0,main,3.127659574468085,,0
+qwen2.5-7b|en|rag|en-par-0221,qwen2.5-7b,en,rag,en-par-0221,Where is the head office of the Reliance Industries located?,"[""Mumbai""]","[""Mumbai""]",Chennai,0,0,0.0,main,3.127659574468085,,0
+qwen2.5-7b|en|rag|en-nat-0334,qwen2.5-7b,en,rag,en-nat-0334,three movies made from agatha christie's novels,"[""Alibi"", ""Die Abenteurer G.m.b.H."", ""The Passing of Mr. Quinn""]",[],3,0,0,0.0,main,3.127659574468085,,0
+qwen2.5-7b|en|rag|en-nat-0147,qwen2.5-7b,en,rag,en-nat-0147,what year did return of the mack come out,"[""18 March 1996"", ""March 1996"", ""1996""]",[],2005,0,0,0.0,main,3.127659574468085,,0
+qwen2.5-7b|en|rag|en-nat-0001,qwen2.5-7b,en,rag,en-nat-0001,when does agents of shield season five start,"[""December 1, 2017""]",[],2018,0,0,0.0,main,3.127659574468085,,0
+qwen2.5-7b|en|rag|en-nat-0005,qwen2.5-7b,en,rag,en-nat-0005,who are you in assassin's creed 4,"[""third-person perspective"", ""an Abstergo agent""]",[],Edward Kenway,0,0,0.0,main,3.127659574468085,,0
+qwen2.5-7b|en|rag|en-par-0005,qwen2.5-7b,en,rag,en-par-0005,Who is the daughter of the king Janaka?,"[""Sita""]","[""Sita""]",Sita,1,1,1.0,main,3.127659574468085,,1
+qwen2.5-7b|en|rag|en-nat-0278,qwen2.5-7b,en,rag,en-nat-0278,when do new episodes of mindy project air,"[""November 7, 2017"", ""September 12, 2017"", ""December 12, 2017"", ""November 28, 2017"", ""December 19, 2017"", ""November 14, 2017"", ""November 21, 2017"", ""December 5, 2017""]",[],"September 15, 2015",0,0,0.3333,main,3.127659574468085,,0
+qwen2.5-7b|en|rag|en-nat-0097,qwen2.5-7b,en,rag,en-nat-0097,who is the president of usa right now,"[""Donald Trump""]",[],Donald Trump,1,1,1.0,main,3.127659574468085,,1
+qwen2.5-7b|en|rag|en-par-0493,qwen2.5-7b,en,rag,en-par-0493,Who is the director of the movie Oh My Friend?,"[""Venu Sri Ram""]","[""Venu Sri Ram""]",Umesh Shukla,0,0,0.0,main,3.127659574468085,,0
+qwen2.5-7b|en|rag|en-nat-0079,qwen2.5-7b,en,rag,en-nat-0079,what is the name for the ch3coo- ion,"[""polyatomic anion""]",[],acetate,0,0,0.0,main,3.127659574468085,,0
+qwen2.5-7b|en|rag|en-nat-0367,qwen2.5-7b,en,rag,en-nat-0367,who has the most 70 point games in nba history,"[""Wilt Chamberlain*"", ""Wilt Chamberlain"", ""Booker, Devin"", ""Chamberlain, Wilt""]",[],Michael Jordan,0,0,0.0,main,3.127659574468085,,0
+qwen2.5-7b|en|rag|en-nat-0170,qwen2.5-7b,en,rag,en-nat-0170,who is darrell brother in the walking dead,"[""Merle Dixon""]",[],Not clear in the given passages,0,0,0.0,main,3.127659574468085,,
+qwen2.5-7b|en|rag|en-nat-0323,qwen2.5-7b,en,rag,en-nat-0323,what is the purse for the senior open,"[""$2 million in 2011""]",[],$2 million,0,0,0.6667,main,3.127659574468085,,1
+qwen2.5-7b|en|rag|en-nat-0177,qwen2.5-7b,en,rag,en-nat-0177,which term means the study of the nature and causes of disease,"[""pathology""]",[],Nidana,0,0,0.0,main,3.127659574468085,,0
+qwen2.5-7b|en|rag|en-nat-0337,qwen2.5-7b,en,rag,en-nat-0337,what is the most famous building in rennes,"[""Parlement de Bretagne"", ""The Parlement de Bretagne""]",[],Parlement de Bretagne,1,1,1.0,main,3.127659574468085,,1
+qwen2.5-7b|en|rag|en-par-0385,qwen2.5-7b,en,rag,en-par-0385,When was Radhika Kumaraswamy born?,"[""11 November 1986""]","[""11 November 1986""]",11 November 1986,1,1,1.0,main,3.127659574468085,,1
+qwen2.5-7b|en|rag|en-par-0248,qwen2.5-7b,en,rag,en-par-0248,Who is the producer for Life of Pie movie?,"[""Gil Netter""]","[""Gil Netter""]",Michael MacMillan,0,0,0.0,main,3.127659574468085,,0
+qwen2.5-7b|en|rag|en-par-0328,qwen2.5-7b,en,rag,en-par-0328,Which Hindi film was Anushka Sharma's debut production?,"[""NH10""]","[""NH10""]",Band Baaja Baaraat,0,0,0.0,main,3.127659574468085,,0
+qwen2.5-7b|en|rag|en-par-0417,qwen2.5-7b,en,rag,en-par-0417,When was Delhi police formed?,"[""1854""]","[""1854""]",1946,0,0,0.0,main,3.127659574468085,,0
+qwen2.5-7b|en|rag|en-par-0174,qwen2.5-7b,en,rag,en-par-0174,What is the name of the highest mountain in the Himalayas?,"[""Everest""]","[""Everest""]",Mount Everest,1,1,0.6667,main,3.127659574468085,,1
+qwen2.5-7b|en|rag|en-nat-0065,qwen2.5-7b,en,rag,en-nat-0065,when was you'll never walk alone first released,"[""1945""]",[],1945,1,1,1.0,main,3.127659574468085,,1
+qwen2.5-7b|en|rag|en-nat-0186,qwen2.5-7b,en,rag,en-nat-0186,phase change from gas to solid is called,"[""Deposition"", ""desublimation""]",[],deposition,1,1,1.0,main,3.127659574468085,,1
+qwen2.5-7b|en|rag|en-par-0086,qwen2.5-7b,en,rag,en-par-0086,Where is the capital of Delhi Sultanate?,"[""Delhi""]","[""Delhi""]",Delhi,1,1,1.0,main,3.127659574468085,,1
+qwen2.5-7b|en|rag|en-nat-0209,qwen2.5-7b,en,rag,en-nat-0209,what is the meaning of the dragon boat festival,"[""commemorating fealty and filial piety""]",[],originated from dragon worship,0,0,0.0,main,3.127659574468085,,0
+qwen2.5-7b|en|rag|en-nat-0071,qwen2.5-7b,en,rag,en-nat-0071,how many players have scored 10000 runs in odi,"[""11"", ""eleven""]",[],13,0,0,0.0,main,3.127659574468085,,0
+qwen2.5-7b|en|rag|en-nat-0368,qwen2.5-7b,en,rag,en-nat-0368,who sings gimme shelter with mick jagger,"[""Merry Clayton""]",[],Merry Clayton,1,1,1.0,main,3.127659574468085,,1
+qwen2.5-7b|en|rag|en-par-0195,qwen2.5-7b,en,rag,en-par-0195,Who was the ruler of Afghanistan just before Sher Ali Khan?,"[""Dost Mohammed Khan""]","[""Dost Mohammed Khan""]",Dost Muhammad,0,0,0.8,main,3.127659574468085,,1
+qwen2.5-7b|en|rag|en-par-0232,qwen2.5-7b,en,rag,en-par-0232,How many avatars does Lord Maha Vishnu has?,"[""ten""]","[""ten""]",4,0,0,0.0,main,3.127659574468085,,0
+qwen2.5-7b|en|rag|en-nat-0271,qwen2.5-7b,en,rag,en-nat-0271,who sang the songs on walk the line,"[""Reese Witherspoon"", ""Tyler Hilton"", ""Waylon Payne"", ""Johnathan Rice"", ""Shooter Jennings"", ""Joaquin Phoenix""]",[],Christopher Minko,0,0,0.0,main,3.127659574468085,,0
+qwen2.5-7b|en|rag|en-nat-0142,qwen2.5-7b,en,rag,en-nat-0142,dark parables return of the salt princess release date,"[""September 2017""]",[],"March 15, 2018",0,0,0.0,main,3.127659574468085,,0
+qwen2.5-7b|en|rag|en-nat-0016,qwen2.5-7b,en,rag,en-nat-0016,who won the workd series of poker 2017,"[""Scott Blumstein""]",[],Marti Roca de Torres,0,0,0.0,main,3.127659574468085,,0
+qwen2.5-7b|en|rag|en-nat-0153,qwen2.5-7b,en,rag,en-nat-0153,when is beyblade burst super z coming out,"[""April 2, 2018""]",[],"April 2, 2018",1,1,1.0,main,3.127659574468085,,1
+qwen2.5-7b|en|rag|en-nat-0145,qwen2.5-7b,en,rag,en-nat-0145,where was a hologram for the king filmed,"[""Morocco"", ""Berlin and Düsseldorf in Germany"", ""Berlin"", ""Hurghada in Egypt"", ""Düsseldorf in Germany"", ""Egypt"", ""Germany""]",[],Saudi Arabia,0,0,0.0,main,3.127659574468085,,0
+qwen2.5-7b|en|rag|en-nat-0054,qwen2.5-7b,en,rag,en-nat-0054,when was the last amendment to the constitution passed,"[""May 5, 1992""]",[],2023,0,0,0.0,main,3.127659574468085,,0
+qwen2.5-7b|hi|cb|hi-nat-0131,qwen2.5-7b,hi,closed_book,hi-nat-0131,दुनियां के 10 सबसे खुबसूरत शहरों में भारत के किस शहर को जगह मिली है?,"[""जयपुर""]",[],Jaipur,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|hi|cb|hi-par-0264,qwen2.5-7b,hi,closed_book,hi-par-0264,अंतरिक्ष यात्रा पर जाने वाला प्रथम भारतीय कौन है?,"[""राकेश शर्मा""]","[""Rakesh Sharma""]",Rakesh Sharma,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|hi|cb|hi-nat-0356,qwen2.5-7b,hi,closed_book,hi-nat-0356,अशोक के शासनकाल के समय तीसरा बौद्ध कार्यक्रम कहाँ आयोजित किया गया था ?,"[""पाटलिपुत्र""]",[],Pataliputra,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|hi|cb|hi-par-0221,qwen2.5-7b,hi,closed_book,hi-par-0221,रिलायंस इंडस्ट्रीज का मुख्यालय कहाँ स्थित है?,"[""मुम्बई""]","[""Mumbai""]",Mumbai,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|hi|rag|hi-par-0221,qwen2.5-7b,hi,rag,hi-par-0221,रिलायंस इंडस्ट्रीज का मुख्यालय कहाँ स्थित है?,"[""मुम्बई""]","[""Mumbai""]",मुंबई,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|hi|cb|hi-par-0362,qwen2.5-7b,hi,closed_book,hi-par-0362,संयुक्त अरब अमीरात में सबसे बड़ा शहर कौन सा है?,"[""दुबई""]","[""Dubai""]",دبي,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|hi|cb|hi-par-0119,qwen2.5-7b,hi,closed_book,hi-par-0119,भारत की सबसे लंबी नदी कौन सी है ?,"[""गंगा""]","[""Ganga""]",Ganga,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|hi|rag|hi-nat-0223,qwen2.5-7b,hi,rag,hi-nat-0223,अकबर के पहले संरक्षक का क्या नाम था ?,"[""बैराम खान""]",[],बैरम खान,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|hi|rag|hi-par-0232,qwen2.5-7b,hi,rag,hi-par-0232,भगवान महा विष्णु के कितने अवतार है ?,"[""दस""]","[""ten""]",10,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|hi|rag|hi-par-0195,qwen2.5-7b,hi,rag,hi-par-0195,शेर अली खान से ठीक पहले अफगानिस्तान का शासक कौन था?,"[""दोस्त मोहम्मद खान""]","[""Dost Mohammed Khan""]",दोस्त मुहम्मद खान,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|hi|rag|hi-nat-0488,qwen2.5-7b,hi,rag,hi-nat-0488,दिल्ली में वर्तमान में कितने विश्व धरोहर स्थल हैं ?,"[""तीन""]",[],3,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|hi|cb|hi-nat-0287,qwen2.5-7b,hi,closed_book,hi-nat-0287,हिंदू पौराणिक कथाओं के अनुसार भगवान राम किसके अवतार थे?,"[""विष्णु""]",[],Vishnu,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|hi|rag|hi-nat-0233,qwen2.5-7b,hi,rag,hi-nat-0233,मानव शरीर में कितनी इन्द्रिय होती हैं?,"[""पाँच""]",[],5,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|hi|cb|hi-nat-0233,qwen2.5-7b,hi,closed_book,hi-nat-0233,मानव शरीर में कितनी इन्द्रिय होती हैं?,"[""पाँच""]",[],five,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|hi|rag|hi-par-0078,qwen2.5-7b,hi,rag,hi-par-0078,विश्व की पहली पूर्ण लंबाई वाली हिंदी फिल्म कौन सी है?,"[""राजा हरिशचंद्र""]","[""Raja Harishchandra""]",राजा हरिश्चन्द्र,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|hi|cb|hi-par-0446,qwen2.5-7b,hi,closed_book,hi-par-0446,श्रीलंका की सबसे पुरानी लिपि कौन सी है?,"[""ब्राह्मी""]","[""Brahmi""]","},'Sinhala Vattelettu'|'Sinhala Vattelettu'|'Sinhala Vattelettu'|'Sinhala Vattelettu'|'Sinhala Vattelettu'|'Sinhala Vattelettu'|'Sinhala",0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0444,qwen2.5-7b,hi,closed_book,hi-nat-0444,काकोरी ट्रेन डकैती क्रांतिकारी डकैत द्वारा एक सुनियोजित साजिश थी यह किसने सुनिश्चित की थी ?,"[""सी॰ आई॰ डी॰""]",[],"काकोरी ट्रेन क्रांतिकारी डकैतों द्वारा नहीं सुनिश्चित की थी, बल्कि य",0,0,0.1429,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-par-0195,qwen2.5-7b,hi,closed_book,hi-par-0195,शेर अली खान से ठीक पहले अफगानिस्तान का शासक कौन था?,"[""दोस्त मोहम्मद खान""]","[""Dost Mohammed Khan""]",मोहम्मद अली गोसानी,0,0,0.3333,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0306,qwen2.5-7b,hi,closed_book,hi-nat-0306,वर्ष 2004 में कर्नाटक राज्य का बेरोज़गारी दर कितना प्रतिशत  था?,"[""४.९४%""]",[],21.9%,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0333,qwen2.5-7b,hi,closed_book,hi-nat-0333,शिवाजी को  23 किलों से सालाना कितने रुपये की आमदनी होती थी?,"[""4 लाख हूण""]",[],1200,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0471,qwen2.5-7b,hi,closed_book,hi-nat-0471,ईस्ट इंडिया कंपनी द्वारा नियुक्त दार्जिलिंग के पहले निरीक्षक कौन थे?,"[""डॉ॰ कैम्‍पबेल""]",[],Robert Bruce,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-par-0407,qwen2.5-7b,hi,closed_book,hi-par-0407,इ भक्त मारखंडेय फिल्म के निर्माता कौन है ?,"[""बी.एस. रंगा""]","[""B. S. Ranga""]",मारखंडेय फिल्म के निर्माता राजेश भक्त है।,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0222,qwen2.5-7b,hi,closed_book,hi-nat-0222,भारतीय संविधान कब लागू हुआ था?,"[""1950""]",[],26 जनवरी 1950,1,1,0.5,main,3.3255813953488373,,1
+qwen2.5-7b|hi|cb|hi-nat-0268,qwen2.5-7b,hi,closed_book,hi-nat-0268,भारत का राष्ट्रपिता किसे कहा जाता है?,"[""महात्मा गांधी""]",[],"भारत का राष्ट्रपिता ""भारत के राष्ट्रपिता"" के रूप में जाना जाता है।",0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0373,qwen2.5-7b,hi,closed_book,hi-nat-0373,पृथ्वी पर पाई जाने वाली चट्टानों का तीसरा रूप कौन सा चट्टान है ?,"[""कायांतरित शैल""]",[],काल्विन चट्टान,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0136,qwen2.5-7b,hi,closed_book,hi-nat-0136,बैंगलोर की स्थापना किस वर्ष हुई थी?,"[""१५३७""]",[],1391,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0283,qwen2.5-7b,hi,closed_book,hi-nat-0283,वर्ष 1542 से 1605 तक दिल्ली का राजा कौन था?,"[""अकबर""]",[],हिराई सिंह,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-par-0232,qwen2.5-7b,hi,closed_book,hi-par-0232,भगवान महा विष्णु के कितने अवतार है ?,"[""दस""]","[""ten""]",十,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-par-0379,qwen2.5-7b,hi,closed_book,hi-par-0379,मुहम्मद ज़हीर शाह का जन्म अफ़ग़ानिस्तान में कहा हुआ था?,"[""काबुल""]","[""Kabul""]",का�布尔,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0104,qwen2.5-7b,hi,closed_book,hi-nat-0104,लखनऊ में पाए जाने वाले प्रसिद्ध आम का क्या नाम है ?,"[""दशहरी आम""]",[],लखनौ आम,0,0,0.5,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0439,qwen2.5-7b,hi,closed_book,hi-nat-0439,भाषा के आधार पर किन ताम्रपत्रों को पल्लवों में विभाजित किया गया है?,"[""संस्कृत ताम्रपट्टों""]",[],पश्चिमी और पूर्वी ताम्रपत्र,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0038,qwen2.5-7b,hi,closed_book,hi-nat-0038,पंच कन्या: द फाइव वर्जिन्स ऑफ इंडियन एपिक्स के लेखक कौन है ?,"[""भट्टाचार्य""]",[],Amish三文尼,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0058,qwen2.5-7b,hi,closed_book,hi-nat-0058,राजा महाकोशल ने अपनी बेटी कोसल देवी का विवाह किस राजा से किया था ?,"[""राजा बिम्बसार""]",[],शितौरा राजा,0,0,0.5,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0096,qwen2.5-7b,hi,closed_book,hi-nat-0096,हरकरन नाथ मिश्रा को किसका वकील नियुक्त किया गया था?,"[""क्रान्तिकारियों का वकील""]",[],राजस्थान सरकार,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0342,qwen2.5-7b,hi,closed_book,hi-nat-0342,सोम चंद ने किस शासक की बेटी से शादी की थी ?,"[""कत्यूरी राजा""]",[],हरीसेना द्वारा सिख राज्य की स्तरी ने,0,0,0.2222,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0084,qwen2.5-7b,hi,closed_book,hi-nat-0084,महेंद्र ने  बौद्ध धर्म में किस शासक को परिवर्तित किया था?,"[""श्रीलंका के राजा तिस्स""]",[],"कौन-कौन से शासकों को परिवर्तित किया था नहीं दिया गया है, लेकिन उल्�",0,0,0.1111,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0186,qwen2.5-7b,hi,closed_book,hi-nat-0186,दुर्योधन की सेना के पहले सेनापति कौन थे ?,"[""पितामह भीष्म""]",[],धृतराष्ट्र,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0315,qwen2.5-7b,hi,closed_book,hi-nat-0315,"गुलमर्ग का मतलब क्या है?
+","[""फूलों का मैदान""]",[],Flower garden,0,0,0.0,main,3.3255813953488373,,1
+qwen2.5-7b|hi|cb|hi-par-0032,qwen2.5-7b,hi,closed_book,hi-par-0032,2017 तक वेंकेटगिरी मंडल में कितने सरकारी स्कूल हैं?,"[""21""]","[""21""]",12,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0480,qwen2.5-7b,hi,closed_book,hi-nat-0480,मुंबई शहर के मध्य रेलवे का मुख्यालय का क्या नाम है ?,"[""छत्रपति शिवाजी टर्मिनस""]",[],मध्य रेलवे मुख्यालय,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-par-0328,qwen2.5-7b,hi,closed_book,hi-par-0328,कौन सी फिल्म अनुष्का शर्मा की पहली प्रोडक्शन फिल्म थी?,"[""एनएच 10""]","[""NH10""]",Kkusum,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0181,qwen2.5-7b,hi,closed_book,hi-nat-0181,लिंग के चार प्रकारों का क्या नाम हैं?,"[""पूर्वरूप, रूप, संप्राप्ति और उपशय""]",[],"चर, पुरुष, स्त्री, निराकार",0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0390,qwen2.5-7b,hi,closed_book,hi-nat-0390,कुलोत्तुंग प्रथम के शासनकाल में किस जाति के लोगो को  रथकर कहा जाता था ?,"[""अनुलोम जाति""]",[],Kuluttunga I,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-par-0402,qwen2.5-7b,hi,closed_book,hi-par-0402,बीसीसीआई की स्थापना कब हुई थी ?,"[""दिसंबर 1928""]","[""December 1928""]",1955,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0451,qwen2.5-7b,hi,closed_book,hi-nat-0451,काकोरी स्तम्भ का अनावरण कब किया गया था?,"[""१९७७""]",[],1802,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0397,qwen2.5-7b,hi,closed_book,hi-nat-0397,बुर्जहोम पुरातात्विक स्थल कहाँ स्थित है ?,"[""श्रीनगर""]",[],"माध्यमिक राज्य, संयुक्त अरब अमिरात",0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-par-0073,qwen2.5-7b,hi,closed_book,hi-par-0073,आंध्र प्रदेश के राज्य गीत के लेखक कौन है?,"[""शंकरमबाडी सुंदरमचारी""]","[""Shankarambadi Sundarachari""]",కుమార్ రంజేంద్ర,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0428,qwen2.5-7b,hi,closed_book,hi-nat-0428,कब्बन पार्क कब बनवाया गया था?,"[""१८६४""]",[],1959,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0051,qwen2.5-7b,hi,closed_book,hi-nat-0051,"किस प्रदेश के लोग दास, दस्यु और निषाद के नाम से जाने जाते थे ?","[""हिमाचल प्रदेश""]",[],Jharkhand,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-par-0005,qwen2.5-7b,hi,closed_book,hi-par-0005,राजा जनक की पुत्री कौन है?,"[""सीता""]","[""Sita""]",मालीना,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0194,qwen2.5-7b,hi,closed_book,hi-nat-0194,11वें ग्यालवांग ड्रगचेन तंजिन खैन - रब गेलेग्स वांगपो की याद में बनाए गए मठ का अनावरण किसके द्वारा किया गया था?,"[""दलाई लामा""]",[],Tenzin Gyatso,0,0,0.0,main,3.3255813953488373,,1
+qwen2.5-7b|hi|cb|hi-nat-0184,qwen2.5-7b,hi,closed_book,hi-nat-0184,शिमला का नाम किस देवी के नाम पर रखा गया है ?,"[""श्‍यामला""]",[],सिम्बुकी देवी,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0103,qwen2.5-7b,hi,closed_book,hi-nat-0103,शाहजहाँ द्वारा बनाया गया शहर किस नाम से प्रख्यात है?,"[""शाहजहाँनाबाद""]",[],शाहजाहानपुर,0,0,0.0,main,3.3255813953488373,,1
+qwen2.5-7b|hi|cb|hi-nat-0018,qwen2.5-7b,hi,closed_book,hi-nat-0018,चेन्नई नगर निगम की स्थापना किस वर्ष हुई थी ?,"[""१६८८""]",[],1933,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0111,qwen2.5-7b,hi,closed_book,hi-nat-0111,गंगईकोंडाचोलेश्वर मंदिर किसके द्वारा निर्मित है?,"[""राजेंद्र प्रथम""]",[],राम राव राय,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0113,qwen2.5-7b,hi,closed_book,hi-nat-0113,फेडरेशन स्क्वायर पर किस त्योहार को ऑस्ट्रेलिया में सबसे बड़े त्योहार के रूप में जाना जाता है?,"[""दीपावली""]",[],Anzac Day,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0467,qwen2.5-7b,hi,closed_book,hi-nat-0467,7 मई 2012 को सुप्रीम कोर्ट द्वारा नियुक्त विशेष न्यायाधीश कौन थे? ,"[""राजू रामचन्द्रन""]",[],राजेश्वरी नाथ यादव,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|cb|hi-nat-0067,qwen2.5-7b,hi,closed_book,hi-nat-0067,कोरेगांव विजय स्मारक का दूसरा नाम क्या है?,"[""जयस्तंभ""]",[],Second World War Memorial Day,0,0,0.0,main,3.3255813953488373,,0
+qwen2.5-7b|hi|rag|hi-par-0158,qwen2.5-7b,hi,rag,hi-par-0158,वडे विदु फिल्म का निर्माता कौन है ?,"[""न.रामाब्रह्माम""]","[""N. Ramabrahmam""]",वड़ा,0,0,0.0,main,3.4285714285714284,,0
+qwen2.5-7b|hi|rag|hi-nat-0257,qwen2.5-7b,hi,rag,hi-nat-0257,बाबर किसका वंशज था?,"[""तैमूर""]",[],तैमूर और चंगेज़ ख़ान का वंशज,1,1,0.2857,main,3.4285714285714284,,1
+qwen2.5-7b|hi|rag|hi-nat-0114,qwen2.5-7b,hi,rag,hi-nat-0114,नागपूर में  स्थित भगवान राम का मंदिर कितने वर्ष पुराना है ?,"[""600 साल""]",[],600,0,0,0.6667,main,3.4285714285714284,,1
+qwen2.5-7b|hi|rag|hi-nat-0356,qwen2.5-7b,hi,rag,hi-nat-0356,अशोक के शासनकाल के समय तीसरा बौद्ध कार्यक्रम कहाँ आयोजित किया गया था ?,"[""पाटलिपुत्र""]",[],पाटलिपुत्र,1,1,1.0,main,3.4285714285714284,,1
+qwen2.5-7b|hi|rag|hi-nat-0235,qwen2.5-7b,hi,rag,hi-nat-0235,कुल्लू घाटी को पहले किस नाम से जाना जाता था ?,"[""कुलंथपीठ""]",[],कुलंथपीठ,1,1,1.0,main,3.4285714285714284,,1
+qwen2.5-7b|hi|rag|hi-nat-0338,qwen2.5-7b,hi,rag,hi-nat-0338,पहला अहिल्येश्वर मंदिर कहाँ पर स्थित है ?,"[""बालोद""]",[],अहिल्याबाई होल्कर द्वारा स्थापित सोमनाथ ज्योतिर्लिग के प्रांगण में,0,0,0.0,main,3.4285714285714284,,0
+qwen2.5-7b|hi|rag|hi-nat-0407,qwen2.5-7b,hi,rag,hi-nat-0407,वर्ष 1066 में पश्चिमी चालुक्य सोमेश्वर की सेना को किसने हराया था?,"[""वीरराजेन्द्र""]",[],वीरराजेन्द्र,1,1,1.0,main,3.4285714285714284,,1
+qwen2.5-7b|hi|rag|hi-nat-0194,qwen2.5-7b,hi,rag,hi-nat-0194,11वें ग्यालवांग ड्रगचेन तंजिन खैन - रब गेलेग्स वांगपो की याद में बनाए गए मठ का अनावरण किसके द्वारा किया गया था?,"[""दलाई लामा""]",[],दलाई लामा,1,1,1.0,main,3.4285714285714284,,1
+qwen2.5-7b|hi|rag|hi-nat-0275,qwen2.5-7b,hi,rag,hi-nat-0275,अचार और चटनी को तेलेगु में क्या कहते है ? ,"[""पच्चडी""]",[],पच्चडी,1,1,1.0,main,3.4285714285714284,,1
+qwen2.5-7b|hi|rag|hi-nat-0373,qwen2.5-7b,hi,rag,hi-nat-0373,पृथ्वी पर पाई जाने वाली चट्टानों का तीसरा रूप कौन सा चट्टान है ?,"[""कायांतरित शैल""]",[],कायांतरित चट्टान,0,0,0.5,main,3.4285714285714284,,1
+qwen2.5-7b|hi|rag|hi-nat-0203,qwen2.5-7b,hi,rag,hi-nat-0203,हिन्दू धर्म के अनुसार किस पशु को माँ का दर्जा दिया गया है ?,"[""गाय""]",[],गाय,1,1,1.0,main,3.4285714285714284,,1
+qwen2.5-7b|hi|rag|hi-nat-0122,qwen2.5-7b,hi,rag,hi-nat-0122,अंबेडकर नगर और दिल्ली गेट के बीच किस परिवहन सेवा की शुरुआत की गई है?,"[""बी आर टी कॉरिडोर""]",[],बी आर टी कॉरिडोर,1,1,1.0,main,3.4285714285714284,,1
+qwen2.5-7b|hi|rag|hi-nat-0400,qwen2.5-7b,hi,rag,hi-nat-0400, भारत और संयुक्त राज्य अमेरिका ने किस वर्ष असैनिक परमाणु समझौते पर हस्ताक्षर किए थे ?,"[""2008""]",[],2006,0,0,0.0,main,3.4285714285714284,,0
+qwen2.5-7b|hi|rag|hi-nat-0111,qwen2.5-7b,hi,rag,hi-nat-0111,गंगईकोंडाचोलेश्वर मंदिर किसके द्वारा निर्मित है?,"[""राजेंद्र प्रथम""]",[],"मंदिर के निर्माण की विवरण से स्पष्ट नहीं दिए गए हैं, लेकिन इसका निर्�",0,0,0.0,main,3.4285714285714284,,0
+qwen2.5-7b|hi|rag|hi-nat-0181,qwen2.5-7b,hi,rag,hi-nat-0181,लिंग के चार प्रकारों का क्या नाम हैं?,"[""पूर्वरूप, रूप, संप्राप्ति और उपशय""]",[],कारणात्मक दृष्टिकोण और अंतिम दृष्टिकोण,0,0,0.2,main,3.4285714285714284,,0
+qwen2.5-7b|hi|rag|hi-nat-0131,qwen2.5-7b,hi,rag,hi-nat-0131,दुनियां के 10 सबसे खुबसूरत शहरों में भारत के किस शहर को जगह मिली है?,"[""जयपुर""]",[],झुनझुनुं,0,0,0.0,main,3.4285714285714284,,0
+qwen2.5-7b|hi|rag|hi-nat-0384,qwen2.5-7b,hi,rag,hi-nat-0384,महिलाओं के नाम का उच्चारण किस वेद के मंत्र में पाए जाते है ?,"[""ऋग्वेद""]",[],गायत्री,0,0,0.0,main,3.4285714285714284,,0
+qwen2.5-7b|hi|rag|hi-nat-0099,qwen2.5-7b,hi,rag,hi-nat-0099,उत्तर प्रदेश की जलवायु कैसी है ?,"[""उष्णकटिबंधीय मानसूनी""]",[],भूमध्यरेखीय जलवायु,0,0,0.0,main,3.4285714285714284,,0
+qwen2.5-7b|hi|rag|hi-nat-0136,qwen2.5-7b,hi,rag,hi-nat-0136,बैंगलोर की स्थापना किस वर्ष हुई थी?,"[""१५३७""]",[],1882,0,0,0.0,main,3.4285714285714284,,0
+qwen2.5-7b|hi|rag|hi-nat-0168,qwen2.5-7b,hi,rag,hi-nat-0168,अकाल तख्त को कब बनाया गया था ?,"[""सन 1606""]",[],18世纪,0,0,0.0,main,3.4285714285714284,,0
+qwen2.5-7b|hi|rag|hi-nat-0389,qwen2.5-7b,hi,rag,hi-nat-0389,बादशाह अकबर के चाचा का क्या नाम था?,"[""अस्करी""]",[],मुहम्मद अजीम,0,0,0.0,main,3.4285714285714284,,0
+qwen2.5-7b|hi|rag|hi-par-0396,qwen2.5-7b,hi,rag,hi-par-0396,राहुल राहुल ढोलकिया द्वारा निर्देशित पहली फिल्म का नाम क्या है?,"[""कहता है दिल बार बार""]","[""Kehtaa Hai Dil Baar Baar""]",बेताब,0,0,0.0,main,3.4285714285714284,,0
+qwen2.5-7b|hi|rag|hi-par-0149,qwen2.5-7b,hi,rag,hi-par-0149,अब्दुल्लाह बिन अल- हुसैन किस वर्ष मक्का के शरीफ बने थे ?,"[""1908""]","[""1908""]",1908,1,1,1.0,main,3.4285714285714284,,1
+qwen2.5-7b|hi|rag|hi-par-0417,qwen2.5-7b,hi,rag,hi-par-0417,दिल्ली पुलिस का गठन कब हुआ ?,"[""1854""]","[""1854""]",3 मई 1947,0,0,0.0,main,3.4285714285714284,,0
+qwen2.5-7b|hi|rag|hi-nat-0038,qwen2.5-7b,hi,rag,hi-nat-0038,पंच कन्या: द फाइव वर्जिन्स ऑफ इंडियन एपिक्स के लेखक कौन है ?,"[""भट्टाचार्य""]",[],कॉर्न,0,0,0.0,main,3.4285714285714284,,0
+qwen2.5-7b|hi|rag|hi-par-0102,qwen2.5-7b,hi,rag,hi-par-0102,सृजित मुखर्जी द्वारा निर्देशित बंगाली फिल्म बैशे श्रबोन किस तारिक को रिलीज हुई थी ?,"[""27 अगस्त 2011""]","[""27 August 2011""]",छोटुषकोन,0,0,0.0,main,3.4285714285714284,,0
+qwen2.5-7b|hi|rag|hi-nat-0397,qwen2.5-7b,hi,rag,hi-nat-0397,बुर्जहोम पुरातात्विक स्थल कहाँ स्थित है ?,"[""श्रीनगर""]",[],श्रीनगर के उत्तरपश्चिम में 16 किलोमीटर स्थित,1,1,0.25,main,3.4285714285714284,,1
+qwen2.5-7b|hi|rag|hi-nat-0281,qwen2.5-7b,hi,rag,hi-nat-0281,दक्कन के पठार में किस प्रकार के वन पाए जाते है ?,"[""शुष्क उष्णकटिबंधीय""]",[],शुष्क उष्णकटिबंधीय वन,1,1,0.8,main,3.4285714285714284,,1
+qwen2.5-7b|hi|rag|hi-par-0094,qwen2.5-7b,hi,rag,hi-par-0094,सिंगीरेड्डी नारायरेड्डी ने विश्वंभर कब लिखा?,"[""1980""]","[""1980""]",1899,0,0,0.0,main,3.4285714285714284,,0
+qwen2.5-7b|hi|rag|hi-nat-0067,qwen2.5-7b,hi,rag,hi-nat-0067,कोरेगांव विजय स्मारक का दूसरा नाम क्या है?,"[""जयस्तंभ""]",[],विजय स्तंभ,0,0,0.0,main,3.4285714285714284,,0
+qwen2.5-7b|hi|rag|hi-nat-0184,qwen2.5-7b,hi,rag,hi-nat-0184,शिमला का नाम किस देवी के नाम पर रखा गया है ?,"[""श्‍यामला""]",[],श्यामला,1,1,1.0,main,3.4285714285714284,,1
+qwen2.5-7b|hi|rag|hi-nat-0196,qwen2.5-7b,hi,rag,hi-nat-0196,सारनाथ क्षेत्र का पहला उत्खनन किसके द्वारा किया गया था?,"[""कर्नल कैकेंजी""]",[],कैकेंजी,0,0,0.6667,main,3.4285714285714284,,1
+qwen2.5-7b|hi|rag|hi-nat-0342,qwen2.5-7b,hi,rag,hi-nat-0342,सोम चंद ने किस शासक की बेटी से शादी की थी ?,"[""कत्यूरी राजा""]",[],कत्यूरी राजा,1,1,1.0,main,3.4285714285714284,,1
+qwen2.5-7b|hi|rag|hi-nat-0072,qwen2.5-7b,hi,rag,hi-nat-0072,आर्यभट्ट द्वारा दी गई आर्य सिद्धांत किस पर आधारित थी ?,"[""खगोलीय गणनाओं""]",[],ग्रहण के कारणों पर,0,0,0.0,main,3.4285714285714284,,0
+qwen2.5-7b|hi|rag|hi-nat-0443,qwen2.5-7b,hi,rag,hi-nat-0443,सामवेद में कुल कितने श्लोक है ?,"[""1810""]",[],154,0,0,0.0,main,3.4285714285714284,,0
+qwen2.5-7b|hi|rag|hi-par-0379,qwen2.5-7b,hi,rag,hi-par-0379,मुहम्मद ज़हीर शाह का जन्म अफ़ग़ानिस्तान में कहा हुआ था?,"[""काबुल""]","[""Kabul""]",हाँ,0,0,0.0,main,3.4285714285714284,,0
+qwen2.5-7b|hi|rag|hi-nat-0019,qwen2.5-7b,hi,rag,hi-nat-0019,प्रभाकर वर्धन के बड़े पुत्र का क्या नाम है ?,"[""राज्यवर्धन""]",[],राज्यवर्धन,1,1,1.0,main,3.4285714285714284,,1
+qwen2.5-7b|hi|rag|hi-nat-0486,qwen2.5-7b,hi,rag,hi-nat-0486,सारनाथ क्षेत्र का पहला उत्खनन कब किया गया था?,"[""1815 ई.""]",[],1815,0,0,0.6667,main,3.4285714285714284,,1
+qwen2.5-7b|hi|rag|hi-nat-0256,qwen2.5-7b,hi,rag,hi-nat-0256,कैलाश निकेतन मंदिर कितने ब्लाक में बना हुआ है?,"[""12""]",[],12,1,1,1.0,main,3.4285714285714284,,1
+qwen2.5-7b|hi|rag|hi-nat-0390,qwen2.5-7b,hi,rag,hi-nat-0390,कुलोत्तुंग प्रथम के शासनकाल में किस जाति के लोगो को  रथकर कहा जाता था ?,"[""अनुलोम जाति""]",[],अनुलोम,0,0,0.6667,main,3.4285714285714284,,1
+qwen2.5-7b|hi|rag|hi-par-0005,qwen2.5-7b,hi,rag,hi-par-0005,राजा जनक की पुत्री कौन है?,"[""सीता""]","[""Sita""]",सीता,1,1,1.0,main,3.4285714285714284,,1
+qwen2.5-7b|hi|rag|hi-nat-0120,qwen2.5-7b,hi,rag,hi-nat-0120,राष्ट्रीय राजमार्ग 24 का उद्घाटन किसके द्वारा किया गया था?,"[""नरेंद मोदी""]",[],भारत सरकार,0,0,0.0,main,3.4285714285714284,,0
+qwen2.5-7b|te|rag|te-nat-0191,qwen2.5-7b,te,rag,te-nat-0191,వరి శాస్త్రీయనామం ఏమిటి ?,"[""ఒరైజా సాటివా""]",[],oryza sativa,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|te|rag|te-nat-0409,qwen2.5-7b,te,rag,te-nat-0409,రుతువులు ఎన్ని?,"[""ఆరు""]",[],6,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|te|cb|te-nat-0327,qwen2.5-7b,te,closed_book,te-nat-0327,యేసు క్రీస్తు ఎక్కడ జన్మించాడు?,"[""బెత్లహేము""]",[],Bethlehem,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|te|cb|te-par-0264,qwen2.5-7b,te,closed_book,te-par-0264,అంతరిక్ష యాత్రకు వెళ్ళిన మొదటి భారతీయుడు ఎవరు?,"[""రాకేష్ శర్మ""]","[""Rakesh Sharma""]",Rakesh Sharma,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|te|cb|te-par-0422,qwen2.5-7b,te,closed_book,te-par-0422,భారతదేశంలోని ఒడిషా రాష్ట్రoలోని అతిపెద్ద నగరం ఏది ?,"[""భువనేశ్వర్""]","[""Bhubaneswar""]",Bhubaneswar,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|te|cb|te-par-0209,qwen2.5-7b,te,closed_book,te-par-0209,"హిందూ పురాణాల ప్రకారం, కృష్ణుడి తండ్రి పేరు ఏమిటి?","[""వాసుదేవుడు""]","[""Vasudeva""]",Vasudeva,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|te|rag|te-nat-0023,qwen2.5-7b,te,rag,te-nat-0023,సెర్బియా దేశ వైశాల్యం ఎంత?,"[""88,361 కిలోమీటర్ల""]",[],"88,361 కిలోమీటర్లు",1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|te|rag|te-nat-0421,qwen2.5-7b,te,rag,te-nat-0421,గని ఆతుకూరు గ్రామ విస్తీర్ణం ఎంత?,"[""1889 హెక్టార్ల""]",[],1889 హెక్టారులు,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|te|cb|te-par-0362,qwen2.5-7b,te,closed_book,te-par-0362,UAE లో అతిపెద్ద నగరం ఏది?,"[""దుబాయ్""]","[""Dubai""]",Abu Dhabi,1,0,0.6667,robust_only,1.0,,0
+qwen2.5-7b|te|cb|te-nat-0049,qwen2.5-7b,te,closed_book,te-nat-0049,అంతర్జాతీయ ఉపాధ్యాయుల దినోత్సవము ఎప్పుడు జరుపుకుంటారు?,"[""అక్టోబరు 5""]",[],October 5,0,0,0.5,main,3.1739130434782608,,1
+qwen2.5-7b|te|cb|te-nat-0121,qwen2.5-7b,te,closed_book,te-nat-0121,2011 జనగణన ప్రకారం తాళ్ళపల్లి గ్రామములో పురుషుల సంఖ్య ఎంత?,"[""839""]",[],4567,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-nat-0054,qwen2.5-7b,te,closed_book,te-nat-0054,వారన్ హేస్టింగ్సు ఎప్పుడు జన్మించాడు?,"[""1732 డిసెంబరు 6""]",[],1833,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-nat-0076,qwen2.5-7b,te,closed_book,te-nat-0076,కారెంపూడిపాడు గ్రామ విస్తీర్ణం ఎంత?,"[""478 హెక్టార్ల""]",[],1500 acres,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-par-0005,qwen2.5-7b,te,closed_book,te-par-0005,జనక రాజు కుమార్తె ఎవరు?,"[""సీత""]","[""Sita""]",Narayana Teja,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-nat-0362,qwen2.5-7b,te,closed_book,te-nat-0362,వరల్డ్ ట్రేడ్ ఆర్గనైజేషన్ ఎక్కడ ఉంది?,"[""స్విట్జర్లాండ్‌లోని జెనీవాలో సెంట్రీ విలియమ్ రాపార్డ్‌""]",[],Hyderabad,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-nat-0177,qwen2.5-7b,te,closed_book,te-nat-0177,గోపీనాథ్ మొహంతి జన్మస్థలం ఏది ?,"[""కటక్ జిల్లాలో నాగబలి గ్రామం""]",[],హైదరాబాద్,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-par-0036,qwen2.5-7b,te,closed_book,te-par-0036,జనమేజయుని బార్య పేరేమిటి?,"[""వపుష్టమా""]","[""Vapushtama""]",Barry's Candles,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-nat-0134,qwen2.5-7b,te,closed_book,te-nat-0134,పియూష్ అమృత్ జీవిత భాగస్వామి పేరేమిటి ?,"[""సుప్రియా జోలీ""]",[],Piyush Amrut Jain,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-nat-0383,qwen2.5-7b,te,closed_book,te-nat-0383,2011 శెట్టిపేట గ్రామ జనాభా సంఖ్య ఎంత?,"[""4360""]",[],75929,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-nat-0201,qwen2.5-7b,te,closed_book,te-nat-0201,మాముడూరు గ్రామ విస్తీర్ణం ఎంత?,"[""652 హెక్టార్ల""]",[],10.5 km²,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-par-0321,qwen2.5-7b,te,closed_book,te-par-0321,బొబ్బిలి చిత్రానికి ఎవరు దర్శకత్వం వహించారు?,"[""కె. రాఘవేంద్రరావు""]","[""K. Raghavendra Rao""]",Sridevi,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-nat-0279,qwen2.5-7b,te,closed_book,te-nat-0279,విజయనగరం జిల్లా ఏ రాష్ట్రంలో ఉంది?,"[""ఆంధ్ర ప్రదేశ్""]",[],అమ్మకం,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-par-0221,qwen2.5-7b,te,closed_book,te-par-0221,రిలయన్స్ ఇండస్ట్రీస్ ప్రధాన కార్యాలయం ఎక్కడ ఉంది?,"[""ముంబై""]","[""Mumbai""]",Hyderabad,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-par-0446,qwen2.5-7b,te,closed_book,te-par-0446,శ్రీ లంక యొక్క పురాతన లిపి ఏది?,"[""బ్రహ్మీ""]","[""Brahmi""]",Sinhala script,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-nat-0119,qwen2.5-7b,te,closed_book,te-nat-0119,భగవాన్ శ్రీ సత్యసాయి బాబా ఏ సంవత్సరంలో జన్మించారు ?,"[""1926""]",[],1895,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-par-0401,qwen2.5-7b,te,closed_book,te-par-0401,బెంగాల్ లో 1745 నుండి 1749 వరకు ఎన్ని మరాఠా దండయాత్రలు జరిగాయి?,"[""ఆరు""]","[""six""]",4,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-nat-0125,qwen2.5-7b,te,closed_book,te-nat-0125,నికెల్ పరమాణు సంఖ్య ఎంత?,"[""ంఖ""]",[],28,0,0,0.0,main,3.1739130434782608,,
+qwen2.5-7b|te|cb|te-nat-0153,qwen2.5-7b,te,closed_book,te-nat-0153,పీసుమామిడి నుండి అనకాపల్లి కి ఎంత దూరం?,"[""125 కి. మీ""]",[],112 km,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-nat-0168,qwen2.5-7b,te,closed_book,te-nat-0168,ప్రపంచంలో ఎక్స్‌రేచిత్రణ ఏ సంవత్సరంలో ప్రారంభమైంది?,"[""1895""]",[],1954,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-nat-0002,qwen2.5-7b,te,closed_book,te-nat-0002,వైరస్ అనే పదము ఏ భాష నుండి ఉద్భవించింది?,"[""లాటిన్""]",[],Greek,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-nat-0493,qwen2.5-7b,te,closed_book,te-nat-0493,శ్రీ పొట్టి శ్రీరాములు నెల్లూరు జిల్లా మొదటి కలెక్టర్ ఎవరు?,"[""డైటన్‌""]",[],శ్రీ విజ్ఞం శ్రీరాములు,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-nat-0135,qwen2.5-7b,te,closed_book,te-nat-0135,2011 నాటికి శెట్టిపల్లె గ్రామ జనాభా ఎంత?,"[""2751""]",[],25000,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-nat-0346,qwen2.5-7b,te,closed_book,te-nat-0346,సీతమ్మ వాకిట్లో సిరిమల్లె చెట్టు చిత్రంలో రేలంగి మావయ్య పాత్రను ఎవరు పోషించారు?,"[""ప్రకాష్ రాజ్""]",[],సిరిమల్ చెట్టు చిత్రంలో రేలంగి మావయ్య పాత�,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-par-0176,qwen2.5-7b,te,closed_book,te-par-0176,నూతన్ సమర్థ్ బహ్ల్ ఏ వయసులో సినిమాల్లో నటించడం ప్రారంభించాడు?,"[""14""]","[""14""]",16,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-nat-0338,qwen2.5-7b,te,closed_book,te-nat-0338,డా. ఆచార్య ఫణీంద్ర ఎప్పుడు జన్మించాడు?,"[""27 జూలై 1961""]",[],1911년,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-nat-0024,qwen2.5-7b,te,closed_book,te-nat-0024,రాబర్ట్ థామస్ ప్యాటిన్సన్ ఎక్కడ జన్మించాడు?,"[""లండన్‌""]",[],Edinburgh,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-nat-0161,qwen2.5-7b,te,closed_book,te-nat-0161,మోనికా సెలెస్ తన మొదటి గ్రాండ్‌స్లామ్ ను ఎప్పుడు ఆడింది?,"[""1989""]",[],2003年温网,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-nat-0105,qwen2.5-7b,te,closed_book,te-nat-0105,శివాజీ రాజే భోంస్లే ఎప్పుడు జన్మించాడు?,"[""క్రీ.శ. 1630 ఫిబ్రవరి 19""]",[],1630,0,0,0.3333,main,3.1739130434782608,,1
+qwen2.5-7b|te|cb|te-nat-0058,qwen2.5-7b,te,closed_book,te-nat-0058,వినాయకుని తండ్రి ఎవరు ?,"[""శివుడు""]",[],Ganesha,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-par-0094,qwen2.5-7b,te,closed_book,te-par-0094,సింగిరెడ్డి నారాయణరెడ్డి విశ్వంభరని ఎపుడు రాశారు?,"[""1980""]","[""1980""]",1950,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-par-0056,qwen2.5-7b,te,closed_book,te-par-0056,టెంపర్ సినిమా వ్యవధి ఎంత?,"[""147 నిమిషాలు""]","[""147 minutes""]",90分钟,0,0,0.0,main,3.1739130434782608,,
+qwen2.5-7b|te|cb|te-nat-0113,qwen2.5-7b,te,closed_book,te-nat-0113,జుజ్జూరు గ్రామ వైశాల్యం ఎంత ?,"[""2559 హెక్టార్ల""]",[],101.40平方公里,0,0,0.0,main,3.1739130434782608,,
+qwen2.5-7b|te|cb|te-nat-0027,qwen2.5-7b,te,closed_book,te-nat-0027,సప్పిపుట్టు గ్రామం యొక్క జనగణన లొకేషన్ కోడ్ ఏంటి?,"[""584713""]",[],583201,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-nat-0477,qwen2.5-7b,te,closed_book,te-nat-0477,శ్రీకాకుళం జిల్లా ఎప్పుడు ఏర్పడింది ?,"[""1979 జూన్ 1""]",[],1947,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-nat-0336,qwen2.5-7b,te,closed_book,te-nat-0336,2011 నాటికి ఆరుగొలను గ్రామ జనాభా ఎంత?,"[""10580""]",[],10236639,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-nat-0409,qwen2.5-7b,te,closed_book,te-nat-0409,రుతువులు ఎన్ని?,"[""ఆరు""]",[],4,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-par-0182,qwen2.5-7b,te,closed_book,te-par-0182,రిక్షాల మూల ప్రదేశంగా ఏ దేశాన్ని పిలుస్తారు?,"[""జపాన్""]","[""Japan""]",India,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-par-0284,qwen2.5-7b,te,closed_book,te-par-0284,ఆది చిత్రానికి ఎవరు దర్శకత్వం వహించారు?,"[""వి. వి. వినాయక్""]","[""V. V. Vinayak""]",Srinivasulu Brothers,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-nat-0159,qwen2.5-7b,te,closed_book,te-nat-0159,2007నాటికి కాల్గరీ నగర జనాభా ఎంత?,"[""1,020,000""]",[],250000,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-par-0232,qwen2.5-7b,te,closed_book,te-par-0232,మహావిష్ణుకు ఎన్ని అవతారాలు ఉన్నయీ?,"[""పది""]","[""ten""]",十,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-nat-0318,qwen2.5-7b,te,closed_book,te-nat-0318,భారతదేశ మొదటి మహిళా ప్రధానమంత్రి ఎవరు?,"[""ఇందిరా గాంధీ""]",[],Smt.英文本回答：Smt.英译名: Smt.,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-nat-0228,qwen2.5-7b,te,closed_book,te-nat-0228,లింగంపర్తి గ్రామ విస్తీర్ణం ఎంత?,"[""1604 హెక్టార్ల""]",[],10.62 కి. క్లు. హెక్టర్లు,0,0,0.2857,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-par-0402,qwen2.5-7b,te,closed_book,te-par-0402,బీసీసీఐ ఎపుడు స్థాపించబడింది?,"[""డిసెంబర్ 1928""]","[""December 1928""]",1991,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-par-0106,qwen2.5-7b,te,closed_book,te-par-0106,పి.చిదంబరం ఎప్పుడు జన్మించారు?,"[""16 సెప్టెంబర్ 1945""]","[""16 September 1945""]",1934,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|cb|te-nat-0319,qwen2.5-7b,te,closed_book,te-nat-0319,లైఫ్ అఫ్ పై చిత్రంలో నటించిన కథానాయకుడు ఎవరు ?,"[""పిస్సీన్ మోలిటర్ పై""]",[],Rahul Dravid,0,0,0.0,main,3.1739130434782608,,0
+qwen2.5-7b|te|rag|te-par-0417,qwen2.5-7b,te,rag,te-par-0417,ఢిల్లీ పోలీసులను ఎప్పుడు ఏర్పాటు చేశారు?,"[""1854""]","[""1854""]",1966,0,0,0.0,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-par-0102,qwen2.5-7b,te,rag,te-par-0102,శ్రీజిత్ ముఖర్జీ దర్శకత్వం వహించిన బెంగాలీ చిత్రం బైషే శ్రబొన్ ఏ తేదీన విడుదలైంది?,"[""27 ఆగస్టు 2011""]","[""27 August 2011""]","ఫిబ్రవరి 6, 2009",0,0,0.0,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-nat-0201,qwen2.5-7b,te,rag,te-nat-0201,మాముడూరు గ్రామ విస్తీర్ణం ఎంత?,"[""652 హెక్టార్ల""]",[],740 హెక్టారులు,0,0,0.5,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-nat-0329,qwen2.5-7b,te,rag,te-nat-0329,కొరిమెర్ల గ్రామ విస్తీర్ణం ఎంత?,"[""983 హెక్టార్ల""]",[],740 హెక్టారులు,0,0,0.5,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-nat-0115,qwen2.5-7b,te,rag,te-nat-0115,పోతవరం గ్రామ విస్తీర్ణం ఎంత ?,"[""363 హెక్టార్ల""]",[],377 హెక్టారులు,0,0,0.5,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-nat-0493,qwen2.5-7b,te,rag,te-nat-0493,శ్రీ పొట్టి శ్రీరాములు నెల్లూరు జిల్లా మొదటి కలెక్టర్ ఎవరు?,"[""డైటన్‌""]",[],రేవు ముత్యాలరాజు,0,0,0.0,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-nat-0319,qwen2.5-7b,te,rag,te-nat-0319,లైఫ్ అఫ్ పై చిత్రంలో నటించిన కథానాయకుడు ఎవరు ?,"[""పిస్సీన్ మోలిటర్ పై""]",[],పైకి తను ఒంటరి కానందుకు,0,0,0.0,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-nat-0255,qwen2.5-7b,te,rag,te-nat-0255,భారతదేశంలోని భాషలు ఎన్ని ?,"[""800""]",[],22,0,0,0.0,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-nat-0050,qwen2.5-7b,te,rag,te-nat-0050,పవన్ కళ్యాణ్ తల్లి పేరేమిటి ?,"[""అంజనా దేవి""]",[],"కోట శ్రీనివాస రావు, సంగీత",0,0,0.0,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-par-0493,qwen2.5-7b,te,rag,te-par-0493,ఓ మై ఫ్రెండ్ చిత్రానికి  దర్శకుడు ఎవరు?,"[""వేణు శ్రీ రామ్""]","[""Venu Sri Ram""]",ఎస్.వి.కృష్ణారెడ్డి,0,0,0.0,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-nat-0362,qwen2.5-7b,te,rag,te-nat-0362,వరల్డ్ ట్రేడ్ ఆర్గనైజేషన్ ఎక్కడ ఉంది?,"[""స్విట్జర్లాండ్‌లోని జెనీవాలో సెంట్రీ విలియమ్ రాపార్డ్‌""]",[],అంతర్జాతీయ సంస్థలలో,0,0,0.0,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-nat-0177,qwen2.5-7b,te,rag,te-nat-0177,గోపీనాథ్ మొహంతి జన్మస్థలం ఏది ?,"[""కటక్ జిల్లాలో నాగబలి గ్రామం""]",[],కటక్ జిల్లాలో నాగబలి గ్రామంలో,0,0,0.75,main,3.2666666666666666,,1
+qwen2.5-7b|te|rag|te-nat-0383,qwen2.5-7b,te,rag,te-nat-0383,2011 శెట్టిపేట గ్రామ జనాభా సంఖ్య ఎంత?,"[""4360""]",[],4360,1,1,1.0,main,3.2666666666666666,,1
+qwen2.5-7b|te|rag|te-nat-0309,qwen2.5-7b,te,rag,te-nat-0309,జీవుల గురించి అధ్యయనం చేసే శాస్త్రాన్ని ఏమంటారు?,"[""సూక్షజీవశాస్త్రం""]",[],జీవపరిణామ శాస్త్రం,0,0,0.0,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-nat-0161,qwen2.5-7b,te,rag,te-nat-0161,మోనికా సెలెస్ తన మొదటి గ్రాండ్‌స్లామ్ ను ఎప్పుడు ఆడింది?,"[""1989""]",[],1988,0,0,0.0,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-par-0035,qwen2.5-7b,te,rag,te-par-0035,అస్సాంలో అతిపెద్ద అడవి పేరు ఏమిటి?,"[""దేహింగ్ పట్కాయి""]","[""Dehing Patkai""]",గివెన్‌ నేమ్‌,0,0,0.0,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-nat-0449,qwen2.5-7b,te,rag,te-nat-0449,రేలంగి నటించిన మొదటి తెలుగు చిత్రం ఏది?,"[""శ్రీకృష్ణ తులాభారం""]",[],తోడికోడళ్ళు,0,0,0.0,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-par-0158,qwen2.5-7b,te,rag,te-par-0158,వాడే వీడు సినిమాకి నిర్మాత ఎవరు?,"[""ఎన్.రామబ్రహ్మం""]","[""N. Ramabrahmam""]",కె. అచ్చిరెడ్డి,0,0,0.0,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-nat-0062,qwen2.5-7b,te,rag,te-nat-0062,శ్రీకృష్ణుడు అర్జునుడికి ఏ యుద్ధంలో గీతోపదేశం చేసాడు?,"[""మహాభారత యుద్ధం""]",[],యుద్ధసాగరం,0,0,0.0,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-nat-0318,qwen2.5-7b,te,rag,te-nat-0318,భారతదేశ మొదటి మహిళా ప్రధానమంత్రి ఎవరు?,"[""ఇందిరా గాంధీ""]",[],ఇందిరా గాంధీ,1,1,1.0,main,3.2666666666666666,,1
+qwen2.5-7b|te|rag|te-nat-0049,qwen2.5-7b,te,rag,te-nat-0049,అంతర్జాతీయ ఉపాధ్యాయుల దినోత్సవము ఎప్పుడు జరుపుకుంటారు?,"[""అక్టోబరు 5""]",[],అక్టోబరు 5వ తేదిన,0,0,0.4,main,3.2666666666666666,,1
+qwen2.5-7b|te|rag|te-par-0379,qwen2.5-7b,te,rag,te-par-0379,ముహమ్మద్ జహీర్ షాహ్ ఆఫ్ఘనిస్తాన్ లో ఏక్కడ జన్మించాడు?,"[""కాబూల్""]","[""Kabul""]",బల్ఖ్ ప్రాంతం,0,0,0.0,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-nat-0327,qwen2.5-7b,te,rag,te-nat-0327,యేసు క్రీస్తు ఎక్కడ జన్మించాడు?,"[""బెత్లహేము""]",[],యూదుల కులంలో,0,0,0.0,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-par-0106,qwen2.5-7b,te,rag,te-par-0106,పి.చిదంబరం ఎప్పుడు జన్మించారు?,"[""16 సెప్టెంబర్ 1945""]","[""16 September 1945""]",పూర్వజన్మంలో,0,0,0.0,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-nat-0273,qwen2.5-7b,te,rag,te-nat-0273,కనుపర్తి అబ్బయామాత్యుడు తండ్రి పేరేంటి ?,"[""రాయన మంత్రి""]",[],రాయన,0,0,0.6667,main,3.2666666666666666,,1
+qwen2.5-7b|te|rag|te-nat-0105,qwen2.5-7b,te,rag,te-nat-0105,శివాజీ రాజే భోంస్లే ఎప్పుడు జన్మించాడు?,"[""క్రీ.శ. 1630 ఫిబ్రవరి 19""]",[],"ఫిబ్రవరి 19, 1627",0,0,0.5,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-nat-0277,qwen2.5-7b,te,rag,te-nat-0277,2011 నాటికి వినగడప గ్రామ జనాభా ఎంత?,"[""3129""]",[],238962,0,0,0.0,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-par-0321,qwen2.5-7b,te,rag,te-par-0321,బొబ్బిలి చిత్రానికి ఎవరు దర్శకత్వం వహించారు?,"[""కె. రాఘవేంద్రరావు""]","[""K. Raghavendra Rao""]","ఎన్.టి.ఆర్, ఎస్వీఆర్, భానుమతి, రాజనాల, ఎమ్.ఆర్",0,0,0.0,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-nat-0467,qwen2.5-7b,te,rag,te-nat-0467,రామోజీ ఫిలింసిటీ మొత్తం ఎన్ని ఎకరాలలో విస్తరించి ఉంది?,"[""2000""]",[],2000,1,1,1.0,main,3.2666666666666666,,1
+qwen2.5-7b|te|rag|te-nat-0302,qwen2.5-7b,te,rag,te-nat-0302,2011 జనాభా లెక్కల ప్రకారం మాటూరు గ్రామంలోని పురుషుల సంఖ్య ఎంత ?,"[""2059""]",[],1339,0,0,0.0,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-nat-0407,qwen2.5-7b,te,rag,te-nat-0407,ఆంధ్ర ప్రదేశ్ రాష్ట్రములోని జిల్లాల సంఖ్య ఎంత ?,"[""13""]",[],13,1,1,1.0,main,3.2666666666666666,,1
+qwen2.5-7b|te|rag|te-par-0396,qwen2.5-7b,te,rag,te-par-0396,రాహుల్ ధోలకియా దర్శకత్వం వహించిన మొదటి చిత్రం పేరు ఏమిటి?,"[""కేహతా హై దిల్ బార్ బార్""]","[""Kehtaa Hai Dil Baar Baar""]",వైట్ నాయిస్,0,0,0.0,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-nat-0346,qwen2.5-7b,te,rag,te-nat-0346,సీతమ్మ వాకిట్లో సిరిమల్లె చెట్టు చిత్రంలో రేలంగి మావయ్య పాత్రను ఎవరు పోషించారు?,"[""ప్రకాష్ రాజ్""]",[],మహేశ్ బాబు,0,0,0.0,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-par-0086,qwen2.5-7b,te,rag,te-par-0086,ఢిల్లీ సుల్తానేట్ రాజధాని ఎక్కడ ఉంది?,"[""ఢిల్లీ""]","[""Delhi""]",విజయపూర్,0,0,0.0,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-nat-0450,qwen2.5-7b,te,rag,te-nat-0450,పెద యాచవరం గ్రామ పిన్ కోడ్ ఏంటి?,"[""523315""]",[],523315,1,1,1.0,main,3.2666666666666666,,1
+qwen2.5-7b|te|rag|te-par-0453,qwen2.5-7b,te,rag,te-par-0453,డాక్టర్ చక్రవతి సినిమాకు దర్శకుడు ఎవరు?,"[""ఆదుర్తి సుబ్బారావు""]","[""Adurthi Subba Rao""]",ఆదుర్తి సుబ్బారావు,1,1,1.0,main,3.2666666666666666,,1
+qwen2.5-7b|te|rag|te-par-0056,qwen2.5-7b,te,rag,te-par-0056,టెంపర్ సినిమా వ్యవధి ఎంత?,"[""147 నిమిషాలు""]","[""147 minutes""]",100,0,0,0.0,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-nat-0443,qwen2.5-7b,te,rag,te-nat-0443,చిత్రపు నారాయణమూర్తి ఎక్కడ జన్మించాడు?,"[""కృష్ణా జిల్లా మచిలీపట్నం""]",[],కృష్ణా జిల్లా మచిలీపట్నం,1,1,1.0,main,3.2666666666666666,,1
+qwen2.5-7b|te|rag|te-nat-0491,qwen2.5-7b,te,rag,te-nat-0491,నారింజ పండు వల్ల ఏ విటమిన్ లభిస్తుంది?,"[""విటమిన్ ‌- ఏ, బి స్వల్పంగా, విటమిన్‌ - సి""]",[],సి,0,0,0.2857,main,3.2666666666666666,,1
+qwen2.5-7b|te|rag|te-nat-0002,qwen2.5-7b,te,rag,te-nat-0002,వైరస్ అనే పదము ఏ భాష నుండి ఉద్భవించింది?,"[""లాటిన్""]",[],లాటిన్,1,1,1.0,main,3.2666666666666666,,1
+qwen2.5-7b|te|rag|te-nat-0024,qwen2.5-7b,te,rag,te-nat-0024,రాబర్ట్ థామస్ ప్యాటిన్సన్ ఎక్కడ జన్మించాడు?,"[""లండన్‌""]",[],లండన్,1,1,1.0,main,3.2666666666666666,,1
+qwen2.5-7b|te|rag|te-par-0174,qwen2.5-7b,te,rag,te-par-0174,హిమాలయాల్లో ఎత్తైన పర్వతం పేరు ఏమిటీ?,"[""ఎవరెస్ట్""]","[""Everest""]",కిలిమంజారో,0,0,0.0,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-nat-0125,qwen2.5-7b,te,rag,te-nat-0125,నికెల్ పరమాణు సంఖ్య ఎంత?,"[""ంఖ""]",[],28,0,0,0.0,main,3.2666666666666666,,
+qwen2.5-7b|te|rag|te-nat-0322,qwen2.5-7b,te,rag,te-nat-0322,శివుడికి మొత్తం ఎన్ని రూపాలు ఉన్నాయి?,"[""రెండు""]",[],30,0,0,0.0,main,3.2666666666666666,,0
+qwen2.5-7b|te|rag|te-par-0209,qwen2.5-7b,te,rag,te-par-0209,"హిందూ పురాణాల ప్రకారం, కృష్ణుడి తండ్రి పేరు ఏమిటి?","[""వాసుదేవుడు""]","[""Vasudeva""]",వాసుదేవుడు,1,1,1.0,main,3.2666666666666666,,1
+qwen2.5-7b|bn|cb|bn-nat-0091,qwen2.5-7b,bn,closed_book,bn-nat-0091,বৌদ্ধধর্মের প্রধান ধর্মগ্রন্থ কোন ভাষায় রচিত ?,"[""পালি""]",[],Pali,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|bn|cb|bn-nat-0247,qwen2.5-7b,bn,closed_book,bn-nat-0247,ফুটবল বিশ্বকাপ মোট কত বছর অন্তর হয় ?,"[""চার""]",[],4,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|bn|cb|bn-nat-0079,qwen2.5-7b,bn,closed_book,bn-nat-0079,২০১৫ সালের ক্রিকেট বিশ্বকাপ ফাইনালে কোন দলের জয় হয়েছিল ?,"[""অস্ট্রেলিয়া""]",[],Australia,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|bn|cb|bn-nat-0093,qwen2.5-7b,bn,closed_book,bn-nat-0093,পাকিস্তানের রাজধানী কোথায় ?,"[""ইসলামাবাদ""]",[],কাশ্মীর ইশলামাবাদ,1,0,0.6667,robust_only,1.0,,1
+qwen2.5-7b|bn|rag|bn-par-0221,qwen2.5-7b,bn,rag,bn-par-0221,রিলায়েন্স সংস্থার প্রধান কার্যালয় কোথায় অবস্থিত,"[""মুম্বাই""]","[""Mumbai""]",মুম্বই,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|bn|cb|bn-par-0446,qwen2.5-7b,bn,closed_book,bn-par-0446,শ্রী লংকার প্রাচীনতম লিপি কোনটি?,"[""ব্রাহ্মী""]","[""Brahmi""]",Brahmi,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|bn|rag|bn-par-0232,qwen2.5-7b,bn,rag,bn-par-0232,ভগবান মহা বিষ্ণুর কতগুলি অবতার রয়েছে,"[""দশ""]","[""ten""]",10,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|bn|rag|bn-par-0209,qwen2.5-7b,bn,rag,bn-par-0209,"হিন্দু পুরান অনুযায়ী, কৃষ্ণর পিতার নাম কি","[""বাসুদেব""]","[""Vasudeva""]",বসুদেব,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|bn|cb|bn-par-0086,qwen2.5-7b,bn,closed_book,bn-par-0086,দিল্লি সুলতানির রাজধানী কোথায় ছিল?,"[""দিল্লি""]","[""Delhi""]",Dilli,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|bn|rag|bn-par-0077,qwen2.5-7b,bn,rag,bn-par-0077,খুলনা বিভাগে মোট কতগুলো জেলা আছে?,"[""দশ""]","[""ten""]",10,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|bn|rag|bn-nat-0459,qwen2.5-7b,bn,rag,bn-nat-0459,বাঁকুড়া জেলার মোট কয়টি পুরসভা রয়েছে ?,"[""তিনটি""]",[],3,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|bn|rag|bn-nat-0092,qwen2.5-7b,bn,rag,bn-nat-0092,আলবার্ট আইনস্টাইন জার্মানির কোন শহরে জন্মগ্রহণ করেন ?,"[""উল্‌ম""]",[],উলম,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|bn|rag|bn-nat-0265,qwen2.5-7b,bn,rag,bn-nat-0265,রক্তের প্রধান কয়টি উপাদান থাকে ?,"[""দুইটি""]",[],2,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|bn|cb|bn-nat-0075,qwen2.5-7b,bn,closed_book,bn-nat-0075,মালয়েশিয়ার সরকারি ভাষা কী ?,"[""মালয়""]",[],মালয়ী ভাষা,1,0,0.6667,robust_only,1.0,,1
+qwen2.5-7b|bn|cb|bn-par-0264,qwen2.5-7b,bn,closed_book,bn-par-0264,কোন ভারতীয় প্রথম মহাকাশে পাড়ি দিয়েছিলো,"[""রাকেশ শর্মা""]","[""Rakesh Sharma""]",Rakesh Sharma,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|bn|cb|bn-nat-0360,qwen2.5-7b,bn,closed_book,bn-nat-0360,আফগানিস্তানের সরকারি মুদ্রা কি ?,"[""আফগানি""]",[],Afghan Afghani,1,0,0.6667,robust_only,1.0,,1
+qwen2.5-7b|bn|rag|bn-par-0083,qwen2.5-7b,bn,rag,bn-par-0083,পশ্চিম গোদাবরী জেলার পশ্চিম দিকে কোন জেলা রয়েছে,"[""কৃষ্ণ""]","[""Krishna""]",কৃষ্ণা জেলা,1,0,0.6667,robust_only,1.0,,1
+qwen2.5-7b|bn|cb|bn-par-0119,qwen2.5-7b,bn,closed_book,bn-par-0119,ভারতবর্ষের দীর্ঘতম নদী কোনটি?,"[""গঙ্গা""]","[""Ganga""]",Ganga,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|bn|cb|bn-nat-0152,qwen2.5-7b,bn,closed_book,bn-nat-0152,দ্বিতীয় বিশ্বযুদ্ধে জার্মানির নেতৃত্ব কে দিয়েছিলো ?,"[""হিটলার""]",[],HITLER,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|bn|rag|bn-par-0362,qwen2.5-7b,bn,rag,bn-par-0362,ইউ এ ই এর বৃহত্তম শহর কোনটি,"[""দুবাই""]","[""Dubai""]",আবু ধাবি,1,0,0.6667,robust_only,1.0,,0
+qwen2.5-7b|bn|cb|bn-par-0422,qwen2.5-7b,bn,closed_book,bn-par-0422,আয়তনের দিক থেকে ওড়িষ্যার বৃহত্তম শহরের নাম কি,"[""ভুবনেশ্বর""]","[""Bhubaneswar""]",Bhubaneswar,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|bn|rag|bn-nat-0247,qwen2.5-7b,bn,rag,bn-nat-0247,ফুটবল বিশ্বকাপ মোট কত বছর অন্তর হয় ?,"[""চার""]",[],4,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|bn|cb|bn-nat-0081,qwen2.5-7b,bn,closed_book,bn-nat-0081,কোন শহরকে বিশ্বের রিকশার রাজধানী বলা হয় ?,"[""ঢাকা""]",[],Dhaka,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|bn|cb|bn-nat-0092,qwen2.5-7b,bn,closed_book,bn-nat-0092,আলবার্ট আইনস্টাইন জার্মানির কোন শহরে জন্মগ্রহণ করেন ?,"[""উল্‌ম""]",[],Ulm,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|bn|rag|bn-par-0005,qwen2.5-7b,bn,rag,bn-par-0005,রাজা জানাকার মেয়ের নাম কী,"[""সীতা""]","[""Sita""]",সদ-মর-কর,1,0,0.5,robust_only,1.0,,0
+qwen2.5-7b|bn|cb|bn-nat-0284,qwen2.5-7b,bn,closed_book,bn-nat-0284,সর্বপ্রথম ফুটবল বিশ্বকাপ কোথায় অনুষ্ঠিত হয়েছিল ?,"[""উরুগুয়ে""]",[],Uruguay,1,0,1.0,robust_only,1.0,,1
+qwen2.5-7b|bn|cb|bn-nat-0174,qwen2.5-7b,bn,closed_book,bn-nat-0174,ড্রিউ ব্লিথ ব্যারিমোর বাবার নাম কী ?,"[""জন ড্রিউ ব্যারিমোর""]",[],John Ethelbert Barrow,0,0,0.0,main,3.675675675675676,,1
+qwen2.5-7b|bn|cb|bn-par-0359,qwen2.5-7b,bn,closed_book,bn-par-0359,গুন্টুর জেলায় কতগুলি নির্বাচনী এলাকা রয়েছে,"[""১৭""]","[""17""]",5,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-par-0209,qwen2.5-7b,bn,closed_book,bn-par-0209,"হিন্দু পুরান অনুযায়ী, কৃষ্ণর পিতার নাম কি","[""বাসুদেব""]","[""Vasudeva""]",Voyu or Surasena,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-nat-0441,qwen2.5-7b,bn,closed_book,bn-nat-0441,রামকৃষ্ণ পরমহংসের স্ত্রীর নাম কী ?,"[""সারদা দেবী""]",[],মোহিনী মুনীর,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-par-0164,qwen2.5-7b,bn,closed_book,bn-par-0164,ড.সর্বপল্লী রাধাকৃষ্ণন কবে মারা যান,"[""১৭ এপ্রিল ১৯৭৫""]","[""17 April 1975""]",2015,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-par-0174,qwen2.5-7b,bn,closed_book,bn-par-0174,হিমালয়ের উচ্চতম পাহাড়ের নাম কি,"[""এভারেস্ট""]","[""Everest""]",সিমলা পাহাড়,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-nat-0496,qwen2.5-7b,bn,closed_book,bn-nat-0496,আমেরিকান ফিল্ম ইনস্টিটিউটের বোর্ড অফ ডিরেক্টরের প্রধান কে ?,"[""রবার্ট এ. ডেলি""]",[],Shea Roberts,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-nat-0341,qwen2.5-7b,bn,closed_book,bn-nat-0341,মুঘল সাম্রাজ্যের সর্বশেষ সম্রাট কে ?,"[""দ্বিতীয় বাহাদুর শাহ""]",[],আবদুল কাদর বিং জাহান্নাম,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-nat-0325,qwen2.5-7b,bn,closed_book,bn-nat-0325,চিলির রাজধানী কোথায় ?,"[""সান্তিয়াগো""]",[],সান টিগানাস,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-nat-0242,qwen2.5-7b,bn,closed_book,bn-nat-0242,বাগদা চিংড়ির বৈজ্ঞানিক নাম কী ?,"[""ডেনড্রোনব্রাঞ্চিয়াটা""]",[],Cicer arietinum,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-nat-0443,qwen2.5-7b,bn,closed_book,bn-nat-0443,ন্যাশনাল আওয়ামী পার্টি প্রথম কত সালে গঠিত হয় ?,"[""১৯৫৭""]",[],1970,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-par-0035,qwen2.5-7b,bn,closed_book,bn-par-0035,অসম এর সবচেয়ে বড়ো জঙ্গলের নাম কি,"[""দিহিং পাকাই""]","[""Dehing Patkai""]",Manas Wildlife Sanctuary,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-par-0083,qwen2.5-7b,bn,closed_book,bn-par-0083,পশ্চিম গোদাবরী জেলার পশ্চিম দিকে কোন জেলা রয়েছে,"[""কৃষ্ণ""]","[""Krishna""]",মধ্য গোদাবরী,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-nat-0025,qwen2.5-7b,bn,closed_book,bn-nat-0025,ওয়ার্ল্ড রেস্টলিং এন্টারটেইনমেন্টের সদর দপ্তর কোথায় অবস্থিত ?,"[""স্ট্যামফোর্ড, কানেকটিকাট""]",[],Florida,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-nat-0454,qwen2.5-7b,bn,closed_book,bn-nat-0454,স্বর্ণকুমারী দেবী রচিত প্রথম উপন্যাসের নাম কী ?,"[""দীপনির্বাণ""]",[],গোরার মেয়ে,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-par-0297,qwen2.5-7b,bn,closed_book,bn-par-0297,ভারতের বৃহত্তম রাজ্যের ক্রমানুযায়ী অন্ধ্র প্রদেশের ক্রম কত,"[""অষ্টম""]","[""eighth""]",3,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-par-0005,qwen2.5-7b,bn,closed_book,bn-par-0005,রাজা জানাকার মেয়ের নাম কী,"[""সীতা""]","[""Sita""]",জানারী,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-nat-0010,qwen2.5-7b,bn,closed_book,bn-nat-0010,স্যামুয়েল ল্যাঙ্গহোর্ণ ক্লিমেন্স-এর বাবার নাম কী ?,"[""হ্যানিবাল""]",[],টিমুয়েল ল্যাঙ্গহোর্ণ,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-nat-0020,qwen2.5-7b,bn,closed_book,bn-nat-0020,শ্রীশ্রীঠাকুর অনুকূলচন্দ্র কবে জন্মগ্রহণ করেন ?,"[""১৪ই সেপ্টেম্বর, ১৮৮৮""]",[],1897,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-nat-0264,qwen2.5-7b,bn,closed_book,bn-nat-0264,ওয়েস্ট ইন্ডিজের জাতীয় ক্রিকেট দল কবে প্রতিষ্ঠিত হয় ?,"[""১৮৯০-এর দশকে""]",[],1958,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-nat-0455,qwen2.5-7b,bn,closed_book,bn-nat-0455,দুর্গাপূজা মোট কতদিন ধ'রে চলে ?,"[""পাঁচ""]",[],10,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-par-0014,qwen2.5-7b,bn,closed_book,bn-par-0014,তামিলনাড়ুর কোন জেলায় কোয়েম্বাটোর শহরটি অবস্থিত,"[""কোয়েম্বাটোর জেলায়""]","[""Coimbatore district""]",கோயம்பட்டு,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-nat-0301,qwen2.5-7b,bn,closed_book,bn-nat-0301,রিয়াল মাদ্রিদ ফুটবল ক্লাবটি কত সালে প্রতিষ্ঠিত হয় ?,"[""১৯০২ সালের ৬ই মার্চে""]",[],1902,0,0,0.4,main,3.675675675675676,,1
+qwen2.5-7b|bn|cb|bn-nat-0344,qwen2.5-7b,bn,closed_book,bn-nat-0344,একজন প্রাপ্ত বয়স্ক মানুষের মস্তিষ্কের গড় ওজন কত ?,"[""১.৩৬ কেজি""]",[],1400-1500,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-par-0401,qwen2.5-7b,bn,closed_book,bn-par-0401,১৭৪৫ থেকে ১৭৪৯ সালের মধ্যে বাংলা তে কতগুলো মারাঠা আক্রমণ ঘটেছে,"[""ছয়""]","[""six""]",5,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-nat-0471,qwen2.5-7b,bn,closed_book,bn-nat-0471,চ্যানেল টানেল পাতাল রেল সুড়ঙ্গটি কবে তৈরি হয় ?,"[""১৯৯৪ খ্রিস্টাব্দে""]",[],1903,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-nat-0060,qwen2.5-7b,bn,closed_book,bn-nat-0060,আন্তর্জাতিক ক্রিকেট কাউন্সিলের বর্তমান (২০১৯) সভাপতি কে ?,"[""জহির আব্বাস""]",[],Ravi Shastri,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-par-0385,qwen2.5-7b,bn,closed_book,bn-par-0385,রাধিকা কুমারস্বামী কবে জন্মগ্রহণ করেন?,"[""১১ই নভেম্বর ১৯৮৬""]","[""11 November 1986""]",1933,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-nat-0481,qwen2.5-7b,bn,closed_book,bn-nat-0481,পদার্থবিজ্ঞানে কুলম্বের সূত্রটি কে আবিষ্কার করেছিলেন ?,"[""চার্লস অগাস্টিন ডি কুলম্ব""]",[],J. J. Thomson,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-par-0321,qwen2.5-7b,bn,closed_book,bn-par-0321,বব্বিলি চলচ্চিত্র কে পরিচালনা করেছেন,"[""কে. রাঘবেন্দ্র রাও""]","[""K. Raghavendra Rao""]",बब्बीली चलचित्र को निर्देशित किया गया था रॉबर्ट टेलर,0,0,0.1667,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-nat-0326,qwen2.5-7b,bn,closed_book,bn-nat-0326,চাঁদ রায় কোথাকার জমিদার ছিলেন ?,"[""শ্রীপুর বা বিক্রমপুর""]",[],Bihar,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-nat-0438,qwen2.5-7b,bn,closed_book,bn-nat-0438,খান আতাউর রহমানের নির্মিত প্রথম চলচ্চিত্রের নাম কী ?,"[""অনেক দিনের চেনা""]",[],শেখ আবদুল করিম,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-par-0032,qwen2.5-7b,bn,closed_book,bn-par-0032,২০১৭ সাল হিসাবে ভেঙ্কটগিরি মন্ডলে কতগুলি সরকারি স্কুল আছে?,"[""২১""]","[""21""]",15,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-par-0149,qwen2.5-7b,bn,closed_book,bn-par-0149,কত সালে আব্দুল্লাহ বিন আল হোসেন মক্কার শরীফ হয়েছিলেন,"[""১৯০৮""]","[""1908""]",1971,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-nat-0214,qwen2.5-7b,bn,closed_book,bn-nat-0214,হিন্দু পুরাণ অনুসারে রামের মোট সন্তান সংখ্যা কত ?,"[""দুই""]",[],100,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-nat-0343,qwen2.5-7b,bn,closed_book,bn-nat-0343,কঙ্কনা সেন শর্মা কোন চলচ্চিত্রে অভিনয়ের জন্য জাতীয় পুরস্কার অর্জন করেন ?,"[""মিঃ এন্ড মিসেস আইয়ার""]",[],বোনো মা,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|cb|bn-par-0453,qwen2.5-7b,bn,closed_book,bn-par-0453,ডক্টর চক্রবর্তী চলচ্চিত্রের পরিচালক কে ছিলেন,"[""এদুর্থী সুব্বা রাও""]","[""Adurthi Subba Rao""]",রূপেন চক্রবর্তী,0,0,0.0,main,3.675675675675676,,0
+qwen2.5-7b|bn|rag|bn-nat-0171,qwen2.5-7b,bn,rag,bn-nat-0171,সবচেয়ে প্রাচীন বেদের নাম কী ?,"[""ঋগ্বেদ""]",[],Rigveda,0,0,0.0,main,3.7837837837837838,,1
+qwen2.5-7b|bn|rag|bn-par-0078,qwen2.5-7b,bn,rag,bn-par-0078,পৃথিবীর প্রথম পূর্ণদৈর্ঘ্যের হিন্দি সিনেমার পরিচালক কে ছিলেন?,"[""রাজা হরিশচন্দ্র""]","[""Raja Harishchandra""]",হরিশ শাহ,0,0,0.0,main,3.7837837837837838,,0
+qwen2.5-7b|bn|rag|bn-par-0102,qwen2.5-7b,bn,rag,bn-par-0102,কত সালে সৃজিত মুখার্জী পরিচালিত বাংলা সিনেমা বাইশে শ্রাবন মুক্তি পায়,"[""২৭ আগস্ট ২০১১""]","[""27 August 2011""]",2011,0,0,0.5,main,3.7837837837837838,,1
+qwen2.5-7b|bn|rag|bn-nat-0025,qwen2.5-7b,bn,rag,bn-nat-0025,ওয়ার্ল্ড রেস্টলিং এন্টারটেইনমেন্টের সদর দপ্তর কোথায় অবস্থিত ?,"[""স্ট্যামফোর্ড, কানেকটিকাট""]",[],"স্ট্যামফোর্ড, কানেকটিকাট",1,1,1.0,main,3.7837837837837838,,1
+qwen2.5-7b|bn|rag|bn-nat-0141,qwen2.5-7b,bn,rag,bn-nat-0141,জে. কে. রাউলিং রচিত হ্যারি পটার উপন্যাসের প্রথম খন্ডের নাম কী ?,"[""হ্যারি পটার অ্যান্ড দ্য ফিলোসফার্স স্টোন""]",[],হ্যারি পটার অ্যান্ড দ্য ফিলোসফার্স স্টোন,1,1,1.0,main,3.7837837837837838,,1
+qwen2.5-7b|bn|rag|bn-nat-0413,qwen2.5-7b,bn,rag,bn-nat-0413,লুইস ফেদেরিকো লেলইর কোন বিশ্ববিদ্যালয়ের ছাত্র ছিলেন ?,"[""বুয়েন্স আয়ার্স বিশ্ববিদ্যালয়ে""]",[],বুয়েন্স আয়ার্স বিশ্ববিদ্যালয়ে,1,1,1.0,main,3.7837837837837838,,1
+qwen2.5-7b|bn|rag|bn-par-0321,qwen2.5-7b,bn,rag,bn-par-0321,বব্বিলি চলচ্চিত্র কে পরিচালনা করেছেন,"[""কে. রাঘবেন্দ্র রাও""]","[""K. Raghavendra Rao""]",শাদ আলী,0,0,0.0,main,3.7837837837837838,,0
+qwen2.5-7b|bn|rag|bn-par-0158,qwen2.5-7b,bn,rag,bn-par-0158,ভাদে ভিডু সিনেমাটির প্রযোজক কে,"[""এন. রামব্রহ্মম""]","[""N. Ramabrahmam""]",স্টিভেন স্পিলবার্গ,0,0,0.0,main,3.7837837837837838,,0
+qwen2.5-7b|bn|rag|bn-nat-0093,qwen2.5-7b,bn,rag,bn-nat-0093,পাকিস্তানের রাজধানী কোথায় ?,"[""ইসলামাবাদ""]",[],ইসলামাবাদ,1,1,1.0,main,3.7837837837837838,,1
+qwen2.5-7b|bn|rag|bn-par-0106,qwen2.5-7b,bn,rag,bn-par-0106,পি. চিদাম্বরম কবে জন্মগ্রহণ করেছিলেন,"[""১৬ সেপ্টেম্বর ১৯৪৫""]","[""16 September 1945""]",1936,0,0,0.0,main,3.7837837837837838,,0
+qwen2.5-7b|bn|rag|bn-nat-0444,qwen2.5-7b,bn,rag,bn-nat-0444,ইন্দ্রজিৎ বা মেঘনাদকে কেন্দ্র করে কোন বাঙালি কবি একটি সাহিত্যিক মহাকাব্য রচনা করেন ?,"[""মাইকেল মধুসূদন দত্ত""]",[],মাইকেল মধুসূদন দত্ত,1,1,1.0,main,3.7837837837837838,,1
+qwen2.5-7b|bn|rag|bn-nat-0375,qwen2.5-7b,bn,rag,bn-nat-0375,জীবনানন্দ দাশের লেখা মোট উপন্যাসের সংখ্যা কত ?,"[""১৪""]",[],14,1,1,1.0,main,3.7837837837837838,,1
+qwen2.5-7b|bn|rag|bn-nat-0018,qwen2.5-7b,bn,rag,bn-nat-0018,ত্রিপুরা রাজ্যের সর্বপ্রথম মুখ্যমন্ত্রী কে ছিলেন ?,"[""শচীন্দ্র লাল সিং""]",[],শচীন্দ্র লাল সিং,1,1,1.0,main,3.7837837837837838,,1
+qwen2.5-7b|bn|rag|bn-par-0407,qwen2.5-7b,bn,rag,bn-par-0407,ই ভক্ত মারখানদেয়া চলচ্চিত্রের প্রযোজক কে,"[""বি.এস রঙ্গ""]","[""B. S. Ranga""]",কেরালার আল্পেপিতে প্রতিষ্ঠিত হয়েছিলেন কঞ্চাকো,0,0,0.0,main,3.7837837837837838,,0
+qwen2.5-7b|bn|rag|bn-nat-0010,qwen2.5-7b,bn,rag,bn-nat-0010,স্যামুয়েল ল্যাঙ্গহোর্ণ ক্লিমেন্স-এর বাবার নাম কী ?,"[""হ্যানিবাল""]",[],স্যামুয়েল ল্যাঙ্গহোর্ণ,0,0,0.0,main,3.7837837837837838,,0
+qwen2.5-7b|bn|rag|bn-nat-0201,qwen2.5-7b,bn,rag,bn-nat-0201,পৃথিবীর সর্বপ্রথম নির্বাক চলচ্চিত্রটির পরিচালক কে ছিলেন ?,"[""লুমিয়ের সিনেমাটোগ্রাফ""]",[],দাদাসাহেব ঢুণ্ডিরাজ গোবিন্দ ফালকে,0,0,0.0,main,3.7837837837837838,,0
+qwen2.5-7b|bn|rag|bn-par-0453,qwen2.5-7b,bn,rag,bn-par-0453,ডক্টর চক্রবর্তী চলচ্চিত্রের পরিচালক কে ছিলেন,"[""এদুর্থী সুব্বা রাও""]","[""Adurthi Subba Rao""]",রাজ চক্রবর্তী,0,0,0.0,main,3.7837837837837838,,0
+qwen2.5-7b|bn|rag|bn-nat-0443,qwen2.5-7b,bn,rag,bn-nat-0443,ন্যাশনাল আওয়ামী পার্টি প্রথম কত সালে গঠিত হয় ?,"[""১৯৫৭""]",[],1949,0,0,0.0,main,3.7837837837837838,,0
+qwen2.5-7b|bn|rag|bn-nat-0248,qwen2.5-7b,bn,rag,bn-nat-0248,বাংলাদেশের শহীদ মুক্তিযোদ্ধা মোহাম্মদ হামিদুর রহমান কবে জন্মগ্রহণ করেন ?,"[""১৯৫৩ সালের ২ ফেব্রুয়ারি""]",[],১৯৫৩ সেপ্টেম্বর ২,0,0,0.5714,main,3.7837837837837838,,1
+qwen2.5-7b|bn|rag|bn-nat-0261,qwen2.5-7b,bn,rag,bn-nat-0261,বাংলাদেশের মুক্তিযুদ্ধ কত সালে শুরু হয় ?,"[""১৯৭১""]",[],1971,1,1,1.0,main,3.7837837837837838,,1
+qwen2.5-7b|bn|rag|bn-par-0182,qwen2.5-7b,bn,rag,bn-par-0182,কোন দেশ রিক্সার উৎপত্তিস্থল নাম পরিচিত,"[""জাপান""]","[""Japan""]",জার্মানি,0,0,0.0,main,3.7837837837837838,,1
+qwen2.5-7b|bn|rag|bn-nat-0015,qwen2.5-7b,bn,rag,bn-nat-0015,বাংলাদেশের স্বাধীনতা যুদ্ধের সময় বাংলাদেশের প্রধানমন্ত্রী কে ছিলেন ?,"[""তাজউদ্দীন আহমদ""]",[],তাজউদ্দীন আহমদ,1,1,1.0,main,3.7837837837837838,,1
+qwen2.5-7b|bn|rag|bn-nat-0020,qwen2.5-7b,bn,rag,bn-nat-0020,শ্রীশ্রীঠাকুর অনুকূলচন্দ্র কবে জন্মগ্রহণ করেন ?,"[""১৪ই সেপ্টেম্বর, ১৮৮৮""]",[],১৯১৮,0,0,0.0,main,3.7837837837837838,,0
+qwen2.5-7b|bn|rag|bn-par-0328,qwen2.5-7b,bn,rag,bn-par-0328,কোন হিন্দি সিনেমা অনুষ্কা শর্মার প্রযোজনার আত্মপ্রকাশ,"[""এন এইচ ১০""]","[""NH10""]",পরী,0,0,0.0,main,3.7837837837837838,,0
+qwen2.5-7b|bn|rag|bn-nat-0091,qwen2.5-7b,bn,rag,bn-nat-0091,বৌদ্ধধর্মের প্রধান ধর্মগ্রন্থ কোন ভাষায় রচিত ?,"[""পালি""]",[],পালি,1,1,1.0,main,3.7837837837837838,,1
+qwen2.5-7b|bn|rag|bn-nat-0214,qwen2.5-7b,bn,rag,bn-nat-0214,হিন্দু পুরাণ অনুসারে রামের মোট সন্তান সংখ্যা কত ?,"[""দুই""]",[],4,0,0,0.0,main,3.7837837837837838,,1
+qwen2.5-7b|bn|rag|bn-nat-0450,qwen2.5-7b,bn,rag,bn-nat-0450,উইলিয়াম শেকসপিয়রের স্ত্রীর নাম কি ছিল ?,"[""অ্যানি হ্যাথাওয়ে""]",[],অ্যানি হ্যাথাওয়েকে,0,0,0.5,main,3.7837837837837838,,1
+qwen2.5-7b|bn|rag|bn-nat-0255,qwen2.5-7b,bn,rag,bn-nat-0255,এক কথায় সমাস শব্দটির অর্থ কী ?,"[""সংক্ষেপ, সমর্থন, সংগ্রহ, মিলন, একাধিক পদের একপদীকরণ""]",[],সংযুক্ত শব্দ群,0,0,0.0,main,3.7837837837837838,,1
+qwen2.5-7b|bn|rag|bn-nat-0075,qwen2.5-7b,bn,rag,bn-nat-0075,মালয়েশিয়ার সরকারি ভাষা কী ?,"[""মালয়""]",[],মালয় ভাষা,1,1,0.6667,main,3.7837837837837838,,1
+qwen2.5-7b|bn|rag|bn-nat-0314,qwen2.5-7b,bn,rag,bn-nat-0314,"২০১১ সালে নির্মিত ""রা.ওয়ান"" হিন্দি চলচ্চিত্রে রা.ওয়ানের চরিত্রে কোন অভিনেতা অভিনয় করেছিলেন ?","[""শাহরুখ খান""]",[],শাহরুখ খান,1,1,1.0,main,3.7837837837837838,,1
+qwen2.5-7b|bn|rag|bn-par-0094,qwen2.5-7b,bn,rag,bn-par-0094,সিঙ্গিরেড্ডি নারায়নারেড্ডি কবে বিশ্বম্ভরা লিখেছিলেন,"[""১৯৮০""]","[""1980""]",1936,0,0,0.0,main,3.7837837837837838,,0
+qwen2.5-7b|bn|rag|bn-par-0199,qwen2.5-7b,bn,rag,bn-par-0199,পৃথিবীর মধ্যপ্রাচ্চ্যের সবচেয়ে প্রাচীন সভ্যতার নাম কী?,"[""সুমেরিয়ানস""]","[""Sumerians""]",কারাল সভ্যতা,0,0,0.0,main,3.7837837837837838,,0
+qwen2.5-7b|bn|rag|bn-par-0380,qwen2.5-7b,bn,rag,bn-par-0380,পশ্চিমবঙ্গের প্রথম মুখ্যমন্ত্রী কে ছিলেন,"[""প্রফুল্ল চন্দ্র ঘোষ""]","[""Prafulla Chandra Ghosh""]",প্রফুল্লচন্দ্র ঘোষ,0,0,0.4,main,3.7837837837837838,,1
+qwen2.5-7b|bn|rag|bn-nat-0082,qwen2.5-7b,bn,rag,bn-nat-0082,করতোয়া নদীর উৎপত্তি স্থল কোথায় ?,"[""জলপাইগুড়ি""]",[],ভারতের পশ্চিমবঙ্গের জলপাইগুড়ি জেলায়,1,1,0.4,main,3.7837837837837838,,1
+qwen2.5-7b|bn|rag|bn-par-0359,qwen2.5-7b,bn,rag,bn-par-0359,গুন্টুর জেলায় কতগুলি নির্বাচনী এলাকা রয়েছে,"[""১৭""]","[""17""]",29,0,0,0.0,main,3.7837837837837838,,0
+qwen2.5-7b|bn|rag|bn-par-0035,qwen2.5-7b,bn,rag,bn-par-0035,অসম এর সবচেয়ে বড়ো জঙ্গলের নাম কি,"[""দিহিং পাকাই""]","[""Dehing Patkai""]",জটার দেউল,0,0,0.0,main,3.7837837837837838,,0
+qwen2.5-7b|bn|rag|bn-nat-0428,qwen2.5-7b,bn,rag,bn-nat-0428,ই ইঙ্ক কর্পোরেশনের প্রতিষ্ঠাতা কে ?,"[""জোসেফ জ্যাকবসন এবং ব্যারেট কমিস্কি""]",[],ই ইঙ্ক কর্পোরেশনের প্রতিষ্ঠাতা হল জোসেফ জ্যাকবসন এবং ব্যারেট �,0,0,0.5714,main,3.7837837837837838,,0

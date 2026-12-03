@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\small
+\caption{translated pass}
+\label{tab:translated_pass}
+\begin{tabular}{llrrrrrrrrrrrrr}
+\toprule
+lang & n & acc\_all & acc\_all\_no\_mt & n\_parallel & acc\_parallel\_clean & n\_rows\_with\_mt\_gold & n\_mt\_padded & acc\_native & acc\_native\_no\_mt & acc\_native\_unpadded & acc\_cb\_parallel & n\_correct\_only\_via\_mt & acc\_strict & model \\
+\midrule
+hi & 802 & 0.123 & 0.090 & 302 & 0.195 & 500 & 5 & 0.080 & 0.026 & 0.081 & 0.036 & 27 & 0.090 & qwen2.5-7b \\
+te & 802 & 0.117 & 0.090 & 302 & 0.195 & 500 & 53 & 0.070 & 0.026 & 0.078 & 0.017 & 22 & 0.090 & qwen2.5-7b \\
+bn & 802 & 0.165 & 0.099 & 302 & 0.195 & 500 & 61 & 0.146 & 0.040 & 0.166 & 0.030 & 53 & 0.099 & qwen2.5-7b \\
+hi & 802 & 0.151 & 0.105 & 302 & 0.232 & 500 & 5 & 0.102 & 0.028 & 0.103 & 0.129 & 37 & 0.105 & llama3.1-8b \\
+te & 802 & 0.137 & 0.106 & 302 & 0.232 & 500 & 53 & 0.080 & 0.030 & 0.089 & 0.109 & 25 & 0.106 & llama3.1-8b \\
+bn & 802 & 0.176 & 0.117 & 302 & 0.232 & 500 & 61 & 0.142 & 0.048 & 0.162 & 0.099 & 47 & 0.117 & llama3.1-8b \\
+hi & 802 & 0.065 & 0.047 & 302 & 0.096 & 500 & 5 & 0.046 & 0.018 & 0.046 & 0.007 & 14 & 0.047 & qwen2.5-1.5b \\
+te & 802 & 0.072 & 0.050 & 302 & 0.096 & 500 & 53 & 0.058 & 0.022 & 0.065 & 0.000 & 18 & 0.050 & qwen2.5-1.5b \\
+bn & 802 & 0.097 & 0.057 & 302 & 0.096 & 500 & 61 & 0.098 & 0.034 & 0.112 & 0.003 & 32 & 0.057 & qwen2.5-1.5b \\
+\bottomrule
+\end{tabular}
+\end{table}

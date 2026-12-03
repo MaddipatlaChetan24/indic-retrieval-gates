@@ -1,0 +1,501 @@
+parallel_id,question_en,answers_en,gold_flag,gold_note
+par-0000,Who directed the movie Gamyam?,Radha Krishna Jagarlamudi,ok,
+par-0001,What is the coordinates of Machu Picchu or Machu Picchu city?,13.164 degrees south of the equator,ambiguous,coordinates; gold gives only latitude
+par-0002,When did second Harihara Royal die?,1404,ok,
+par-0003,What is the name of the first book written by Muhammad Ali Jinnah?,Muhammad Jinnah,wrong,"gold is the author's name, not a book title"
+par-0004,What is the highest score of Douglas Robert Jardine in an international Test match?,127,ok,
+par-0005,Who is the daughter of the king Janaka?,Sita,ok,
+par-0006,What is the capital of Haryana?,Chandigarh,ok,
+par-0007,In which year was the next Cricket World Cup held after the 2003 Cricket World Cup?,2007,ok,
+par-0008,What is the height of the Buddha statue in Bamiyan?,175 feet,ambiguous,two Bamiyan Buddhas of different heights
+par-0009,Which is the largest town in Visakhapatnam district?,Waltair,wrong,largest town is Visakhapatnam; Waltair is a locality
+par-0010,How many sections are there in the Indian Penal Code?,511,ok,
+par-0011,Who wrote Mahabharata first?,Vyāsa,ok,
+par-0012,Who is the director of the Telugu movie Akhil?,directed by V. V. Vinayak,ambiguous,gold has extra words ('directed by ...')
+par-0013,Who is the producer for Sammohanam movie?,Sivalenka Krishna Prasad,ok,
+par-0014,In which district of Tamil Nadu is the city of Coimbatore located?,Coimbatore district,ok,
+par-0015,What is the first Telugu movie with Hip Hop Aadi as it's music director?,Aadi,wrong,"gold 'Aadi' is the composer's name, not a film"
+par-0016,Who is the first women from India to receive Nobel prize?,Mother Teresa,ok,
+par-0017,What is the name of Samyati's mother?,Ashokasundari,ok,
+par-0018,What is the name of the first book of poetry written in Bengali language?,Tilottama Sambhab Kabya,ambiguous,'first book of poetry' is contestable (Charyapada etc.)
+par-0019,When has Kuriyan Joseph taken charge as the chief justice of the supreme court?,February 2010,ambiguous,"Kurian Joseph was HC Chief Justice, never CJI; question presupposition"
+par-0020,What is the Bengali term for the word transgender?,shamakami,wrong,"samakami means homosexual, not transgender"
+par-0021,Who did the first research on Bengali phonology?,Heinrich Roth,ambiguous,"obscure claim, not verified"
+par-0022,What is the birthplace of Devaki Nandan?,"Malinager Village Samastipur, Bihar",ok,
+par-0023,"How many kilometers of underground metro service is available in Kolkata, West Bengal?",27.22,ambiguous,time-sensitive figure without unit
+par-0024,Who was the Prime Minister of Pakistan in 1971?,Amin,ambiguous,1971 PM: Nurul Amin (13 days); gold surname only
+par-0025,When was the name of that district changed to YSR district?,Kadapa,wrong,asks when; gold is a place name
+par-0026,Who directed the movie Tarzan?,Chris Buck and Kevin Lima,ambiguous,many Tarzan films
+par-0027,Who was the second Sultan of Aceh Sultanate?,Sultan Salahuddin,ok,
+par-0028,In which year was the novel Padma Nadir Majhi first published?,1993,wrong,Padma Nadir Majhi was published 1936
+par-0029,Who started Salt Satyagraha?,Mohandas Karamchand Gandhi,ok,
+par-0030,How many branches does Microsoft Corporation have in India?,9,ambiguous,"time-sensitive, unverifiable"
+par-0031,What is the name of the largest ship breaking company in Bangladesh?,Chittagong Ship Breaking Yard,ambiguous,"gold is a place, not a company"
+par-0032,"As of 2017, how many government schools are there in Venkatagiri mandal?",21,ok,
+par-0033,What is the place of Kurnool district in the list of the largest districts in India in area?,10th,ok,
+par-0034,Which is the first film starring the famous Bangladeshi heroine Shabnam?,Samunda,ambiguous,"Shabnam's debut film disputed (Chanda?), not verified"
+par-0035,What is the name of the largest forest in Assam?,Dehing Patkai,ok,
+par-0036,What is the name of Janamejaya's wife?,Vapushtama,ok,
+par-0037,For which film did Satyajit Roy win the Oscar?,Lifetime Achievement,ambiguous,"honorary Oscar, not for a film"
+par-0038,Who is the current Chief Minister of the Indian state of Tamil Nadu?,Edappadi K.Palanisamy,ambiguous,time-sensitive ('current')
+par-0039,How many verses are there in Mahabharata?,"24,000",wrong,"Mahabharata has ~100,000 shlokas; 24,000 is the Ramayana"
+par-0040,Who succeeded Zahir-ud-din Muhammad Babar for the Mughal Empire throne?,Nasir-ud-Din Muḥammad,ok,
+par-0041,Which is the first movie that came under Goodavalli Ramabrahmam's director?,"""Draupadi Vasthrapharanam""",ok,
+par-0042,What is the total number of mantras mentioned in the Vedas?,four,wrong,"'four' is the number of Vedas, not mantras"
+par-0043,Where did Nyapati Subbarao Pantulu complete his primary education?,Government Arts College,wrong,a college is not primary education
+par-0044,What is the number of women in Pentapadu village in 2011?,6512,ok,
+par-0045,Which religion is closely associated with the word 'Salam'?,Arabic,wrong,asks religion; gold is a language
+par-0046,What is the name of the international airport located in Krishna district?,Vijayawada Airport,ok,
+par-0047,How many districts are there in Jharkhand?,24 districts,ok,
+par-0048,Where was the first leprosy case found in India?,Balathal,ok,
+par-0049,When was the famous film director and writer Satyajit Ray born?,2 May 1921,ok,
+par-0050,Who is the writer of the movie Bahubali?,K. V. Vijayendra Prasad,ok,
+par-0051,"What is the year of birth of Bengali writer, editor and social worker Mohammad Lutfar Rahman?",12 September 1965,ambiguous,date looks wrong for the known writer (b. 1889); not verified
+par-0052,What was the official language of the Khilji dynasty?,Khalaj,wrong,official/court language was Persian
+par-0053,Who is the first captain of Indian national cricket team?,Ajit Wadekar,wrong,first Test captain was C. K. Nayudu; Wadekar was first ODI captain
+par-0054,Who was the third caliph of Islam?,Uthman ibn Affan,ok,
+par-0055,What is the name of the current president of Burkina Faso?,Roch Marc Christian Kaboré,ambiguous,time-sensitive ('current'); Kaboré ousted 2022
+par-0056,What is the duration of the movie Temper?,147 minutes,ok,
+par-0057,In what year did Satyajit Ray receive the Padma Bhushan award?,1965,ok,
+par-0058,Where do the Lord Brahma live?,Brahmaloka,ok,
+par-0059,Where is the Nizamabad district office located?,north-western region in the Indian state of Telangana,ambiguous,"gold is a region description, not an office location"
+par-0060,How many hadiths are there in Islam?,six,wrong,"'six' is the number of canonical hadith books, not hadiths"
+par-0061,What is the area of Badami town?,10.3 square kilometers,ok,
+par-0062,What is the third movie that Allu Shirish acted?,Srirasthu Subhamastu,ok,
+par-0063,Where is the headquarters of the Indian Space Research Organization?,Bengaluru,ok,
+par-0064,At what age did the Prophet Muhammad die?,62 or 63,ok,
+par-0065,"Who was the first to establish a military-run ""cadet college""?",John Le Marchant,ok,
+par-0066,Who directed the movie Suvarnasundari?,Vedantam Raghavaiah,ok,
+par-0067,Who is the current headmaster of Moulvibazar Government High School?,Khalilur Rahman,ambiguous,time-sensitive ('current')
+par-0068,Who is the pioneer of Jainism?,Mahāvīra,ambiguous,founder: Rishabhanatha vs Mahavira
+par-0069,Who was the Chief Minister of Uttar Pradesh during the Moradabad riots in 1980?,V. P. Singh,ok,
+par-0070,What is the name of the first television series of Indian film and television actor Om?,Chor Chor Chhup ja,ok,
+par-0071,Where is the headquarters of the Indian Air Force?,New Delhi,ok,
+par-0072,In which village was Srikakulam Road railway station built?,Amadalavalasa,ok,
+par-0073,Who is the author of the state song of Andhra Pradesh?,Shankarambadi Sundarachari,ok,
+par-0074,When was the movie Adhipati released?,2001,ok,
+par-0075,what is the term of office of the chief election commissioner?,5 years,wrong,CEC term is 6 years or until age 65
+par-0076,How many revenue mandals are there in West Godavari district?,5,ambiguous,"count likely of revenue divisions, not mandals"
+par-0077,How many districts are there in Khulna division?,ten,ok,
+par-0078,Which is the world's first full-length Hindi film ?,Raja Harishchandra,ok,
+par-0079,Where is the supreme court of India located?,New Delhi,ok,
+par-0080,How many main entrances does the Red Fort have?,two,ok,
+par-0081,"Who is the wife of Indra, the king of Hindu gods?",Indrani,ok,
+par-0082,Where was the original habitat of the Mongols?,East-Central Asian,ok,
+par-0083,Which district exists is in the west of West Godavari district?,Krishna,ok,
+par-0084,In what year was the first novel written by Rokeya Sakhawat Hossain published?,Matichur,wrong,asks year; gold is a book title
+par-0085,What is the area of Palamaneru town?,"683 meters (2,244 ft)",wrong,asks area; gold is an elevation
+par-0086,Where is the capital of Delhi Sultanate?,Delhi,ok,
+par-0087,In what year was the first successful heart transplant operation performed in India?,1994,ok,
+par-0088,In which city was Netaji Subhas Chandra Bose born?,"Cuttack, Orissa Division, Bengal Province",ok,
+par-0089,What is the name of the airport in Coimbatore?,Coimbatore International Airport,ok,
+par-0090,When is Telangana language day celebrated?,9 September,ok,
+par-0091,What is the birthplace of Sri Potti Sriramulu?,Padamatapalli,ok,
+par-0092,When did Raghuji Bhonsle first become a Maratha leader?,1739,ok,
+par-0093,Which is the first act introduced by the Government of India?,Government of India Act 1858,ambiguous,'first act' ill-defined
+par-0094,When has Singireddy Narayanareddy written Viswambhara?,1980,ok,
+par-0095,What is the current (2019) population of North 24 Parganas district of West Bengal?,"10,082,852",ambiguous,2011 census figure given as 2019 'current'
+par-0096,Which is the famous Ayyappa temple in the state Kerala?,The Sabarimala temple,ok,
+par-0097,"In the history of Sylhet, what period is meant by Muslim rule?",Islamic influence in Sylhet,wrong,"gold is a section heading, not an answer"
+par-0098,Yahya Khan was elected as the President of Pakistan serving which term?,third,ok,
+par-0099,Who is Krishnavamsi's wife?,Ramya Krishnan,ok,
+par-0100,What is the name of the current transport minister of Bangladesh?,Obaidul Quade,ambiguous,time-sensitive ('current')
+par-0101,What is a scholar of Hadith called?,muhaddith,ok,
+par-0102,On which date was the Bengali film Baishe Shrabon directed by Srijit Mukherjee released?,27 August 2011,ok,
+par-0103,When did the non-cooperation movement start?,1920,ok,
+par-0104,Who is the lead actress in Yevade Subramanyam?,Malavika Nair,ok,
+par-0105,What was the total number of Christians in India till 2018?,approximately 28 million,ambiguous,"estimate, time-sensitive"
+par-0106,When was P. Chidambaram born?,16 September 1945,ok,
+par-0107,What is the local language of Tibet?,Standard Tibetan,ok,
+par-0108,Who was the first king of the Chakma people in the Chittagong Hill Tracts of Bangladesh?,Bijoy Giri,ok,
+par-0109,"Which religion did Vishnuvardhana, the emperor of the Hoysala Empire followed?",Jainism,ambiguous,Vishnuvardhana converted from Jainism to Vaishnavism
+par-0110,What is the name of the most popular book of the Maya people?,Popol Vuh,ok,
+par-0111,Who was the finance minister of Bangladesh in 2011?,Abul Maal Abdul Muhith,ok,
+par-0112,How many years did Mir Zafar Ali Khan live?,1873– 27 November 1956,wrong,asks lifespan; dates belong to someone else (Mir Jafar 1691-1765)
+par-0113,What is the name of the first book written by Bangladeshi feminist writer Taslima Nasrin?,"Meyebela, My Bengali Girlhood",wrong,"Taslima Nasrin's first book was poetry (Shikore Bipul Khudha, 1986)"
+par-0114,Who is the lead actor in Maharshi movie?,Mahesh Babu,ok,
+par-0115,Abdur Rahman Khan was an heir of which dynasty?,Afghanistan,wrong,asks dynasty; gold is a country (Barakzai)
+par-0116,Which is the national bird of Trinidad And Tobago?,scarlet ibis and the cocrico,ambiguous,two national birds
+par-0117,Which is the first mobile tower built in Sangam mandal?,Madurai telecom,wrong,gold does not answer the question
+par-0118,When has Vilayanar Subramanian Ramachandran received the Padmabhushan award?,2007,ok,
+par-0119,Which is the longest river in India?,Ganga,ok,
+par-0120,Ghatotkacha belongs to which country?,India,ambiguous,mythological figure; 'country' ill-posed
+par-0121,Who is the Chief Secretary of Indian Air Force?,Marshal Birender Singh Dhanoa,ambiguous,"wrong title (Chief of Air Staff), time-sensitive"
+par-0122,In which state of India do you see the establishment year ?,"Maharashtra, northern Karnataka, Andhra Pradesh, Odisha, Gujarat, Telangana and Rajasthan",wrong,question is malformed and gold is a list of states
+par-0123,How many countries share border with India?,six,ambiguous,6 or 7 depending on Afghanistan
+par-0124,What is the total number of consonants in Bengali script?,29,ambiguous,consonant count varies by convention
+par-0125,"When was the Quran, the religious book of Muslims?",22 December 609 CE,ambiguous,malformed question; date of first revelation
+par-0126,What is the national animal of India?,bird,wrong,gold 'bird'; national animal is the tiger
+par-0127,What is the name of the largest city in Uttar Pradesh in terms of size?,Kanpur,ambiguous,largest by area vs population (Lucknow/Kanpur)
+par-0128,What is the highest place in Andhra Pradesh?,Arama Konda,ok,
+par-0129,Which is the highest mountain in Ladakh?,Stok Kangr,wrong,gold truncated ('Stok Kangr'); Saser Kangri is higher
+par-0130,"Considering the number of users in 2018, what is the position of the Bengali language?",seventh,ambiguous,ranking varies by source/year
+par-0131,How many Hindi films has Alia Bhatt acted in with Shah Rukh Khan?,Alia Bhatt,wrong,asks a count; gold is a name
+par-0132,What are the total current population in West bengal ?,"91,347,736",ambiguous,time-sensitive ('current')
+par-0133,Who established Mughal empire?,Babur,ok,
+par-0134,Who are the parents Mohandas Karamchand Gandhi?,Karamchand and Putlibai,ok,
+par-0135,When was Lord Wellesley appointed as Governor-General of India?,1798,ok,
+par-0136,When was Bharata Ratna announced for Rajendra Prasad?,1962,ok,
+par-0137,What is the current population of the Lhasa region of Tibet?,"521,500",ambiguous,time-sensitive ('current')
+par-0138,Which is the biggest river in Sri Potti Sriramulu Nellore district?,River Pennar,ok,
+par-0139,Who is the collector for Sangareddy district in 2017?,M.Hanumantha Rao,ok,
+par-0140,Which country won the Indo-Pakistani naval war in 1971?,India,ok,
+par-0141,Who is the founder of Ghuri Empire?,Mu'izz ad-Din Muhammad,ambiguous,dynasty founder vs empire builder
+par-0142,Where was the capital of the Mughal Empire during the reign of Akbar?,Lahore,ambiguous,"capital moved (Agra, Fatehpur Sikri, Lahore)"
+par-0143,How many acres of forest land is available in Andhra Pradesh?,"22,862 km2",ambiguous,asks acres; gold in km2
+par-0144,Who was the first Vice Chancellor of Rajshahi University of Engineering and Technology?,Itrat Hossain Zuberi,wrong,"Zuberi was first VC of Rajshahi University, not RUET"
+par-0145,When was the movie Swagatham released?,2008,ok,
+par-0146,When was the Australian (women's) national cricket team first formed?,1934,ok,
+par-0147,Who was the first President of East Pakistan?,Iskandar Mirza,ambiguous,"East Pakistan had governors, not presidents"
+par-0148,When was the movie Arya released?,7 May 2004,ok,
+par-0149,In what year did Abdullah bin Al-Hussein become the Sharif of Mecca?,1908,ok,
+par-0150,Which is the oldest temple in the state of Gujarat?,Dwarkadhish,ambiguous,'oldest temple' contestable
+par-0151,In which year did Indian physicist Devendra Mohan Bose die?,1975,ok,
+par-0152,What is the first movie released in Telugu?,Bhishma Pratigna,ambiguous,first silent film vs first talkie (Bhakta Prahlada)
+par-0153,Who is the director of the second movie of Mahesh Babu in Telugu?,Kodi Ramakrishna,ambiguous,child-artist films vs lead roles
+par-0154,What was the name of Srikakulam during the British rule?,Chicacole,ok,
+par-0155,How many districts are in the neighborhood of Amritsar district?,22,wrong,implausible count of neighbouring districts
+par-0156,Who established the Kakatiya dynasty?,Durjaya,ambiguous,Kakatiya founder disputed
+par-0157,How many mandals are there in Krishna district?,50,ok,
+par-0158,Who is the producer for Vade Veedu movie?,N. Ramabrahmam,ok,
+par-0159,How many years did Abdur Rahman Khan live?,1880 to 1901,wrong,asks lifespan; gold is his reign (1880-1901)
+par-0160,"According to the 2011 census, what is the population of India?",1.21 billion,ok,
+par-0161,Who is the first female textile designer in India?,Ritu Kumar,ambiguous,'first' claim contestable
+par-0162,Which city is called the gateway to India?,Mumbai,ok,
+par-0163,Which district of West Bengal is famous for its Baul songs?,Baul,wrong,gold 'Baul' is not a district (Birbhum)
+par-0164,When did Dr. Sarvepalli Radhakrishnan die?,17 April 1975,ok,
+par-0165,How many Afghan soldiers died in the Third Anglo-Afghan War?,"1,000",ok,
+par-0166,Who is the producer for Lakshmi movie?,A. L. Vijay,wrong,"A. L. Vijay is a director, not the producer"
+par-0167,Which mandal exists in the west of Koyyuru mandal?,Visakhapatnam,ambiguous,"gold is a district, not a mandal"
+par-0168,Which is the largest Hindu temple in Vijayawada?,Kanaka Durga Temple,ok,
+par-0169,What is the main language of the state of Chhattisgarh?,Chhattisgarhi,ambiguous,official language is Hindi; Chhattisgarhi widely spoken
+par-0170,What is the birthplace of Nannaya?,Telugu,wrong,asks birthplace; gold is a language
+par-0171,The Islamic era is divided into how many parts?,three,ambiguous,periodisation varies
+par-0172,When was Sun Group Organisation started?,1992,ok,
+par-0173,Which government introduced Arogrya Sri scheme?,Andhra Pradesh,ok,
+par-0174,What is the name of the highest mountain in the Himalayas?,Everest,ok,
+par-0175,When was the Ontimitta Kodanda Rama temple built?,16th century,ok,
+par-0176,At what age did Nutan Samarth Bahl start acting in films?,14,ok,
+par-0177,Who was the producer of the Bangladeshi film 'Beder meye Jotsna'?,Tojammel haque bokul,ok,
+par-0178,When was Paritala Ravi born?,30 August 1958,ok,
+par-0179,Who is the current captain of Bangladesh International Cricket Team?,Habibul Bashar,ambiguous,time-sensitive ('current'); gold outdated
+par-0180,In which year did India come under the rule of East India Company?,1757,ambiguous,1757 (Plassey) vs other dates
+par-0181,Which country produced highest amount of sugar in 2018?,Brazil,ambiguous,Brazil vs India in 2018 depends on source
+par-0182,Which country is known as the place of origin of rickshaws?,Japan,ok,
+par-0183,Who is the CEO of ICICI in 2019?,Sandeep Bakhshi,ok,
+par-0184,Tulluru mandal comes under which state?,Andhra Pradesh,ok,
+par-0185,What is the another name of the Lord Parameswar?,god Shiva,ok,
+par-0186,Which is the highly populated district in Telangana state in 2001?,Warangal,wrong,Telangana did not exist in 2001; Hyderabad is the most populous district
+par-0187,When was the first telecommunication network launched in India?,VSNL,wrong,asks when; gold is an organisation
+par-0188,How many Muslims can pray together in Al-Haram Mosque?,2.5 million,ambiguous,capacity estimates vary
+par-0189,Which region of India receives maximum rainfall throughout the year?,monsoon,wrong,asks region; gold is a season
+par-0190,Who discovered the archaeological site of Mahasthangarh?,Francis Buchanan Hamilton,ok,
+par-0191,What is the size of Dhubri district in India?,"2,838 km2",ok,
+par-0192,Who is the producer for Rangasthalam movie?,"Y. Naveen, Y. Ravi Shankar and C. V. Mohan",ok,
+par-0193,When has C. Vidyasagar Rao joined BJP?,1985,ok,
+par-0194,Who was the first headmaster of Motijheel Government Boys High School?,Mr. Rashid Uddin Zahid,ok,
+par-0195,Who was the ruler of Afghanistan just before Sher Ali Khan?,Dost Mohammed Khan,ok,
+par-0196,What is the official name of Pakistani currency?,rupee,ok,
+par-0197,Which company produced the movie Rakshana?,Annapurna Studios,ok,
+par-0198,Which is the largest district in the state of Tamil Nadu?,Erode District,ambiguous,district boundaries changed
+par-0199,What is the name of the oldest civilization in the Middle East world?,Sumerians,ok,
+par-0200,What is the death year of modern Bengali poet Jibanananda Das?,1954,ok,
+par-0201,How many people translated the Andhra Maha Bharatam?,three,ok,
+par-0202,Ajmal Khan was associated with which political party?,Pakistan Muslim League (N),ambiguous,several people named Ajmal Khan
+par-0203,Who directed the movie Aditya 369?,Singeetam Srinivasa Rao,ok,
+par-0204,Who is the director for Major Chandrakanth movie?,K. Raghavendra Rao,ok,
+par-0205,When was the anti-British independence movement Pritilata Waddedar born?,5 May 1911,ok,
+par-0206,What is the name of Mumbai railway state?,Maharashtra,ambiguous,malformed question
+par-0207,Who was the first president of the Communist Party of India?,Elamkulam Manakkal Sankaran Namboodiripad,wrong,EMS Namboodiripad was not the first CPI president
+par-0208,Where is the Hindi film industry located?,Mumbai,ok,
+par-0209,"According to Hindu mythology, what is the name of Krishna's father?",Vasudeva,ok,
+par-0210,Who is the first professional wrestler in India?,Kavita Dalal,ambiguous,'first professional wrestler' contestable
+par-0211,What is the capital of Burma?,Naypyidaw,ok,
+par-0212,Who is the lead actor in Swagatham movie?,"Jayaram, Urvasi, Ashokan and Parvathy",ambiguous,gold is one string listing 4 actors
+par-0213,Which mandal exists in the east of Gangavaram mandal?,Ganaga-varam,wrong,gold is the same mandal as in the question
+par-0214,What is the year of birth of Abu Hamid Muhammad Ibn Muhammad Al-Ghazzali?,1111,wrong,al-Ghazali was born c. 1058; 1111 is his death year
+par-0215,What is the main festival for the Hindus?,Diwali,ambiguous,'main festival' subjective
+par-0216,When was the Kushan Empire formed?,1st century,ok,
+par-0217,Which company published the first comic magazine in India?,Indrajal Comics,wrong,"Indrajal Comics is the magazine, not the publisher (Times of India group)"
+par-0218,What is the name of the first film directed by eminent film director and writer Satyajit Ray?,Pather Panchali,ok,
+par-0219,Who is the first female writer in Bangladesh?,Begum Rokeya,ambiguous,'first female writer' contestable
+par-0220,When was the book 'Bengali Musolmaner Mon' first published?,1981,ok,
+par-0221,Where is the head office of the Reliance Industries located?,Mumbai,ok,
+par-0222,When was the manuscripts of Charyapada discovered?,1907,ok,
+par-0223,Who was the Prime Minister of Pakistan in 2001?,Pervez Musharraf,ambiguous,no PM in 2001; Musharraf was Chief Executive/President
+par-0224,What is the name of the second emperor of the Gupta Empire?,Chandragupta II,wrong,Chandragupta II was not the second Gupta emperor
+par-0225,Where was E.V.V. Satyanarayana born?,"Dommeru Village, West Godavari District, Andhra Pradesh, India",ok,
+par-0226,Who is the music director for the movie E?,Srikanth Deva,ok,
+par-0227,How many colleges are there in Barisal University of Bangladesh?,six,ambiguous,time-sensitive
+par-0228,What is the name of the first basic literary epic written in Bengali language?,Radha and Krishna,ambiguous,Srikrishna Kirtan expected; gold is characters
+par-0229,How many upazilas are there in Naogaon district?,11,ok,
+par-0230,What is the name of the current (2019) President of Bangladesh?,Mohammad Abdul Hamid,ok,
+par-0231,In which region do Godavari river joins Bay of Bengal?,East Godavari,ok,
+par-0232,How many avatars does Lord Maha Vishnu has?,ten,ok,
+par-0233,Who was the first vice chancellor in Andhra University?,Sir C.R. Reddy,ok,
+par-0234,What is the capital of Gujarat?,Gandhinagar,ok,
+par-0235,What is the total area of ​​Thana district in Maharashtra?,"4,214 km²",ok,
+par-0236,How long did the 1971 war of independence of Bangladesh last?,13 days,wrong,the 1971 war lasted ~9 months; 13 days is the Indo-Pak phase
+par-0237,What is the budget of the movie Magadheera?,350 million,ok,
+par-0238,What is the name of the first novel written by Sarat Chandra Chatterjee?,Palli Samaj,wrong,Sarat Chandra's first novel was not Palli Samaj (1916)
+par-0239,What is the daily energy generation capacity of Nagarjuna Sagar dam?,815.6 MW,ambiguous,asks daily generation; gold is installed capacity
+par-0240,Where was Netaji Subhash Chandra Bose born?,Cuttack,ok,
+par-0241,Nur Muhammad Taraki was associated with which political party in Afghanistan?,People's Democratic Party of Afghanistan,ok,
+par-0242,Who's the chief minister of Bihar in 2002?,Rabri Devi,ok,
+par-0243,In which year was the Pornography Control Act first enacted in Bangladesh?,2012,ok,
+par-0244,Which is the most ancient tree in India?,Great Banyan,ambiguous,'most ancient tree' contestable
+par-0245,Which country ranks third in the world in agricultural production?,India,ambiguous,ranking varies
+par-0246,What does the white color in Indian flag represent?,peace and truth,ok,
+par-0247,Who was the first caliph of Islam?,Abu Bakr,ok,
+par-0248,Who is the producer for Life of Pie movie?,Gil Netter,ok,
+par-0249,How many 'Rasas' are mentioned in Indian rhetoric?,nine,ok,
+par-0250,Who is the lead actor in Nayakudu movie?,"Akkineni Nageshwara Rao, Jayalalitha",ambiguous,several films named Nayakudu; gold includes actress
+par-0251,What is the lifetime of a coconut tree?,70 years,ambiguous,lifespan estimates vary
+par-0252,Banyan tree belongs to which family of plants?,Ficus benghalensis,wrong,asks family; gold is a species (family Moraceae)
+par-0253,How many districts are there in the Indian state of Andhra Pradesh?,13,ambiguous,time-sensitive (13 then 26 districts)
+par-0254,What is the local language of Kashmir?,Kashmiri,ok,
+par-0255,When did Indian film and television actor Om get married?,12 October 2018,ok,
+par-0256,Alicia Amanda Vikander started her acting career through which television series?,Andra Avenyn,ok,
+par-0257,Who is the director of the Telugu movie Godavari?,Sekhar Kammula,ok,
+par-0258,Where is the national tobacco board located in Andhra Pradesh?,Guntur,ok,
+par-0259,When was the Bengali physicist Chanchal Kumar Majumdar born?,11 August 1938,ok,
+par-0260,Which country ranks first in the world in agricultural production?,India,wrong,"China, not India, ranks first in agricultural output"
+par-0261,"When did Sister Nivedita, an Anglo-Irish descent, become a disciple of Vivekananda?",1898,ok,
+par-0262,What is the name of the second film starring Suyash 'Chunky' Pandey?,Paap Ki Duniya,ok,
+par-0263,Where is the headquarters of Dhaka University?,Dhaka,ok,
+par-0264,Who is the first Indian to go to space travel?,Rakesh Sharma,ok,
+par-0265,When was Tata Motors established?,1945,ok,
+par-0266,Which country has cricket as their national sport?,England,ambiguous,England has no official national sport
+par-0267,In what year was the first 4G internet service launched in Kolkata?,2012,ok,
+par-0268,Which is the oldest of Indian language?,Vedic Sanskrit,ambiguous,'oldest language' contestable (Tamil/Sanskrit)
+par-0269,Where did the politician Nara Chandrababu Naidu born in Chittoor district?,Naravaripalle,ok,
+par-0270,Which is the bridge built by Sir Arthur Cotton on the river Godavari?,Godavari anicut,ok,
+par-0271,When was the movie Nagaram released?,19 November 2010,ok,
+par-0272,When was the movie Santosham released?,1998,ambiguous,several films named Santosham
+par-0273,When did the construction of Pabna-Ishwardi railway start?,1910,ok,
+par-0274,When did Prayut Chan-o-Cha take over as the Prime Minister of Thailand?,August 2014,ok,
+par-0275,Who is the music director of the movie Sankranti?,S. A. Rajkumar,ok,
+par-0276,What is the height of the Dwarakadeesh Hindu temple?,51.8 m,ok,
+par-0277,How many children does Ghattamaneni Krishna have?,five,ok,
+par-0278,What is the capital of Manipur?,city of Imphal,ok,
+par-0279,When was the Durant Express train first launched?,2009–10,ok,
+par-0280,When was the Sia Empire founded?,2205,ambiguous,Xia dynasty date; gold lacks BC
+par-0281,When was R.K. Lakshman born?,1921,ok,
+par-0282,When was Justice Syed Mahmud born?,31 December 1954,ambiguous,Justice Syed Mahmud was born 1850; likely another person
+par-0283,"Who was the producer of the Hindi film ""Ra.One"" made in 2011?","Bobby Chawla, but Gauri Khan later stepped in",ambiguous,"gold is a clause, not a name"
+par-0284,Who directed the movie Aadi?,V. V. Vinayak,ok,
+par-0285,Famous Bengali musician Manna Dey first composed music for which Hindi film?,Tamanna,ok,
+par-0286,How many teams participated in the Indian Premier League in 2015?,eight,ok,
+par-0287,What is Aam Aadmi Party leader Anna Hazare's father's name?,Baburao Hazare,ambiguous,Anna Hazare is not an AAP leader (presupposition)
+par-0288,Who's the chief minister of Kerala in 1999?,E. K. Nayanar,ok,
+par-0289,How many books are there in Chittagong University Library at present?,over 300 thousand,ambiguous,time-sensitive
+par-0290,How many districts are there across Andhra Pradesh in 2017?,It has a total of 13 districts,ok,
+par-0291,What is the number of Narendra Modi in the sequence of Indian prime ministers?,14,ambiguous,14th or 15th depending on acting PMs
+par-0292,Who invented the number?,Egyptians,ambiguous,ill-posed question
+par-0293,What is the national animal of Bangladesh?,Bengal tiger,ok,
+par-0294,How many chapters are there in Ramayana?,500,ok,
+par-0295,When was the famous freedom fighter Abdur Razzak born?,1 August 1942,ok,
+par-0296,In what year did Anupam Sen become the Vice Chancellor of Premier University?,2006,ok,
+par-0297,What is the place of Andhra Pradesh in the sequence of the largest states in India?,eighth,ok,
+par-0298,How many people in Sylhet city now speak Sylhet language?,vast majority,ambiguous,vague gold ('vast majority')
+par-0299,What is the first Telugu movie that Trisha acted?,"""Jodi""",wrong,Jodi is a Tamil film; Trisha's first Telugu film was Varsham
+par-0300,When was the seventh Prime Minister of the Republic of India Rajiv Gandhi born?,20 August 1944,ok,
+par-0301,How many acres of forest land is there in Visakhapatnam district?,70.70 square kilometers,ambiguous,asks acres; gold in km2
+par-0302,Who was the governor of Jammu and Kashmir in 2017?,Vohra,ok,
+par-0303,Who directed the movie Raajneethi?,Prakash Jha,ok,
+par-0304,Who directed the movie Amar?,Mehboob Khan,ambiguous,several films named Amar
+par-0305,When did astrology originate?,3rd millennium BC,ambiguous,ill-posed
+par-0306,In which year was the Hindu College established?,20 January 1817,ok,
+par-0307,How many mandals from Visakhapatnam district were joined to Srikakulam district?,38,ambiguous,count unverified
+par-0308,What is the name of the second king of Barakzai dynasty of Afghanistan?,Mohammed Nadir Shah,wrong,"Nadir Shah was Musahiban, not the 2nd Barakzai ruler"
+par-0309,How many Bangladeshi soldiers died in the war of independence of Bangladesh in 1971?,"3,000,000",wrong,"3,000,000 is the claimed total death toll, not soldiers"
+par-0310,Who is the lead actor in Criminal movie?,Akkineni Nagarjuna,ok,
+par-0311,Where in India is the largest ashram built by Satya Sai Baba located?,Anantapur district,ok,
+par-0312,Goa International Airport is located in which area?,Dabolim,ok,
+par-0313,How many types of marriages are mentioned in Hinduism?,eight,ok,
+par-0314,How many districts are there in the Indian state of Maharashtra?,36,ok,
+par-0315,In which year did Chanchal Kumar Majumdar establish the Satyendranath Bose National Centre for Basic Sciences?,1986,ok,
+par-0316,"Who is the current Chief Minister of Manipur, India?",Nongthombam Biren Singh,ambiguous,time-sensitive ('current')
+par-0317,Who is the music director for the movie Vaadu Veedu?,Satyam,ok,
+par-0318,Which is the largest country among the countries of Asia continent?,China,ambiguous,Russia vs China (Asian part)
+par-0319,When was the movie Bangaru Patakam released?,1976,ok,
+par-0320,When was Indian Bank established?,1907,ok,
+par-0321,Who directed the movie Bobbili?,K. Raghavendra Rao,ok,
+par-0322,When was the port of Calcutta built?,1870,ok,
+par-0323,Where is Amritsar district located?,Majha region of the state of Punjab in North India,ok,
+par-0324,Which Indian player has got the first medal in Olympics in Badminton?,Saina Nehwal,ok,
+par-0325,How many types of Indian philosophy are there?,six,ok,
+par-0326,Who is the father of Homi Jahangeer Baba?,Jehangir Hormusji Bhabha,ok,
+par-0327,What is the name of the first film directed by Churni Ganguly?,Waarish,ok,
+par-0328,Which Hindi film was Anushka Sharma's debut production?,NH10,ok,
+par-0329,Who is the current Transport Minister of Karnataka?,Ramalinga Reddy,ambiguous,time-sensitive ('current')
+par-0330,When approximately was the Rig Veda was written?,between c. 1500–1200 BC,ok,
+par-0331,What is number of villages in Chintapalli mandal?,35,ok,
+par-0332,Which is the first cookbook written in Bangla language?,Amish O Niramish Ahar,ambiguous,'first cookbook' contestable
+par-0333,Which is the capital of the Khyber-Pakhtunkhwa state of Pakistan?,Pushkalavati,wrong,capital of Khyber-Pakhtunkhwa is Peshawar
+par-0334,From which college did Subhash Mukherjee graduate?,Scottish Church College,ok,
+par-0335,Which is the capital of Andhra Pradesh?,Hyderabad,ambiguous,time-sensitive (Hyderabad/Amaravati)
+par-0336,"How many Hindus live in Dhaka, the capital of Bangladesh?",17million,wrong,17 million Hindus in Dhaka is implausible
+par-0337,Who is the lead actor in Brahmana movie?,"Krishnam Raju, Sharada and Jayasudha",ambiguous,gold lists several actors
+par-0338,What is the name of the first novel written by Satinath Bhaduri?,Jagari,ok,
+par-0339,Where is the origin of Sanskrit?,Vedic Sanskrit,wrong,asks origin place; gold is a language stage
+par-0340,Who was the director of the first film starring Indian actor Imran Khan?,Abbas Tyrewala,ok,
+par-0341,In which year the first film festival of independent Bangladesh was organized?,1995,ambiguous,'first film festival' contestable
+par-0342,What is the name of the first novel written by Kazi Nazrul Islam?,Bandhan-hara,ok,
+par-0343,Who is the last ruler from the Nanda dynasty?,Dhana Nanda,ok,
+par-0344,What is the name of the music director of the Tamil film '24'?,A. R. Rahman,ok,
+par-0345,"According to the census of 2011, what is the population of Jangareddygudem mandal?","109,814",ok,
+par-0346,Who was the first time champion of ICC Champions Trophy?,South Africa,ok,
+par-0347,Which is the most famous Hindu temple in Bhadradri Kottagudem district?,Sri Sita Ramachandraswamy,ok,
+par-0348,What was the first Hindi film of the actor Madhavan?,Is Raat Ki Subah Nahin,ambiguous,cameo (1996) vs first lead role (2001)
+par-0349,What is the name of the mother of the second Abbasid Caliph Abu Jafar Abdullah bin Muhammad Al Mansur?,Sallama,ok,
+par-0350,Which country produces the highest amount of gold?,China,ok,
+par-0351,"How old Mr, Ramakrishna alived ?",18 February 1836 – 16 August 1886,ambiguous,asks age; gold is birth-death dates
+par-0352,How many districts are there in the neighborhood of Visakhapatnam district?,four,ambiguous,count unverified
+par-0353,What was the name of the first film starring Indian actress Alia Bhatt?,Student of the Year,ambiguous,child role in 1999 vs first lead role
+par-0354,Which side won the battle of Uhud?,The Meccans,ok,
+par-0355,What is the highly cultivated crop in Guntur district?,paddy,ambiguous,crop ranking varies
+par-0356,What is the official language of Jammu and Kashmir state?,Urdu,ambiguous,time-sensitive (official languages changed 2020)
+par-0357,Who was the captain of the International Women's Cricket Match in India?,Shantha Rangaswamy,ok,
+par-0358,When was Sister Nivedita Girls School established?,November 1898,ok,
+par-0359,How many constituencies are there in Guntur district?,17,ok,
+par-0360,What is the another name for Visakhapatnam?,Vizag () and Waltair,ambiguous,gold contains junk '()'
+par-0361,When was the Lahore Fort built?,1566,ok,
+par-0362,Which is the largest city in UAE?,Dubai,ok,
+par-0363,What is the name of Laila bint Al-Minhal's father?,Al Minhal,ok,
+par-0364,What is the rank of Indian football team in 2018?,14th,ambiguous,FIFA rank was ~97; 14th unclear
+par-0365,"According to the 2011 census, what is the population of Uttarakhand state?","10,086,292",ok,
+par-0366,Which is most populous state in India?,Uttar Pradesh,ok,
+par-0367,Who's the chief minister of Uttar Pradesh in 2015?,Akhilesh Yadav,ok,
+par-0368,What is the name of the father of Amir Nasrullah Khan of Afghanistan?,Abdur Rahman Khan,ok,
+par-0369,In which city was the final match of Cricket World Cup 2015 held?,Melbourne,ok,
+par-0370,Syed Nurul Hasan was associated with which political party?,Rajya Sabha,wrong,asks party; gold is a legislative house
+par-0371,What is the area of Trisur town?,101.42 km2,ok,
+par-0372,Where did Test cricket start?,Melbourne,ok,
+par-0373,Where is the original manuscript of the Quran preserved?,Bibliothèque nationale de France,ambiguous,no single original manuscript
+par-0374,When was Jahangirnagar University established?,12 January 1970,ok,
+par-0375,Who is called the father of Hindu nationalism?,Vinayak Damodar Savarkar,ambiguous,contestable title
+par-0376,Sher-e-Bangla Abul Kashem Fazlul Huq became the Governor of East Pakistan in which year?,1956,ok,
+par-0377,What is the name of the largest country in South Asia?,India,ok,
+par-0378,Which is the biggest church in Bangalore?,Infant Jesus Church,ambiguous,contestable
+par-0379,Where was Muhammad Zahir Shah born in Afghanistan?,Kabul,ok,
+par-0380,Who was the first Chief Minister of West Bengal?,Prafulla Chandra Ghosh,ok,
+par-0381,Who is the first Indian filmmaker?,Dadasaheb Phalke,ok,
+par-0382,What is the current population of Himachal Pradesh?,"6,856,509",ambiguous,time-sensitive ('current')
+par-0383,At what age did Muhammad marry Aisha?,53,ambiguous,age estimates vary
+par-0384,Which is the largest city in Sri Lanka in terms of size?,City of Colombo,ok,
+par-0385,When was Radhika Kumaraswamy born?,11 November 1986,ok,
+par-0386,From which era did the practice of Indian classical music begin?,13th-14th centuries CE,ambiguous,ill-posed; gold contestable
+par-0387,What is the number of villages exist in Undrajavaram mandal?,15,ok,
+par-0388,Who was the Prime Minister of Sri Lanka during the Sri Lankan Civil War?,Prime Minister S. W. R. D. Bandaranaike,wrong,"Bandaranaike died in 1959, before the civil war (1983-2009)"
+par-0389,What is the name of the father of Bangladeshi politician Muhammad Kamaruzzaman?,Moulavi Insan Ali Sarker,ok,
+par-0390,How many government medical colleges are there in India?,460,ambiguous,time-sensitive
+par-0391,Who is the finance minister of India in 2015?,Arun Jaitley,ok,
+par-0392,What is the total number of verses in Bhagavata Purana?,"between 16,000 and 18,000",ambiguous,"traditionally 18,000"
+par-0393,Which city in the Andaman Islands has an airport?,Port Blair,ok,
+par-0394,Who is the prime minister of India in 1989?,Rajiv Ratna Gandhi,ambiguous,Rajiv Gandhi then V. P. Singh (Dec 1989)
+par-0395,Which was the first play as an actor of Bangladeshi model and drama actress Tamalika Karmakar?,Pathor,ok,
+par-0396,What is the name of the first film directed by Rahul Dholakia?,Kehtaa Hai Dil Baar Baar,ok,
+par-0397,Who is the director of the Telugu movie Meelo Evaru Kotiswarudu?,E. Satti Babu,ok,
+par-0398,What is the official language of Arunachal Pradesh?,English,ok,
+par-0399,Which is the most populous city in Comilla district?,Chittagong,wrong,Chittagong is not in Comilla district
+par-0400,How many people were injured in the anti-Muslim riots in Myanmar in 2013?,61,ambiguous,figures vary
+par-0401,How many Maratha invasions took place in Bengal from 1745 to 1749?,six,ok,
+par-0402,When was BCCI established?,December 1928,ok,
+par-0403,What is the name of Tamil film industry?,Kollywood,ok,
+par-0404,When was the movie Chitram released?,2000,ok,
+par-0405,Bhangra dance was first introduced in India in which city?,Gurdaspur district,ambiguous,asks city; gold is a district
+par-0406,In which book was the word Jannat first used?,Quran,ambiguous,ill-posed
+par-0407,Who is the producer for E Bhakta Markhandeya movie?,B. S. Ranga,ok,
+par-0408,"In what year was the ""Cadet College"" run by the military established?",1960,ambiguous,ambiguous which cadet college
+par-0409,Where is the head office of the State Bank of India located?,"Mumbai, Maharashtra",ok,
+par-0410,Who is the lead actress in the serial Rakta Sanbandam?,Savitri,ok,
+par-0411,What is the name of the most popular author of the Maya people?,Humberto Ak'ab'al,ambiguous,'most popular' subjective
+par-0412,How many universities are there in Andhra Pradesh in 2015?,"eighteen state universities, five deemed universities, and one autonomous university",ambiguous,gold is a long list
+par-0413,What was the former name of Hyderabad?,Golkonda,ambiguous,former name usually Bhagyanagar; Golconda is the kingdom
+par-0414,How many government schools are there in YSR district in 2018?,22,ambiguous,time-sensitive
+par-0415,What do Vaishnava devotees call Radha?,Radhika,ok,
+par-0416,What is the birthplace of Kodavatiganti Kutumbarao?,Telugu society,wrong,asks birthplace; gold is 'Telugu society'
+par-0417,When was Delhi police formed?,1854,ok,
+par-0418,What is the capital of Punjab?,Chandigarh,ok,
+par-0419,Leader of which party worked as the chief minister of Madhya Pradesh in 2015?,Bharatiya Janata Party,ok,
+par-0420,Shahidul Alam Sachchu of Bangladesh started his acting career by acting in which television drama?,Meghla Akash,ok,
+par-0421,Who is the first female prime minister of India?,Indira Priyadarshini Gandhi,ok,
+par-0422,Which is the largest city of Odisha state in India ?,Bhubaneswar,ok,
+par-0423,When did the socialist movement in the Indian subcontinent begin?,20th century,ambiguous,vague
+par-0424,Where is Takshasila University located?,India,wrong,Taxila is in Pakistan
+par-0425,In which year was the Communist Party of Bangladesh formed?,1948,ok,
+par-0426,Where is the West Bengal's high court located?,Kolkata,ok,
+par-0427,At what time did the Toda tribe or people appear in India?,Before the 18th century,ambiguous,vague
+par-0428,What is the current total population of Chennai?,"4,646,732",ambiguous,time-sensitive ('current')
+par-0429,According to Hindu mythology who is the brother of Lord Krishna?,Balarama,ok,
+par-0430,What is the birthplace of Virat Kohli?,Delhi,ok,
+par-0431,Who was the first president of independent Pakistan?,Iskander Mirza,ok,
+par-0432,How long did the great Bengal Feminine last?,1769 and 1773,ambiguous,asks duration; gold is a year range (famine 1769-1773)
+par-0433,In which year was Hindi given the status of official language?,1950,ok,
+par-0434,Who is the current Chief Minister of Khyber-Pakhtunkhwa province of Pakistan?,Mahmood Khan,ambiguous,time-sensitive ('current')
+par-0435,What is the year of demise of Sarat Chandra Chatterjee?,1938,ok,
+par-0436,When was the movie Samrajyam released?,1990,ok,
+par-0437,When has Sri Krishnadevaraya written the Amuktamalyada book?,1509–1530,ambiguous,composition date range
+par-0438,When did Kodavatiganti Kutumbarao die?,17 August 1980,ok,
+par-0439,When was the Indian parliament built?,1927,ok,
+par-0440,When was the book A Passage to India first published?,1924,ok,
+par-0441,What is the name of S.P. Bala Subramaniam's wife?,Savitri,ok,
+par-0442,In which city was Arundhati Roy born?,"Shillong, Meghalaya",ok,
+par-0443,What is the length of the Angkor Wat temple?,5 kilometres,ambiguous,Angkor Wat dimensions vary by what is measured
+par-0444,Which college did Engineer Mosharraf Hossain attend?,University of Dhak,wrong,gold truncated and not a college
+par-0445,When was the National Human Rights Commission of India formed?,12 October 1993,ok,
+par-0446,Which is the oldest script of Sri Lanka?,Brahmi,ok,
+par-0447,Who is the Chief Minister of Kerala?,Pinarayi Vijayan,ambiguous,time-sensitive
+par-0448,What is the name of the first film of Bangladeshi model and actress Jaya Ahsan?,Aborto,ok,
+par-0449,Who directed the movie Goodachari?,Sashi Kiran Tikka,ok,
+par-0450,When was the first anti-indigo movement started in India?,1859,ok,
+par-0451,What is the name of the largest Hindu temple in the world?,Angkor Wat,ok,
+par-0452,What is the pen name of SriSri?,Sri Sri,ok,
+par-0453,Who is the director for Doctor Chakravathi movie?,Adurthi Subba Rao,ok,
+par-0454,What is the first book of Sayyed Naseer Ahmed?,"""Ai'n-e Akbari""",wrong,Ain-i-Akbari was written by Abul Fazl
+par-0455,Which company produces the India's Daughter series?,BBC,ok,
+par-0456,How many years was Amir Abdullah Khan Niazi in charge of martial law administrator?,1966–67,wrong,duration question answered with an (implausible) date range
+par-0457,What is the name of Devika Rani Chowdhury's mother?,Leela Devi Choudhary,ambiguous,unverified
+par-0458,What is the birthplace of Vendantam Satyanarayana Sharma?,Kuchipudi,ok,
+par-0459,Who was the last king of Khilji dynasty?,Mubarak Shah,ambiguous,last Khilji ruler: Mubarak Shah vs Khusrau Khan
+par-0460,Where is the largest prostitute area in Asia located?,Hong Kong,wrong,Asia's largest red-light area is usually cited as Sonagachi (Kolkata)
+par-0461,When was the movie Bhadrinath released?,10 June 2011,ok,
+par-0462,How long did the second battle of Panipat last?,"fought on November 5, 1556",ambiguous,asks duration; gold is a date (one day)
+par-0463,What is the current population of the Sinai Peninsula?,"1,400,000",ambiguous,time-sensitive
+par-0464,What is the title of Tanguturi Prakasam Pantulu?,Andhra Kesari,ok,
+par-0465,Is Hajj one of the five pillars of Islam?,Five Pillars,wrong,yes/no question; gold is 'Five Pillars'
+par-0466,What is the name of Sri Sri Thakur Anukul Chandra's father?,Sivachandra Chakravarty,ok,
+par-0467,What is the birthplace of Pupul Jayakar?,Etawah,ok,
+par-0468,Who was the first principal of Feni Government College in Bangladesh?,Birendra Bhattacharjee,ok,
+par-0469,Which empire ruled Tibet after the fall of the Qing Dynasty?,Government of the Republic of China,ambiguous,contested history; Tibet de facto independent 1912-1950
+par-0470,How many books of poetry has Shamsur Rahman written in total?,sixty,ok,
+par-0471,Which is the largest city in Bihar?,Gaya,wrong,largest city in Bihar is Patna
+par-0472,How many years did Amir Abdullah Khan Niazi live?,1915–1 February 2004,ambiguous,asks lifespan; gold is dates
+par-0473,Which god is being worshiped in Tirumala Tirupati?,Venkateswara,ok,
+par-0474,Which is the largest city of Sylhet division in terms of size?,Sylhet,ok,
+par-0475,Which is the highest peak of Kashmir?,Point 5353,ambiguous,unclear peak
+par-0476,"Whose son is Indra, the king of Hindu gods?",Jayanta,wrong,asks Indra's father (Kashyapa); gold is Indra's son
+par-0477,Which is the largest city of Karimganj district?,Karimganj,ok,
+par-0478,What is the total number of books in the library of Chittagong University as of 2018?,"about 350,000",ok,
+par-0479,Who is the lead actor in Chattam movie?,Jagapathi Babu,ok,
+par-0480,"Where was the play ""Neel Darpan"" written by Deenbandhu Mitra first staged?",Bengal,ambiguous,vague (first staged in Dhaka 1860)
+par-0481,What is the name of Narla Venkateswararao's wife?,Sulochana,ok,
+par-0482,Which is the biggest shopping mall in Visakhapatnam district?,Gajuwaka,wrong,"gold is a locality, not a mall"
+par-0483,When did the Khilji dynasty fall?,1320,ok,
+par-0484,What is the birth year of Prince Vijay Singh?,1963,ok,
+par-0485,Who is the first president of independent India?,Rajendra Prasad,ok,
+par-0486,In 1972 who was the education minister of Bangladesh when the Dalal Act was made ?,Sheikh Mujibur Rahman,wrong,"Sheikh Mujibur Rahman was PM, not education minister"
+par-0487,In what year did Akbar Ali Khan get his bachelor's degree?,1964 and 1965,ambiguous,gold is two years
+par-0488,What is the name of the first novel written by Bibhutibhushan Bandyopadhyay?,Pather Panchali,ok,
+par-0489,When were the Me Seve centers established in Andhra Pradesh?,4 November 2011,ok,
+par-0490,Which is the biggest church in India?,Catholic,wrong,gold 'Catholic' is not a church
+par-0491,What is the official language of modern Myanmar?,Burmese language,ok,
+par-0492,"What is the name of the first Dalai Lama of the Dge-Lugs religious group, one of the major denominations of Tibetan Buddhism?",Sonam Gyatso,ambiguous,Gendun Drup is the 1st Dalai Lama; Sonam Gyatso first to hold the title
+par-0493,Who is the director of the movie Oh My Friend?,Venu Sri Ram,ok,
+par-0494,When did Sheik China Maulana die?,13 April 1999,ok,
+par-0495,When was the movie Ramalayam released?,1971,ok,
+par-0496,When was the movie Nayakudu - Vinayakudu released?,1980,ok,
+par-0497,In which year was Jatindranath Mukherjee born?,1879,ok,
+par-0498,"Who is the head of the Ministry of Education in Kabul, Afghanistan?",Assadullah Hanif Balkhi,ambiguous,time-sensitive
+par-0499,Where is Jallianwala Bagh located?,India,ambiguous,"gold too coarse (Amritsar, Punjab)"

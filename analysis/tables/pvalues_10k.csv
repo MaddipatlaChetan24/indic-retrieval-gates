@@ -1,0 +1,718 @@
+model,test,lang,alpha,a,b,estimate,lo_10k,hi_10k,p_1k,p_10k,n_boot_10k,sig_changes_at_05
+qwen2.5-7b,paired_tests (acc diff),en,0.1,en_gate+lang_thr,en_only,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),en,0.1,full_lang,en_only,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),en,0.1,full_lang,en_gate+lang_thr,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),en,0.1,pooled+mondrian,pooled+global,0.006622516556291391,0.0,0.019867549668874173,0.736,0.7298,10000,False
+qwen2.5-7b,paired_tests (acc diff),en,0.1,twopart_lang,full_lang,0.0,-0.019867549668874173,0.019867549668874173,1.0,1.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),en,0.1,twopart_lang,lang_thr:max_entropy,-0.013245033112582781,-0.039735099337748346,0.013245033112582781,0.468,0.4702,10000,False
+qwen2.5-7b,paired_tests (acc diff),en,0.1,twopart_lang_top5,full_lang,0.006622516556291391,-0.026490066225165563,0.039735099337748346,0.91,0.8646,10000,False
+qwen2.5-7b,paired_tests (acc diff),hi,0.1,en_gate+lang_thr,en_only,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),hi,0.1,full_lang,en_only,-0.033112582781456956,-0.06622516556291391,0.0,0.084,0.0682,10000,False
+qwen2.5-7b,paired_tests (acc diff),hi,0.1,full_lang,en_gate+lang_thr,-0.033112582781456956,-0.06622516556291391,0.0,0.084,0.0682,10000,False
+qwen2.5-7b,paired_tests (acc diff),hi,0.1,pooled+mondrian,pooled+global,-0.006622516556291391,-0.019867549668874173,0.0,0.716,0.726,10000,False
+qwen2.5-7b,paired_tests (acc diff),hi,0.1,twopart_lang,full_lang,0.013245033112582781,-0.026490066225165563,0.052980132450331126,0.648,0.6454,10000,False
+qwen2.5-7b,paired_tests (acc diff),hi,0.1,twopart_lang,lang_thr:max_entropy,-0.026490066225165563,-0.06622516556291391,0.006622516556291391,0.2,0.1992,10000,False
+qwen2.5-7b,paired_tests (acc diff),hi,0.1,twopart_lang_top5,full_lang,0.019867549668874173,-0.019867549668874173,0.059602649006622516,0.424,0.404,10000,False
+qwen2.5-7b,paired_tests (acc diff),te,0.1,en_gate+lang_thr,en_only,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),te,0.1,full_lang,en_only,0.0,-0.019867549668874173,0.019867549668874173,1.0,1.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),te,0.1,full_lang,en_gate+lang_thr,0.0,-0.019867549668874173,0.019867549668874173,1.0,1.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),te,0.1,pooled+mondrian,pooled+global,0.026490066225165563,-0.006622516556291391,0.06622516556291391,0.22,0.2034,10000,False
+qwen2.5-7b,paired_tests (acc diff),te,0.1,twopart_lang,full_lang,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),te,0.1,twopart_lang,lang_thr:max_entropy,0.019867549668874173,-0.019867549668874173,0.059602649006622516,0.43,0.4002,10000,False
+qwen2.5-7b,paired_tests (acc diff),te,0.1,twopart_lang_top5,full_lang,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),bn,0.1,en_gate+lang_thr,en_only,-0.026490066225165563,-0.059602649006622516,0.0,0.146,0.1238,10000,False
+qwen2.5-7b,paired_tests (acc diff),bn,0.1,full_lang,en_only,-0.019867549668874173,-0.052980132450331126,0.006622516556291391,0.232,0.2456,10000,False
+qwen2.5-7b,paired_tests (acc diff),bn,0.1,full_lang,en_gate+lang_thr,0.006622516556291391,-0.019867549668874173,0.039735099337748346,0.83,0.8296,10000,False
+qwen2.5-7b,paired_tests (acc diff),bn,0.1,pooled+mondrian,pooled+global,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),bn,0.1,twopart_lang,full_lang,0.019867549668874173,0.0,0.046357615894039736,0.1,0.0998,10000,False
+qwen2.5-7b,paired_tests (acc diff),bn,0.1,twopart_lang,lang_thr:max_entropy,0.013245033112582781,-0.019867549668874173,0.046357615894039736,0.502,0.5496,10000,False
+qwen2.5-7b,paired_tests (acc diff),bn,0.1,twopart_lang_top5,full_lang,-0.026490066225165563,-0.059602649006622516,0.0,0.114,0.129,10000,False
+qwen2.5-7b,paired_tests (acc diff),en,0.2,en_gate+lang_thr,en_only,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),en,0.2,full_lang,en_only,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),en,0.2,full_lang,en_gate+lang_thr,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),en,0.2,pooled+mondrian,pooled+global,-0.013245033112582781,-0.033112582781456956,0.0,0.296,0.2628,10000,False
+qwen2.5-7b,paired_tests (acc diff),en,0.2,twopart_lang,full_lang,0.019867549668874173,-0.013245033112582781,0.052980132450331126,0.322,0.3446,10000,False
+qwen2.5-7b,paired_tests (acc diff),en,0.2,twopart_lang,lang_thr:max_entropy,-0.033112582781456956,-0.06622516556291391,0.0,0.092,0.0674,10000,False
+qwen2.5-7b,paired_tests (acc diff),en,0.2,twopart_lang_top5,full_lang,0.013245033112582781,-0.026490066225165563,0.059602649006622516,0.648,0.6376,10000,False
+qwen2.5-7b,paired_tests (acc diff),hi,0.2,en_gate+lang_thr,en_only,0.06622516556291391,0.026490066225165563,0.11258278145695365,0.002,0.0018,10000,False
+qwen2.5-7b,paired_tests (acc diff),hi,0.2,full_lang,en_only,0.059602649006622516,-0.006622516556291391,0.12582781456953643,0.086,0.0848,10000,False
+qwen2.5-7b,paired_tests (acc diff),hi,0.2,full_lang,en_gate+lang_thr,-0.006622516556291391,-0.059602649006622516,0.046357615894039736,0.916,0.9156,10000,False
+qwen2.5-7b,paired_tests (acc diff),hi,0.2,pooled+mondrian,pooled+global,-0.019867549668874173,-0.052980132450331126,0.006622516556291391,0.224,0.234,10000,False
+qwen2.5-7b,paired_tests (acc diff),hi,0.2,twopart_lang,full_lang,-0.013245033112582781,-0.059602649006622516,0.033112582781456956,0.66,0.6548,10000,False
+qwen2.5-7b,paired_tests (acc diff),hi,0.2,twopart_lang,lang_thr:max_entropy,-0.07947019867549669,-0.13245033112582782,-0.033112582781456956,0.002,0.001,10000,False
+qwen2.5-7b,paired_tests (acc diff),hi,0.2,twopart_lang_top5,full_lang,0.033112582781456956,-0.006622516556291391,0.0728476821192053,0.128,0.1162,10000,False
+qwen2.5-7b,paired_tests (acc diff),te,0.2,en_gate+lang_thr,en_only,0.0,-0.026490066225165563,0.026490066225165563,1.0,1.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),te,0.2,full_lang,en_only,0.0,-0.026490066225165563,0.026490066225165563,1.0,1.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),te,0.2,full_lang,en_gate+lang_thr,0.0,-0.019867549668874173,0.019867549668874173,1.0,1.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),te,0.2,pooled+mondrian,pooled+global,0.06622516556291391,0.026490066225165563,0.11258278145695365,0.0,0.0018,10000,False
+qwen2.5-7b,paired_tests (acc diff),te,0.2,twopart_lang,full_lang,0.0,-0.019867549668874173,0.019867549668874173,1.0,1.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),te,0.2,twopart_lang,lang_thr:max_entropy,0.019867549668874173,-0.019867549668874173,0.059602649006622516,0.416,0.4052,10000,False
+qwen2.5-7b,paired_tests (acc diff),te,0.2,twopart_lang_top5,full_lang,-0.026490066225165563,-0.059602649006622516,0.0,0.138,0.124,10000,False
+qwen2.5-7b,paired_tests (acc diff),bn,0.2,en_gate+lang_thr,en_only,0.0,-0.019867549668874173,0.019867549668874173,1.0,1.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),bn,0.2,full_lang,en_only,0.026490066225165563,-0.019867549668874173,0.0728476821192053,0.3,0.3152,10000,False
+qwen2.5-7b,paired_tests (acc diff),bn,0.2,full_lang,en_gate+lang_thr,0.026490066225165563,-0.013245033112582781,0.06622516556291391,0.232,0.2638,10000,False
+qwen2.5-7b,paired_tests (acc diff),bn,0.2,pooled+mondrian,pooled+global,-0.013245033112582781,-0.039735099337748346,0.013245033112582781,0.456,0.4384,10000,False
+qwen2.5-7b,paired_tests (acc diff),bn,0.2,twopart_lang,full_lang,0.006622516556291391,-0.026490066225165563,0.039735099337748346,0.838,0.849,10000,False
+qwen2.5-7b,paired_tests (acc diff),bn,0.2,twopart_lang,lang_thr:max_entropy,-0.019867549668874173,-0.06622516556291391,0.019867549668874173,0.458,0.447,10000,False
+qwen2.5-7b,paired_tests (acc diff),bn,0.2,twopart_lang_top5,full_lang,-0.046357615894039736,-0.09271523178807947,0.0,0.072,0.081,10000,False
+qwen2.5-7b,paired_tests (acc diff),en,0.3,en_gate+lang_thr,en_only,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),en,0.3,full_lang,en_only,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),en,0.3,full_lang,en_gate+lang_thr,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),en,0.3,pooled+mondrian,pooled+global,-0.006622516556291391,-0.033112582781456956,0.013245033112582781,0.768,0.7984,10000,False
+qwen2.5-7b,paired_tests (acc diff),en,0.3,twopart_lang,full_lang,0.033112582781456956,-0.006622516556291391,0.0728476821192053,0.128,0.1174,10000,False
+qwen2.5-7b,paired_tests (acc diff),en,0.3,twopart_lang,lang_thr:max_entropy,-0.06622516556291391,-0.11258278145695365,-0.026490066225165563,0.002,0.0012,10000,False
+qwen2.5-7b,paired_tests (acc diff),en,0.3,twopart_lang_top5,full_lang,0.039735099337748346,-0.006622516556291391,0.08609271523178808,0.13,0.1304,10000,False
+qwen2.5-7b,paired_tests (acc diff),hi,0.3,en_gate+lang_thr,en_only,0.09933774834437085,0.052980132450331126,0.152317880794702,0.0,0.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),hi,0.3,full_lang,en_only,0.09933774834437085,0.033112582781456956,0.16556291390728478,0.0,0.0034,10000,False
+qwen2.5-7b,paired_tests (acc diff),hi,0.3,full_lang,en_gate+lang_thr,0.0,-0.052980132450331126,0.052980132450331126,1.0,1.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),hi,0.3,pooled+mondrian,pooled+global,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),hi,0.3,twopart_lang,full_lang,0.0,-0.039735099337748346,0.033112582781456956,1.0,1.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),hi,0.3,twopart_lang,lang_thr:max_entropy,-0.09933774834437085,-0.15894039735099338,-0.046357615894039736,0.0,0.0004,10000,False
+qwen2.5-7b,paired_tests (acc diff),hi,0.3,twopart_lang_top5,full_lang,0.08609271523178808,0.046357615894039736,0.13245033112582782,0.0,0.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),te,0.3,en_gate+lang_thr,en_only,0.019867549668874173,0.0,0.046357615894039736,0.088,0.092,10000,False
+qwen2.5-7b,paired_tests (acc diff),te,0.3,full_lang,en_only,0.033112582781456956,-0.006622516556291391,0.0728476821192053,0.098,0.1188,10000,False
+qwen2.5-7b,paired_tests (acc diff),te,0.3,full_lang,en_gate+lang_thr,0.013245033112582781,-0.019867549668874173,0.052980132450331126,0.538,0.6042,10000,False
+qwen2.5-7b,paired_tests (acc diff),te,0.3,pooled+mondrian,pooled+global,0.039735099337748346,0.006622516556291391,0.07947019867549669,0.032,0.0386,10000,False
+qwen2.5-7b,paired_tests (acc diff),te,0.3,twopart_lang,full_lang,0.0,-0.019867549668874173,0.019867549668874173,1.0,1.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),te,0.3,twopart_lang,lang_thr:max_entropy,0.026490066225165563,-0.019867549668874173,0.0728476821192053,0.314,0.297,10000,False
+qwen2.5-7b,paired_tests (acc diff),te,0.3,twopart_lang_top5,full_lang,-0.019867549668874173,-0.052980132450331126,0.013245033112582781,0.36,0.3478,10000,False
+qwen2.5-7b,paired_tests (acc diff),bn,0.3,en_gate+lang_thr,en_only,0.006622516556291391,-0.013245033112582781,0.026490066225165563,0.8,0.7924,10000,False
+qwen2.5-7b,paired_tests (acc diff),bn,0.3,full_lang,en_only,0.033112582781456956,-0.013245033112582781,0.08609271523178808,0.228,0.2368,10000,False
+qwen2.5-7b,paired_tests (acc diff),bn,0.3,full_lang,en_gate+lang_thr,0.026490066225165563,-0.019867549668874173,0.07947019867549669,0.344,0.3524,10000,False
+qwen2.5-7b,paired_tests (acc diff),bn,0.3,pooled+mondrian,pooled+global,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-7b,paired_tests (acc diff),bn,0.3,twopart_lang,full_lang,-0.013245033112582781,-0.052980132450331126,0.019867549668874173,0.592,0.596,10000,False
+qwen2.5-7b,paired_tests (acc diff),bn,0.3,twopart_lang,lang_thr:max_entropy,-0.026490066225165563,-0.0728476821192053,0.019867549668874173,0.362,0.3476,10000,False
+qwen2.5-7b,paired_tests (acc diff),bn,0.3,twopart_lang_top5,full_lang,-0.046357615894039736,-0.09271523178807947,0.0,0.052,0.0548,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),en,,gate_lang,max_entropy,-0.02384105960264904,-0.04966887417218546,0.001986754966887494,0.088,0.0742,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),en,,gate_en,max_entropy,-0.02384105960264904,-0.04966887417218535,0.002317880794701911,0.066,0.0718,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),en,,gate_lang,gate_en,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),en,,gate_pooled,gate_en,-0.010264900662251664,-0.027152317880794696,0.0056291390728476776,0.22,0.2116,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),en,,probe_en,max_entropy,-0.021523178807947074,-0.04966887417218535,0.004966887417218568,0.108,0.1174,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),en,,gate_lang,gate_lang_no_bm25,-0.0029801324503311855,-0.01721854304635767,0.012582781456953573,0.87,0.8348,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),en,,gate_lang,gate_lang_no_question,-0.010264900662251664,-0.032450331125827736,0.010264900662251664,0.308,0.3484,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),en,,gate_lang,gate_lang_no_bm25+question,-0.020198675496688745,-0.04271523178807951,0.002649006622516603,0.068,0.0888,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),en,,twopart_lang,gate_lang,0.009271523178807917,-0.007284768211920478,0.026490066225165587,0.266,0.2688,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),en,,twopart_lang,max_entropy,-0.014569536423841123,-0.040736754966887535,0.012582781456953573,0.36,0.349,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),en,,twopart_lang_top5,gate_lang,0.008278145695364225,-0.014569536423841067,0.03013245033112577,0.502,0.4978,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),hi,,gate_lang,max_entropy,0.006291390728476787,-0.026158940397351005,0.04007450331125823,0.692,0.6708,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),hi,,gate_en,max_entropy,0.007284768211920478,-0.02384105960264904,0.039072847682119216,0.576,0.6352,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),hi,,gate_lang,gate_en,-0.0009933774834436915,-0.02947019867549666,0.028476821192053026,0.968,0.959,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),hi,,gate_pooled,gate_en,0.015231788079470177,-0.002317880794702021,0.03046357615894041,0.088,0.1018,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),hi,,probe_en,max_entropy,-0.004966887417218624,-0.038741721854304606,0.028476821192053026,0.72,0.805,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),hi,,gate_lang,gate_lang_no_xling,0.0016556291390728561,-0.0036423841059602946,0.006953642384105951,0.54,0.5404,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),hi,,gate_lang,gate_lang_no_bm25,0.015231788079470232,-0.00496688741721857,0.03841059602649005,0.152,0.1446,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),hi,,gate_lang,gate_lang_no_question,-0.0006622516556291091,-0.006953642384105951,0.007284768211920534,0.984,1.0,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),hi,,gate_lang,gate_lang_no_bm25+question,0.020529801324503327,-0.0009933774834436915,0.044370860927152256,0.05,0.0628,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),hi,,twopart_lang,gate_lang,0.012913907284768211,-0.002317880794702021,0.029139072847682135,0.128,0.1092,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),hi,,twopart_lang,max_entropy,0.019205298013244998,-0.00894039735099339,0.04834437086092719,0.168,0.174,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),hi,,twopart_lang_top5,gate_lang,0.015231788079470177,-0.007947019867549643,0.037417218543046304,0.18,0.2122,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),te,,gate_lang,max_entropy,0.021523178807947047,-0.006953642384105951,0.050662251655629126,0.17,0.1442,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),te,,gate_en,max_entropy,0.022516556291390738,-0.004304635761589404,0.04966887417218541,0.118,0.1098,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),te,,gate_lang,gate_en,-0.0009933774834436915,-0.01920529801324508,0.019536423841059608,0.982,1.0,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),te,,gate_pooled,gate_en,0.00298013245033113,-0.010264900662251636,0.017880794701986807,0.544,0.5984,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),te,,probe_en,max_entropy,0.0033112582781457123,-0.0205298013245033,0.029470198675496634,0.694,0.7728,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),te,,gate_lang,gate_lang_no_xling,0.00033112582781458233,-0.0009933774834437197,0.0009933774834437192,1.0,1.0,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),te,,gate_lang,gate_lang_no_bm25,0.013907284768211958,-0.007293046357615916,0.03642384105960263,0.208,0.2052,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),te,,gate_lang,gate_lang_no_question,0.0066225165562914245,-0.003642384105960267,0.015894039735099313,0.194,0.2366,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),te,,gate_lang,gate_lang_no_bm25+question,0.02086092715231791,-0.0016556291390728561,0.043708609271523174,0.066,0.07,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),te,,twopart_lang,gate_lang,0.003973509933774821,-0.0016556291390728561,0.0109271523178808,0.198,0.1854,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),te,,twopart_lang,max_entropy,0.025496688741721868,-0.0043046357615894055,0.05596026490066222,0.084,0.0932,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),te,,twopart_lang_top5,gate_lang,0.0016556291390728561,-0.014238410596026485,0.016887417218543033,0.842,0.9018,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),bn,,gate_lang,max_entropy,0.000993377483443636,-0.026158940397351005,0.03211920529801321,0.912,0.9264,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),bn,,gate_en,max_entropy,-0.004635761589403986,-0.027152317880794724,0.01855132450331113,0.71,0.6984,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),bn,,gate_lang,gate_en,0.005629139072847622,-0.013576158940397376,0.02814569536423836,0.518,0.5486,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),bn,,gate_pooled,gate_en,0.00298013245033113,-0.013915562913907368,0.02251655629139071,0.642,0.653,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),bn,,probe_en,max_entropy,-0.0218543046357616,-0.05365066225165566,0.009933774834437081,0.162,0.183,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),bn,,gate_lang,gate_lang_no_xling,0.004966887417218513,-0.006291390728476787,0.016225165562913868,0.396,0.3804,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),bn,,gate_lang,gate_lang_no_bm25,0.0023178807947019098,-0.018874172185430416,0.023518211920529726,0.798,0.8196,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),bn,,gate_lang,gate_lang_no_question,0.0019867549668873274,-0.010927152317880773,0.014238410596026457,0.818,0.8168,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),bn,,gate_lang,gate_lang_no_bm25+question,0.005960264900662204,-0.017889072847682132,0.03278145695364232,0.56,0.5742,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),bn,,twopart_lang,gate_lang,-0.0013245033112582183,-0.015562913907284759,0.012251655629139047,0.82,0.866,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),bn,,twopart_lang,max_entropy,-0.00033112582781458233,-0.02748344370860928,0.029801324503311244,0.982,0.976,10000,False
+qwen2.5-7b,paired_auc_tests (budget-AUC diff),bn,,twopart_lang_top5,gate_lang,-0.011589403973509826,-0.031125827814569462,0.006291390728476788,0.22,0.2126,10000,False
+qwen2.5-7b,baseline_tests (acc diff),en,0.2,dragin,always_rag,-0.026490066225165563,-0.09933774834437085,0.046357615894039736,0.506,0.5136,10000,False
+qwen2.5-7b,baseline_tests (acc diff),en,0.2,dragin,max_entropy@matched_budget,-0.033112582781456956,-0.0728476821192053,0.006622516556291391,0.14,0.116,10000,False
+qwen2.5-7b,baseline_tests (acc diff),en,0.2,dragin,LAG full_lang (alpha=0.2),-0.006622516556291391,-0.06622516556291391,0.052980132450331126,0.94,0.9236,10000,False
+qwen2.5-7b,baseline_tests (acc diff),en,0.2,flare,always_rag,-0.006622516556291391,-0.0728476821192053,0.059602649006622516,0.892,0.9016,10000,False
+qwen2.5-7b,baseline_tests (acc diff),en,0.2,flare,max_entropy@matched_budget,-0.046357615894039736,-0.09933774834437085,0.006622516556291391,0.118,0.1042,10000,False
+qwen2.5-7b,baseline_tests (acc diff),en,0.2,flare,LAG full_lang (alpha=0.2),0.013245033112582781,-0.046357615894039736,0.0728476821192053,0.71,0.749,10000,False
+qwen2.5-7b,baseline_tests (acc diff),hi,0.2,dragin,always_rag,-0.08609271523178808,-0.1456953642384106,-0.026490066225165563,0.01,0.0058,10000,False
+qwen2.5-7b,baseline_tests (acc diff),hi,0.2,dragin,max_entropy@matched_budget,0.006622516556291391,-0.046357615894039736,0.059602649006622516,0.842,0.9004,10000,False
+qwen2.5-7b,baseline_tests (acc diff),hi,0.2,dragin,LAG full_lang (alpha=0.2),-0.026490066225165563,-0.09271523178807947,0.039735099337748346,0.542,0.4906,10000,False
+qwen2.5-7b,baseline_tests (acc diff),hi,0.2,flare,always_rag,-0.033112582781456956,-0.08609271523178808,0.013245033112582781,0.228,0.2368,10000,False
+qwen2.5-7b,baseline_tests (acc diff),hi,0.2,flare,max_entropy@matched_budget,-0.039735099337748346,-0.08609271523178808,0.0,0.11,0.0988,10000,False
+qwen2.5-7b,baseline_tests (acc diff),hi,0.2,flare,LAG full_lang (alpha=0.2),0.026490066225165563,-0.039735099337748346,0.09271523178807947,0.482,0.496,10000,False
+qwen2.5-7b,baseline_tests (acc diff),te,0.2,dragin,always_rag,-0.052980132450331126,-0.11258278145695365,0.006622516556291391,0.094,0.1118,10000,False
+qwen2.5-7b,baseline_tests (acc diff),te,0.2,dragin,max_entropy@matched_budget,-0.006622516556291391,-0.059602649006622516,0.046357615894039736,0.824,0.901,10000,False
+qwen2.5-7b,baseline_tests (acc diff),te,0.2,dragin,LAG full_lang (alpha=0.2),-0.052980132450331126,-0.10596026490066225,0.0,0.076,0.0782,10000,False
+qwen2.5-7b,baseline_tests (acc diff),te,0.2,flare,always_rag,-0.046357615894039736,-0.10596026490066225,0.006622516556291391,0.118,0.1352,10000,False
+qwen2.5-7b,baseline_tests (acc diff),te,0.2,flare,max_entropy@matched_budget,-0.052980132450331126,-0.09933774834437085,-0.006622516556291391,0.018,0.0314,10000,False
+qwen2.5-7b,baseline_tests (acc diff),te,0.2,flare,LAG full_lang (alpha=0.2),-0.046357615894039736,-0.09933774834437085,0.0,0.07,0.0858,10000,False
+qwen2.5-7b,baseline_tests (acc diff),bn,0.2,dragin,always_rag,-0.052980132450331126,-0.10596026490066225,0.0,0.086,0.0728,10000,False
+qwen2.5-7b,baseline_tests (acc diff),bn,0.2,dragin,max_entropy@matched_budget,-0.019867549668874173,-0.059602649006622516,0.019867549668874173,0.39,0.389,10000,False
+qwen2.5-7b,baseline_tests (acc diff),bn,0.2,dragin,LAG full_lang (alpha=0.2),-0.026490066225165563,-0.08609271523178808,0.033112582781456956,0.448,0.4352,10000,False
+qwen2.5-7b,baseline_tests (acc diff),bn,0.2,flare,always_rag,0.006622516556291391,-0.046357615894039736,0.059602649006622516,0.854,0.892,10000,False
+qwen2.5-7b,baseline_tests (acc diff),bn,0.2,flare,max_entropy@matched_budget,0.006622516556291391,-0.039735099337748346,0.052980132450331126,0.876,0.8828,10000,False
+qwen2.5-7b,baseline_tests (acc diff),bn,0.2,flare,LAG full_lang (alpha=0.2),0.033112582781456956,-0.013245033112582781,0.07947019867549669,0.21,0.2032,10000,False
+qwen2.5-7b,adaptive_rag_tests (acc diff),en,0.2,adaptive_rag,always_rag,-0.013245033112582781,-0.052980132450331126,0.026490066225165563,0.586,0.5936,10000,False
+qwen2.5-7b,adaptive_rag_tests (acc diff),en,0.2,adaptive_rag,max_entropy@matched_budget,-0.052980132450331126,-0.09933774834437085,-0.013245033112582781,0.018,0.0198,10000,False
+qwen2.5-7b,adaptive_rag_tests (acc diff),en,0.2,adaptive_rag,LAG full_lang (alpha=0.2),0.006622516556291391,-0.046357615894039736,0.059602649006622516,0.872,0.8984,10000,False
+qwen2.5-7b,adaptive_rag_tests (acc diff),en,0.2,adaptive_rag,max_entropy lang_thr (alpha=0.2),-0.046357615894039736,-0.09271523178807947,0.0,0.068,0.0638,10000,False
+qwen2.5-7b,adaptive_rag_tests (acc diff),hi,0.2,adaptive_rag,always_rag,-0.07947019867549669,-0.13245033112582782,-0.033112582781456956,0.0,0.0004,10000,False
+qwen2.5-7b,adaptive_rag_tests (acc diff),hi,0.2,adaptive_rag,max_entropy@matched_budget,-0.046357615894039736,-0.10596026490066225,0.006622516556291391,0.144,0.1286,10000,False
+qwen2.5-7b,adaptive_rag_tests (acc diff),hi,0.2,adaptive_rag,LAG full_lang (alpha=0.2),-0.019867549668874173,-0.0728476821192053,0.033112582781456956,0.55,0.5358,10000,False
+qwen2.5-7b,adaptive_rag_tests (acc diff),hi,0.2,adaptive_rag,max_entropy lang_thr (alpha=0.2),-0.08609271523178808,-0.1390728476821192,-0.039735099337748346,0.0,0.0,10000,False
+qwen2.5-7b,adaptive_rag_tests (acc diff),te,0.2,adaptive_rag,always_rag,-0.013245033112582781,-0.052980132450331126,0.019867549668874173,0.592,0.5816,10000,False
+qwen2.5-7b,adaptive_rag_tests (acc diff),te,0.2,adaptive_rag,max_entropy@matched_budget,0.0,-0.039735099337748346,0.033112582781456956,1.0,1.0,10000,False
+qwen2.5-7b,adaptive_rag_tests (acc diff),te,0.2,adaptive_rag,LAG full_lang (alpha=0.2),-0.013245033112582781,-0.052980132450331126,0.026490066225165563,0.68,0.6276,10000,False
+qwen2.5-7b,adaptive_rag_tests (acc diff),te,0.2,adaptive_rag,max_entropy lang_thr (alpha=0.2),0.006622516556291391,-0.019867549668874173,0.033112582781456956,0.888,0.8434,10000,False
+qwen2.5-7b,adaptive_rag_tests (acc diff),bn,0.2,adaptive_rag,always_rag,-0.046357615894039736,-0.09933774834437085,0.0,0.08,0.086,10000,False
+qwen2.5-7b,adaptive_rag_tests (acc diff),bn,0.2,adaptive_rag,max_entropy@matched_budget,-0.046357615894039736,-0.09271523178807947,-0.006622516556291391,0.026,0.038,10000,False
+qwen2.5-7b,adaptive_rag_tests (acc diff),bn,0.2,adaptive_rag,LAG full_lang (alpha=0.2),-0.019867549668874173,-0.0728476821192053,0.039735099337748346,0.562,0.5656,10000,False
+qwen2.5-7b,adaptive_rag_tests (acc diff),bn,0.2,adaptive_rag,max_entropy lang_thr (alpha=0.2),-0.046357615894039736,-0.09271523178807947,0.0,0.066,0.0614,10000,False
+qwen2.5-7b,adaptive_rag budget-AUC diff vs max entropy,en,,base_adaptive_rag,max_entropy,-0.01622516556291398,-0.04370860927152326,0.010264900662251553,0.26,0.242,10000,False
+qwen2.5-7b,adaptive_rag budget-AUC diff vs max entropy,hi,,base_adaptive_rag,max_entropy,-0.022516556291390766,-0.057615894039735105,0.010596026490066246,0.168,0.2004,10000,False
+qwen2.5-7b,adaptive_rag budget-AUC diff vs max entropy,te,,base_adaptive_rag,max_entropy,-0.0009933774834436915,-0.02350993377483443,0.02152317880794702,0.98,0.938,10000,False
+qwen2.5-7b,adaptive_rag budget-AUC diff vs max entropy,bn,,base_adaptive_rag,max_entropy,-0.017880794701986724,-0.04602649006622511,0.009602649006622471,0.178,0.1974,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / all,hi,,max_entropy,en,-0.10171858581824433,-0.16285011805891997,-0.04026427062570261,0.0,0.0016,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / all,te,,max_entropy,en,-0.13788550030968988,-0.19959029425644567,-0.07458855487214018,0.0,0.0002,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / all,bn,,max_entropy,en,-0.04260320916142568,-0.10449259397941595,0.017973107701879213,0.172,0.1722,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / native,hi,,max_entropy,en,-0.09114888291562373,-0.16833671629567926,-0.011333360540936324,0.016,0.0238,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / native,te,,max_entropy,en,-0.1406487912029296,-0.2199986894849023,-0.058921583275561865,0.0,0.0008,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / native,bn,,max_entropy,en,0.008682532895056272,-0.06821515364661876,0.08705113372388605,0.81,0.8188,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / parallel,hi,,max_entropy,en,-0.09795678048308543,-0.2102832003476192,0.016939960002886528,0.094,0.0968,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / parallel,te,,max_entropy,en,-0.10245902196774331,-0.27077123303186346,0.06924492000857467,0.238,0.2344,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / parallel,bn,,max_entropy,en,-0.16326992161895587,-0.277801693168543,-0.04976574515714153,0.006,0.0078,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / all,hi,,max_entropy,en,-0.05857215331249965,-0.1434763635805451,0.022387961512308464,0.144,0.1602,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / all,te,,max_entropy,en,-0.07012604367665998,-0.19439579356416908,0.04506511175394113,0.236,0.2528,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / all,bn,,max_entropy,en,-0.12294433540103367,-0.20578378032274114,-0.042069136721101255,0.002,0.0036,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / native,hi,,max_entropy,en,-0.036553814356643954,-0.14703739825398138,0.06994377605080908,0.538,0.5252,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / native,te,,max_entropy,en,0.029128121787845518,-0.14195960573968652,0.17679160680009523,0.68,0.6934,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / native,bn,,max_entropy,en,-0.09778311111111115,-0.20636261831805,0.009925772518842546,0.08,0.076,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / parallel,hi,,max_entropy,en,-0.09478922622769104,-0.23108053226844794,0.034073035673415616,0.16,0.154,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / parallel,te,,max_entropy,en,-0.167845224918737,-0.3337542497392099,-0.010135133362324812,0.042,0.0384,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / parallel,bn,,max_entropy,en,-0.16842823090117853,-0.3046821483426536,-0.041485915522196805,0.008,0.0094,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / all,hi,,mean_entropy,en,-0.14921015891334877,-0.21075107871177845,-0.08768920002518554,0.0,0.0,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / all,te,,mean_entropy,en,-0.11121839016488722,-0.17332737391689232,-0.04722642446374334,0.0,0.0006,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / all,bn,,mean_entropy,en,-0.04942326056988,-0.11034763128954472,0.01263921863264111,0.104,0.1124,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / native,hi,,mean_entropy,en,-0.11032905460991882,-0.18778245180079697,-0.03164772474207048,0.006,0.0054,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / native,te,,mean_entropy,en,-0.11953567519801028,-0.20246070891955797,-0.03773008145421507,0.0,0.0044,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / native,bn,,mean_entropy,en,0.023229274857819004,-0.055018662842652874,0.10248990743283,0.574,0.5406,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / parallel,hi,,mean_entropy,en,-0.18553341058741896,-0.3015370749323966,-0.06651224780193847,0.0,0.002,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / parallel,te,,mean_entropy,en,-0.20778196170721225,-0.35816210796963344,-0.052265406497404306,0.01,0.0106,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / parallel,bn,,mean_entropy,en,-0.19105876293155144,-0.30123294112989296,-0.08354717405589576,0.002,0.001,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / all,hi,,mean_entropy,en,-0.05362963888824168,-0.13519417032871017,0.02716119056512222,0.216,0.1968,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / all,te,,mean_entropy,en,-0.08897898129706139,-0.2142310603968548,0.030030373141318713,0.142,0.147,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / all,bn,,mean_entropy,en,-0.10830625308277719,-0.1866938709562515,-0.03232216459642646,0.01,0.0052,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / native,hi,,mean_entropy,en,-0.042792541950685936,-0.16313359944271089,0.07227731302987048,0.494,0.49,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / native,te,,mean_entropy,en,0.0468163936183168,-0.1172361073504299,0.18738463306143274,0.55,0.5286,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / native,bn,,mean_entropy,en,-0.07520533333333335,-0.17362916706308262,0.023209470665181364,0.134,0.135,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / parallel,hi,,mean_entropy,en,-0.0721791233982837,-0.18990113959001867,0.037441823540868134,0.222,0.2086,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / parallel,te,,mean_entropy,en,-0.23113568203578483,-0.40631373069940296,-0.061133447480860664,0.01,0.0064,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / parallel,bn,,mean_entropy,en,-0.16425945685792753,-0.291294143662704,-0.04706079699451521,0.006,0.0048,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / all,hi,,perplexity,en,-0.14949603108882942,-0.21015122990969431,-0.08830626363235072,0.0,0.0,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / all,te,,perplexity,en,-0.09206985193653028,-0.1567516031767629,-0.026840065747637417,0.008,0.0044,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / all,bn,,perplexity,en,-0.05392143976119024,-0.11478712814742395,0.00800700711262217,0.076,0.0866,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / native,hi,,perplexity,en,-0.09953631782488459,-0.17680694637876057,-0.020995741214743888,0.012,0.015,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / native,te,,perplexity,en,-0.10488354657473198,-0.1871344041460859,-0.02216987487485248,0.004,0.0128,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / native,bn,,perplexity,en,0.03014138128384758,-0.048593948979658935,0.10779676809379468,0.432,0.4342,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / parallel,hi,,perplexity,en,-0.20647695427337476,-0.31686669832482783,-0.09008132499340245,0.0,0.001,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / parallel,te,,perplexity,en,-0.2265492103070602,-0.3698462497982856,-0.07403564091434156,0.006,0.0056,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / parallel,bn,,perplexity,en,-0.20690896655268853,-0.31677737071536327,-0.09763499532340911,0.0,0.0006,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / all,hi,,perplexity,en,-0.02253028012361824,-0.10281976117506163,0.056677793536988104,0.592,0.5926,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / all,te,,perplexity,en,-0.060944871669587175,-0.18074454653046346,0.05328825826384909,0.296,0.3036,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / all,bn,,perplexity,en,-0.06652406191520144,-0.14152772734020172,0.005920887103777473,0.1,0.0742,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / native,hi,,perplexity,en,-0.012055763696036337,-0.13289948627173923,0.10272711246611715,0.858,0.8662,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / native,te,,perplexity,en,0.08453990013396673,-0.07501545331528407,0.2162007878895661,0.262,0.2712,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / native,bn,,perplexity,en,-0.025635555555555523,-0.12322556037968481,0.06830628879680518,0.658,0.6166,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / parallel,hi,,perplexity,en,-0.04466651833554158,-0.1549519319178349,0.06051031022623407,0.406,0.411,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / parallel,te,,perplexity,en,-0.24460880209179026,-0.4258816398905625,-0.06726264552901454,0.006,0.0052,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / parallel,bn,,perplexity,en,-0.12790511881552136,-0.2442202377231973,-0.02140077316576582,0.012,0.0178,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / all,hi,,probe_en,en,-0.09172109852192467,-0.15468170579616364,-0.02798445398337957,0.008,0.004,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / all,te,,probe_en,en,-0.060345553424152265,-0.12656442494954917,0.006673930788759178,0.062,0.074,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / all,bn,,probe_en,en,-0.08899755014224442,-0.15492430985918693,-0.02306426645965301,0.006,0.0064,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / native,hi,,probe_en,en,-0.050762830541231985,-0.12764262135312116,0.027429905501664277,0.214,0.2118,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / native,te,,probe_en,en,-0.07302169927713054,-0.15439632623136226,0.010648263023410941,0.094,0.0884,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / native,bn,,probe_en,en,-0.03486184463608921,-0.11486178328621546,0.047000014603474236,0.402,0.3964,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / parallel,hi,,probe_en,en,-0.13697137260624276,-0.2485843913178568,-0.022740468844359242,0.004,0.0194,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / parallel,te,,probe_en,en,-0.1445215368211829,-0.29048103250774865,0.0006077728701823191,0.054,0.051,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) helps / parallel,bn,,probe_en,en,-0.09956995187880185,-0.22635338457561976,0.029180728385394972,0.13,0.1378,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / all,hi,,probe_en,en,-0.034231598616024095,-0.1233874715470492,0.051150261454234305,0.432,0.4368,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / all,te,,probe_en,en,0.1132028770173108,0.02796805431172,0.195072734939898,0.01,0.0102,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / all,bn,,probe_en,en,-0.02119633841066848,-0.0899444580362807,0.04669518315422768,0.554,0.5372,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / native,hi,,probe_en,en,-0.004985590844063026,-0.12685033500041926,0.11231554389737951,0.944,0.9564,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / native,te,,probe_en,en,0.19879788186578973,0.10985500988526505,0.2841492919992225,0.0,0.0,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / native,bn,,probe_en,en,-0.038583111111111124,-0.12957786301349974,0.05222446783423456,0.358,0.412,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / parallel,hi,,probe_en,en,-0.09269603094447998,-0.19701742759410965,0.007681200631706118,0.056,0.07,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / parallel,te,,probe_en,en,-0.008695072603111753,-0.1496164174123939,0.11905025964116443,0.924,0.922,10000,False
+qwen2.5-7b,rq1_diff (AUC Indic - English) cb_wrong / parallel,bn,,probe_en,en,-0.0035208383210114658,-0.09695347849752307,0.08560072236785767,0.942,0.957,10000,False
+llama3.1-8b,paired_tests (acc diff),en,0.1,en_gate+lang_thr,en_only,0.0,0.0,0.0,1.0,1.0,10000,False
+llama3.1-8b,paired_tests (acc diff),en,0.1,full_lang,en_only,0.0,0.0,0.0,1.0,1.0,10000,False
+llama3.1-8b,paired_tests (acc diff),en,0.1,full_lang,en_gate+lang_thr,0.0,0.0,0.0,1.0,1.0,10000,False
+llama3.1-8b,paired_tests (acc diff),en,0.1,pooled+mondrian,pooled+global,-0.006622516556291391,-0.033112582781456956,0.013245033112582781,0.796,0.7882,10000,False
+llama3.1-8b,paired_tests (acc diff),en,0.1,twopart_lang,full_lang,0.0,-0.019867549668874173,0.019867549668874173,1.0,1.0,10000,False
+llama3.1-8b,paired_tests (acc diff),en,0.1,twopart_lang,lang_thr:max_entropy,-0.013245033112582781,-0.046357615894039736,0.019867549668874173,0.552,0.5356,10000,False
+llama3.1-8b,paired_tests (acc diff),en,0.1,twopart_lang_top5,full_lang,0.0,-0.019867549668874173,0.019867549668874173,1.0,1.0,10000,False
+llama3.1-8b,paired_tests (acc diff),hi,0.1,en_gate+lang_thr,en_only,0.006622516556291391,0.0,0.019867549668874173,0.778,0.745,10000,False
+llama3.1-8b,paired_tests (acc diff),hi,0.1,full_lang,en_only,-0.013245033112582781,-0.039735099337748346,0.013245033112582781,0.47,0.46,10000,False
+llama3.1-8b,paired_tests (acc diff),hi,0.1,full_lang,en_gate+lang_thr,-0.019867549668874173,-0.052980132450331126,0.006622516556291391,0.252,0.2482,10000,False
+llama3.1-8b,paired_tests (acc diff),hi,0.1,pooled+mondrian,pooled+global,0.013245033112582781,-0.013245033112582781,0.039735099337748346,0.452,0.4502,10000,False
+llama3.1-8b,paired_tests (acc diff),hi,0.1,twopart_lang,full_lang,0.013245033112582781,0.0,0.033112582781456956,0.302,0.267,10000,False
+llama3.1-8b,paired_tests (acc diff),hi,0.1,twopart_lang,lang_thr:max_entropy,0.013245033112582781,-0.013245033112582781,0.039735099337748346,0.436,0.4508,10000,False
+llama3.1-8b,paired_tests (acc diff),hi,0.1,twopart_lang_top5,full_lang,0.006622516556291391,0.0,0.019867549668874173,0.73,0.7226,10000,False
+llama3.1-8b,paired_tests (acc diff),te,0.1,en_gate+lang_thr,en_only,0.013245033112582781,0.0,0.033112582781456956,0.288,0.2722,10000,False
+llama3.1-8b,paired_tests (acc diff),te,0.1,full_lang,en_only,0.0,-0.019867549668874173,0.019867549668874173,1.0,1.0,10000,False
+llama3.1-8b,paired_tests (acc diff),te,0.1,full_lang,en_gate+lang_thr,-0.013245033112582781,-0.039735099337748346,0.013245033112582781,0.458,0.4408,10000,False
+llama3.1-8b,paired_tests (acc diff),te,0.1,pooled+mondrian,pooled+global,-0.006622516556291391,-0.033112582781456956,0.019867549668874173,0.85,0.8274,10000,False
+llama3.1-8b,paired_tests (acc diff),te,0.1,twopart_lang,full_lang,0.0,0.0,0.0,1.0,1.0,10000,False
+llama3.1-8b,paired_tests (acc diff),te,0.1,twopart_lang,lang_thr:max_entropy,-0.006622516556291391,-0.039735099337748346,0.026490066225165563,0.858,0.8526,10000,False
+llama3.1-8b,paired_tests (acc diff),te,0.1,twopart_lang_top5,full_lang,0.019867549668874173,0.0,0.046357615894039736,0.104,0.0956,10000,False
+llama3.1-8b,paired_tests (acc diff),bn,0.1,en_gate+lang_thr,en_only,0.006622516556291391,0.0,0.019867549668874173,0.77,0.7294,10000,False
+llama3.1-8b,paired_tests (acc diff),bn,0.1,full_lang,en_only,0.019867549668874173,-0.006622516556291391,0.052980132450331126,0.22,0.234,10000,False
+llama3.1-8b,paired_tests (acc diff),bn,0.1,full_lang,en_gate+lang_thr,0.013245033112582781,-0.013245033112582781,0.039735099337748346,0.43,0.4404,10000,False
+llama3.1-8b,paired_tests (acc diff),bn,0.1,pooled+mondrian,pooled+global,0.006622516556291391,0.0,0.019867549668874173,0.718,0.7398,10000,False
+llama3.1-8b,paired_tests (acc diff),bn,0.1,twopart_lang,full_lang,-0.006622516556291391,-0.033112582781456956,0.013245033112582781,0.758,0.7678,10000,False
+llama3.1-8b,paired_tests (acc diff),bn,0.1,twopart_lang,lang_thr:max_entropy,-0.006622516556291391,-0.039735099337748346,0.019867549668874173,0.83,0.8282,10000,False
+llama3.1-8b,paired_tests (acc diff),bn,0.1,twopart_lang_top5,full_lang,-0.019867549668874173,-0.046357615894039736,0.0,0.102,0.0952,10000,False
+llama3.1-8b,paired_tests (acc diff),en,0.2,en_gate+lang_thr,en_only,0.0,0.0,0.0,1.0,1.0,10000,False
+llama3.1-8b,paired_tests (acc diff),en,0.2,full_lang,en_only,0.0,0.0,0.0,1.0,1.0,10000,False
+llama3.1-8b,paired_tests (acc diff),en,0.2,full_lang,en_gate+lang_thr,0.0,0.0,0.0,1.0,1.0,10000,False
+llama3.1-8b,paired_tests (acc diff),en,0.2,pooled+mondrian,pooled+global,0.006622516556291391,-0.033112582781456956,0.046357615894039736,0.846,0.8632,10000,False
+llama3.1-8b,paired_tests (acc diff),en,0.2,twopart_lang,full_lang,-0.006622516556291391,-0.039735099337748346,0.026490066225165563,0.874,0.8776,10000,False
+llama3.1-8b,paired_tests (acc diff),en,0.2,twopart_lang,lang_thr:max_entropy,-0.019867549668874173,-0.059602649006622516,0.019867549668874173,0.4,0.4082,10000,False
+llama3.1-8b,paired_tests (acc diff),en,0.2,twopart_lang_top5,full_lang,0.006622516556291391,-0.039735099337748346,0.046357615894039736,0.882,0.8626,10000,False
+llama3.1-8b,paired_tests (acc diff),hi,0.2,en_gate+lang_thr,en_only,0.019867549668874173,-0.006622516556291391,0.046357615894039736,0.312,0.2376,10000,False
+llama3.1-8b,paired_tests (acc diff),hi,0.2,full_lang,en_only,-0.026490066225165563,-0.06622516556291391,0.006622516556291391,0.196,0.1958,10000,False
+llama3.1-8b,paired_tests (acc diff),hi,0.2,full_lang,en_gate+lang_thr,-0.046357615894039736,-0.08609271523178808,-0.013245033112582781,0.014,0.0136,10000,False
+llama3.1-8b,paired_tests (acc diff),hi,0.2,pooled+mondrian,pooled+global,-0.019867549668874173,-0.046357615894039736,0.0,0.12,0.1,10000,False
+llama3.1-8b,paired_tests (acc diff),hi,0.2,twopart_lang,full_lang,0.0,-0.033112582781456956,0.033112582781456956,1.0,1.0,10000,False
+llama3.1-8b,paired_tests (acc diff),hi,0.2,twopart_lang,lang_thr:max_entropy,-0.033112582781456956,-0.0728476821192053,0.006622516556291391,0.112,0.1158,10000,False
+llama3.1-8b,paired_tests (acc diff),hi,0.2,twopart_lang_top5,full_lang,0.006622516556291391,-0.026490066225165563,0.039735099337748346,0.87,0.8336,10000,False
+llama3.1-8b,paired_tests (acc diff),te,0.2,en_gate+lang_thr,en_only,0.0,0.0,0.0,1.0,1.0,10000,False
+llama3.1-8b,paired_tests (acc diff),te,0.2,full_lang,en_only,0.0,-0.039735099337748346,0.039735099337748346,1.0,1.0,10000,False
+llama3.1-8b,paired_tests (acc diff),te,0.2,full_lang,en_gate+lang_thr,0.0,-0.039735099337748346,0.039735099337748346,1.0,1.0,10000,False
+llama3.1-8b,paired_tests (acc diff),te,0.2,pooled+mondrian,pooled+global,0.006622516556291391,0.0,0.019867549668874173,0.752,0.7532,10000,False
+llama3.1-8b,paired_tests (acc diff),te,0.2,twopart_lang,full_lang,0.019867549668874173,-0.013245033112582781,0.052980132450331126,0.352,0.3394,10000,False
+llama3.1-8b,paired_tests (acc diff),te,0.2,twopart_lang,lang_thr:max_entropy,0.019867549668874173,-0.019867549668874173,0.059602649006622516,0.368,0.3932,10000,False
+llama3.1-8b,paired_tests (acc diff),te,0.2,twopart_lang_top5,full_lang,0.013245033112582781,-0.026490066225165563,0.052980132450331126,0.664,0.6358,10000,False
+llama3.1-8b,paired_tests (acc diff),bn,0.2,en_gate+lang_thr,en_only,0.026490066225165563,-0.006622516556291391,0.059602649006622516,0.132,0.1302,10000,False
+llama3.1-8b,paired_tests (acc diff),bn,0.2,full_lang,en_only,0.039735099337748346,-0.006622516556291391,0.08609271523178808,0.104,0.1012,10000,False
+llama3.1-8b,paired_tests (acc diff),bn,0.2,full_lang,en_gate+lang_thr,0.013245033112582781,-0.019867549668874173,0.052980132450331126,0.55,0.5902,10000,False
+llama3.1-8b,paired_tests (acc diff),bn,0.2,pooled+mondrian,pooled+global,0.0,0.0,0.0,1.0,1.0,10000,False
+llama3.1-8b,paired_tests (acc diff),bn,0.2,twopart_lang,full_lang,0.0,-0.026490066225165563,0.026490066225165563,1.0,1.0,10000,False
+llama3.1-8b,paired_tests (acc diff),bn,0.2,twopart_lang,lang_thr:max_entropy,-0.033112582781456956,-0.06622516556291391,-0.006622516556291391,0.018,0.0118,10000,False
+llama3.1-8b,paired_tests (acc diff),bn,0.2,twopart_lang_top5,full_lang,-0.013245033112582781,-0.046357615894039736,0.019867549668874173,0.502,0.551,10000,False
+llama3.1-8b,paired_tests (acc diff),en,0.3,en_gate+lang_thr,en_only,0.0,0.0,0.0,1.0,1.0,10000,False
+llama3.1-8b,paired_tests (acc diff),en,0.3,full_lang,en_only,0.0,0.0,0.0,1.0,1.0,10000,False
+llama3.1-8b,paired_tests (acc diff),en,0.3,full_lang,en_gate+lang_thr,0.0,0.0,0.0,1.0,1.0,10000,False
+llama3.1-8b,paired_tests (acc diff),en,0.3,pooled+mondrian,pooled+global,0.019867549668874173,-0.006622516556291391,0.052980132450331126,0.272,0.2438,10000,False
+llama3.1-8b,paired_tests (acc diff),en,0.3,twopart_lang,full_lang,-0.006622516556291391,-0.039735099337748346,0.019867549668874173,0.856,0.8468,10000,False
+llama3.1-8b,paired_tests (acc diff),en,0.3,twopart_lang,lang_thr:max_entropy,0.0,-0.046357615894039736,0.046357615894039736,1.0,1.0,10000,False
+llama3.1-8b,paired_tests (acc diff),en,0.3,twopart_lang_top5,full_lang,0.006622516556291391,-0.013245033112582781,0.033112582781456956,0.748,0.7754,10000,False
+llama3.1-8b,paired_tests (acc diff),hi,0.3,en_gate+lang_thr,en_only,-0.013245033112582781,-0.033112582781456956,0.0,0.256,0.2684,10000,False
+llama3.1-8b,paired_tests (acc diff),hi,0.3,full_lang,en_only,0.006622516556291391,-0.039735099337748346,0.052980132450331126,0.942,0.8936,10000,False
+llama3.1-8b,paired_tests (acc diff),hi,0.3,full_lang,en_gate+lang_thr,0.019867549668874173,-0.026490066225165563,0.06622516556291391,0.506,0.4814,10000,False
+llama3.1-8b,paired_tests (acc diff),hi,0.3,pooled+mondrian,pooled+global,-0.039735099337748346,-0.0728476821192053,-0.013245033112582781,0.012,0.0048,10000,False
+llama3.1-8b,paired_tests (acc diff),hi,0.3,twopart_lang,full_lang,0.0,-0.039735099337748346,0.039735099337748346,1.0,1.0,10000,False
+llama3.1-8b,paired_tests (acc diff),hi,0.3,twopart_lang,lang_thr:max_entropy,-0.019867549668874173,-0.06622516556291391,0.026490066225165563,0.476,0.4848,10000,False
+llama3.1-8b,paired_tests (acc diff),hi,0.3,twopart_lang_top5,full_lang,-0.006622516556291391,-0.046357615894039736,0.039735099337748346,0.88,0.8888,10000,False
+llama3.1-8b,paired_tests (acc diff),te,0.3,en_gate+lang_thr,en_only,0.0,0.0,0.0,1.0,1.0,10000,False
+llama3.1-8b,paired_tests (acc diff),te,0.3,full_lang,en_only,0.006622516556291391,-0.039735099337748346,0.052980132450331126,0.888,0.9068,10000,False
+llama3.1-8b,paired_tests (acc diff),te,0.3,full_lang,en_gate+lang_thr,0.006622516556291391,-0.039735099337748346,0.052980132450331126,0.888,0.9068,10000,False
+llama3.1-8b,paired_tests (acc diff),te,0.3,pooled+mondrian,pooled+global,0.033112582781456956,0.006622516556291391,0.06622516556291391,0.012,0.014,10000,False
+llama3.1-8b,paired_tests (acc diff),te,0.3,twopart_lang,full_lang,0.026490066225165563,-0.006622516556291391,0.06622516556291391,0.198,0.209,10000,False
+llama3.1-8b,paired_tests (acc diff),te,0.3,twopart_lang,lang_thr:max_entropy,0.052980132450331126,0.013245033112582781,0.09271523178807947,0.008,0.0092,10000,False
+llama3.1-8b,paired_tests (acc diff),te,0.3,twopart_lang_top5,full_lang,0.006622516556291391,-0.039735099337748346,0.052980132450331126,0.938,0.8914,10000,False
+llama3.1-8b,paired_tests (acc diff),bn,0.3,en_gate+lang_thr,en_only,0.019867549668874173,-0.006622516556291391,0.052980132450331126,0.244,0.2416,10000,False
+llama3.1-8b,paired_tests (acc diff),bn,0.3,full_lang,en_only,0.059602649006622516,0.013245033112582781,0.11258278145695365,0.032,0.022,10000,False
+llama3.1-8b,paired_tests (acc diff),bn,0.3,full_lang,en_gate+lang_thr,0.039735099337748346,-0.013245033112582781,0.09271523178807947,0.174,0.1678,10000,False
+llama3.1-8b,paired_tests (acc diff),bn,0.3,pooled+mondrian,pooled+global,0.013245033112582781,0.0,0.033112582781456956,0.296,0.263,10000,False
+llama3.1-8b,paired_tests (acc diff),bn,0.3,twopart_lang,full_lang,0.013245033112582781,-0.019867549668874173,0.046357615894039736,0.57,0.541,10000,False
+llama3.1-8b,paired_tests (acc diff),bn,0.3,twopart_lang,lang_thr:max_entropy,0.0,-0.039735099337748346,0.039735099337748346,1.0,1.0,10000,False
+llama3.1-8b,paired_tests (acc diff),bn,0.3,twopart_lang_top5,full_lang,-0.013245033112582781,-0.059602649006622516,0.033112582781456956,0.664,0.6682,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),en,,gate_lang,max_entropy,0.006953642384105896,-0.016556291390728395,0.029470198675496717,0.59,0.5712,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),en,,gate_en,max_entropy,0.006953642384105896,-0.01589403973509934,0.02947019867549655,0.578,0.5694,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),en,,gate_lang,gate_en,0.0,0.0,0.0,1.0,1.0,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),en,,gate_pooled,gate_en,0.000993377483443747,-0.01192052980132441,0.013245033112582849,0.9,0.8912,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),en,,probe_en,max_entropy,0.006291390728476842,-0.014238410596026542,0.02913907284768208,0.56,0.5294,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),en,,gate_lang,gate_lang_no_bm25,0.0066225165562913135,-0.010927152317880773,0.02251655629139071,0.43,0.4498,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),en,,gate_lang,gate_lang_no_question,-0.0039735099337749324,-0.018211920529801195,0.007284768211920589,0.538,0.5338,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),en,,gate_lang,gate_lang_no_bm25+question,-0.0026490066225166586,-0.023841059602648984,0.015894039735099286,0.726,0.7126,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),en,,twopart_lang,gate_lang,0.004635761589404042,-0.006953642384105951,0.01721854304635767,0.424,0.4212,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),en,,twopart_lang,max_entropy,0.011589403973509937,-0.0112582781456953,0.033112582781456956,0.29,0.303,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),en,,twopart_lang_top5,gate_lang,0.00364238410596035,-0.009602649006622554,0.016887417218543088,0.614,0.6224,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),hi,,gate_lang,max_entropy,0.019205298013244998,-0.007615894039735008,0.04701986754966886,0.18,0.1614,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),hi,,gate_en,max_entropy,0.024172185430463622,0.00033112582781463643,0.04735099337748355,0.052,0.0466,10000,True
+llama3.1-8b,paired_auc_tests (budget-AUC diff),hi,,gate_lang,gate_en,-0.004966887417218624,-0.028145695364238332,0.01721854304635767,0.732,0.7106,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),hi,,gate_pooled,gate_en,0.005298013245033095,-0.009933774834437081,0.020860927152317854,0.502,0.4994,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),hi,,probe_en,max_entropy,-0.007615894039735116,-0.032119205298013154,0.017218543046357615,0.584,0.579,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),hi,,gate_lang,gate_lang_no_xling,0.0,-0.009271523178807917,0.008278145695364171,0.996,0.9916,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),hi,,gate_lang,gate_lang_no_bm25,0.011258278145695355,-0.0023178807947019098,0.025496688741721896,0.126,0.1102,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),hi,,gate_lang,gate_lang_no_question,0.0006622516556290536,-0.011258278145695355,0.012913907284768156,0.816,0.8512,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),hi,,gate_lang,gate_lang_no_bm25+question,0.020198675496688634,-0.004966887417218513,0.04437086092715231,0.134,0.1142,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),hi,,twopart_lang,gate_lang,0.0029801324503311855,-0.01125827814569541,0.01655629139072845,0.732,0.726,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),hi,,twopart_lang,max_entropy,0.022185430463576183,-0.005298013245033095,0.04933774834437088,0.138,0.1122,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),hi,,twopart_lang_top5,gate_lang,-0.009271523178807917,-0.025836092715231886,0.0076158940397350605,0.238,0.2592,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),te,,gate_lang,max_entropy,0.020529801324503272,-0.006953642384106007,0.04735099337748344,0.156,0.1412,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),te,,gate_en,max_entropy,0.021854304635761546,-0.002649006622516603,0.044701986754966894,0.102,0.0824,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),te,,gate_lang,gate_en,-0.0013245033112582738,-0.02251655629139071,0.01987582781456946,0.882,0.9258,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),te,,gate_pooled,gate_en,0.0,-0.011258278145695355,0.01125827814569541,0.97,0.9918,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),te,,probe_en,max_entropy,0.0006622516556291647,-0.015231788079470232,0.016556291390728478,0.974,0.9934,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),te,,gate_lang,gate_lang_no_xling,0.0003311258278145268,-0.001655629139072884,0.0016556291390728561,1.0,1.0,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),te,,gate_lang,gate_lang_no_bm25,0.0235099337748344,0.007284768211920534,0.041721854304635736,0.006,0.0028,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),te,,gate_lang,gate_lang_no_question,0.0009933774834436915,-0.017218543046357615,0.01721854304635767,0.98,0.9884,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),te,,gate_lang,gate_lang_no_bm25+question,0.014569536423841012,-0.009271523178807972,0.03642384105960267,0.256,0.24,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),te,,twopart_lang,gate_lang,0.0006622516556291647,-0.01655629139072845,0.01953642384105958,0.914,0.9092,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),te,,twopart_lang,max_entropy,0.021192052980132436,0.0,0.04271523178807951,0.044,0.0504,10000,True
+llama3.1-8b,paired_auc_tests (budget-AUC diff),te,,twopart_lang_top5,gate_lang,-0.005960264900662204,-0.0301324503311258,0.0188741721854305,0.602,0.6174,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),bn,,gate_lang,max_entropy,0.008609271523178808,-0.008278145695364227,0.025165562913907313,0.352,0.3462,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),bn,,gate_en,max_entropy,-0.010927152317880717,-0.03278145695364243,0.009271523178807972,0.266,0.2666,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),bn,,gate_lang,gate_en,0.019536423841059525,0.00298013245033113,0.036754966887417195,0.02,0.0232,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),bn,,gate_pooled,gate_en,0.012913907284768211,0.0003311258278145268,0.026490066225165643,0.05,0.0456,10000,True
+llama3.1-8b,paired_auc_tests (budget-AUC diff),bn,,probe_en,max_entropy,-0.0314569536423841,-0.05629139072847683,-0.00596026490066226,0.016,0.0162,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),bn,,gate_lang,gate_lang_no_xling,0.0066225165562913135,-0.0009933774834436915,0.013907284768211958,0.106,0.0938,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),bn,,gate_lang,gate_lang_no_bm25,-0.0013245033112583293,-0.013915562913907366,0.010596026490066246,0.796,0.8082,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),bn,,gate_lang,gate_lang_no_question,-0.001986754966887383,-0.008609271523178808,0.0033112582781457123,0.39,0.3986,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),bn,,gate_lang,gate_lang_no_bm25+question,0.001986754966887383,-0.01423841059602654,0.01788079470198667,0.878,0.8368,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),bn,,twopart_lang,gate_lang,0.0006622516556292202,-0.01026490066225172,0.01192052980132452,0.958,0.9626,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),bn,,twopart_lang,max_entropy,0.009271523178808028,-0.011258278145695301,0.028476821192052915,0.396,0.393,10000,False
+llama3.1-8b,paired_auc_tests (budget-AUC diff),bn,,twopart_lang_top5,gate_lang,-0.0056291390728476776,-0.01623344370860933,0.005629139072847679,0.306,0.3272,10000,False
+llama3.1-8b,baseline_tests (acc diff),en,0.2,dragin,always_rag,0.019867549668874173,-0.033112582781456956,0.0728476821192053,0.554,0.5424,10000,False
+llama3.1-8b,baseline_tests (acc diff),en,0.2,dragin,max_entropy@matched_budget,0.039735099337748346,0.006622516556291391,0.07947019867549669,0.036,0.0356,10000,False
+llama3.1-8b,baseline_tests (acc diff),en,0.2,dragin,LAG full_lang (alpha=0.2),0.026490066225165563,-0.019867549668874173,0.0728476821192053,0.35,0.357,10000,False
+llama3.1-8b,baseline_tests (acc diff),en,0.2,flare,always_rag,0.039735099337748346,-0.019867549668874173,0.09933774834437085,0.204,0.2114,10000,False
+llama3.1-8b,baseline_tests (acc diff),en,0.2,flare,max_entropy@matched_budget,0.026490066225165563,-0.026490066225165563,0.07947019867549669,0.34,0.3726,10000,False
+llama3.1-8b,baseline_tests (acc diff),en,0.2,flare,LAG full_lang (alpha=0.2),0.046357615894039736,-0.006622516556291391,0.10596026490066225,0.126,0.1328,10000,False
+llama3.1-8b,baseline_tests (acc diff),hi,0.2,dragin,always_rag,-0.006622516556291391,-0.059602649006622516,0.046357615894039736,0.984,0.9012,10000,False
+llama3.1-8b,baseline_tests (acc diff),hi,0.2,dragin,max_entropy@matched_budget,-0.013245033112582781,-0.052980132450331126,0.026490066225165563,0.66,0.6368,10000,False
+llama3.1-8b,baseline_tests (acc diff),hi,0.2,dragin,LAG full_lang (alpha=0.2),0.019867549668874173,-0.033112582781456956,0.0728476821192053,0.546,0.5462,10000,False
+llama3.1-8b,baseline_tests (acc diff),hi,0.2,flare,always_rag,0.019867549668874173,-0.019867549668874173,0.059602649006622516,0.42,0.3978,10000,False
+llama3.1-8b,baseline_tests (acc diff),hi,0.2,flare,max_entropy@matched_budget,0.019867549668874173,-0.019867549668874173,0.059602649006622516,0.406,0.401,10000,False
+llama3.1-8b,baseline_tests (acc diff),hi,0.2,flare,LAG full_lang (alpha=0.2),0.046357615894039736,0.0,0.09933774834437085,0.07,0.083,10000,False
+llama3.1-8b,baseline_tests (acc diff),te,0.2,dragin,always_rag,-0.07947019867549669,-0.1456953642384106,-0.013245033112582781,0.02,0.027,10000,False
+llama3.1-8b,baseline_tests (acc diff),te,0.2,dragin,max_entropy@matched_budget,-0.019867549668874173,-0.0728476821192053,0.033112582781456956,0.54,0.5592,10000,False
+llama3.1-8b,baseline_tests (acc diff),te,0.2,dragin,LAG full_lang (alpha=0.2),-0.0728476821192053,-0.13245033112582782,-0.013245033112582781,0.024,0.0246,10000,False
+llama3.1-8b,baseline_tests (acc diff),te,0.2,flare,always_rag,-0.07947019867549669,-0.152317880794702,-0.006622516556291391,0.028,0.0384,10000,False
+llama3.1-8b,baseline_tests (acc diff),te,0.2,flare,max_entropy@matched_budget,-0.08609271523178808,-0.15894039735099338,-0.013245033112582781,0.014,0.0226,10000,False
+llama3.1-8b,baseline_tests (acc diff),te,0.2,flare,LAG full_lang (alpha=0.2),-0.0728476821192053,-0.1390728476821192,-0.006622516556291391,0.03,0.0376,10000,False
+llama3.1-8b,baseline_tests (acc diff),bn,0.2,dragin,always_rag,-0.1390728476821192,-0.21208609271523163,-0.06622516556291391,0.0,0.0002,10000,False
+llama3.1-8b,baseline_tests (acc diff),bn,0.2,dragin,max_entropy@matched_budget,-0.019867549668874173,-0.06622516556291391,0.026490066225165563,0.514,0.4858,10000,False
+llama3.1-8b,baseline_tests (acc diff),bn,0.2,dragin,LAG full_lang (alpha=0.2),-0.12582781456953643,-0.1986754966887417,-0.059602649006622516,0.0,0.0006,10000,False
+llama3.1-8b,baseline_tests (acc diff),bn,0.2,flare,always_rag,-0.059602649006622516,-0.12582781456953643,0.006622516556291391,0.08,0.0794,10000,False
+llama3.1-8b,baseline_tests (acc diff),bn,0.2,flare,max_entropy@matched_budget,-0.0728476821192053,-0.13245033112582782,-0.013245033112582781,0.018,0.0228,10000,False
+llama3.1-8b,baseline_tests (acc diff),bn,0.2,flare,LAG full_lang (alpha=0.2),-0.046357615894039736,-0.11258278145695365,0.019867549668874173,0.218,0.188,10000,False
+llama3.1-8b,adaptive_rag_tests (acc diff),en,0.2,adaptive_rag,always_rag,0.033112582781456956,0.0,0.06622516556291391,0.056,0.0652,10000,False
+llama3.1-8b,adaptive_rag_tests (acc diff),en,0.2,adaptive_rag,max_entropy@matched_budget,0.019867549668874173,-0.013245033112582781,0.052980132450331126,0.308,0.3256,10000,False
+llama3.1-8b,adaptive_rag_tests (acc diff),en,0.2,adaptive_rag,LAG full_lang (alpha=0.2),0.039735099337748346,0.006622516556291391,0.07947019867549669,0.032,0.032,10000,False
+llama3.1-8b,adaptive_rag_tests (acc diff),en,0.2,adaptive_rag,max_entropy lang_thr (alpha=0.2),0.026490066225165563,0.0,0.059602649006622516,0.124,0.1294,10000,False
+llama3.1-8b,adaptive_rag_tests (acc diff),hi,0.2,adaptive_rag,always_rag,-0.006622516556291391,-0.039735099337748346,0.026490066225165563,0.862,0.8536,10000,False
+llama3.1-8b,adaptive_rag_tests (acc diff),hi,0.2,adaptive_rag,max_entropy@matched_budget,-0.006622516556291391,-0.039735099337748346,0.026490066225165563,0.824,0.834,10000,False
+llama3.1-8b,adaptive_rag_tests (acc diff),hi,0.2,adaptive_rag,LAG full_lang (alpha=0.2),0.019867549668874173,-0.033112582781456956,0.0728476821192053,0.534,0.51,10000,False
+llama3.1-8b,adaptive_rag_tests (acc diff),hi,0.2,adaptive_rag,max_entropy lang_thr (alpha=0.2),-0.013245033112582781,-0.052980132450331126,0.026490066225165563,0.604,0.5762,10000,False
+llama3.1-8b,adaptive_rag_tests (acc diff),te,0.2,adaptive_rag,always_rag,0.006622516556291391,-0.033112582781456956,0.046357615894039736,0.854,0.8606,10000,False
+llama3.1-8b,adaptive_rag_tests (acc diff),te,0.2,adaptive_rag,max_entropy@matched_budget,0.019867549668874173,-0.013245033112582781,0.052980132450331126,0.302,0.3228,10000,False
+llama3.1-8b,adaptive_rag_tests (acc diff),te,0.2,adaptive_rag,LAG full_lang (alpha=0.2),0.013245033112582781,-0.033112582781456956,0.059602649006622516,0.694,0.6708,10000,False
+llama3.1-8b,adaptive_rag_tests (acc diff),te,0.2,adaptive_rag,max_entropy lang_thr (alpha=0.2),0.013245033112582781,-0.019867549668874173,0.046357615894039736,0.502,0.528,10000,False
+llama3.1-8b,adaptive_rag_tests (acc diff),bn,0.2,adaptive_rag,always_rag,-0.026490066225165563,-0.059602649006622516,0.0,0.132,0.1294,10000,False
+llama3.1-8b,adaptive_rag_tests (acc diff),bn,0.2,adaptive_rag,max_entropy@matched_budget,-0.039735099337748346,-0.07947019867549669,-0.006622516556291391,0.03,0.0322,10000,False
+llama3.1-8b,adaptive_rag_tests (acc diff),bn,0.2,adaptive_rag,LAG full_lang (alpha=0.2),-0.013245033112582781,-0.06622516556291391,0.039735099337748346,0.656,0.7116,10000,False
+llama3.1-8b,adaptive_rag_tests (acc diff),bn,0.2,adaptive_rag,max_entropy lang_thr (alpha=0.2),-0.046357615894039736,-0.09271523178807947,-0.006622516556291391,0.034,0.0424,10000,False
+llama3.1-8b,adaptive_rag budget-AUC diff vs max entropy,en,,base_adaptive_rag,max_entropy,0.017549668874172142,-0.0056291390728476776,0.043377483443708564,0.12,0.1374,10000,False
+llama3.1-8b,adaptive_rag budget-AUC diff vs max entropy,hi,,base_adaptive_rag,max_entropy,-0.0006622516556291647,-0.023841059602648984,0.02317880794701993,0.972,1.0,10000,False
+llama3.1-8b,adaptive_rag budget-AUC diff vs max entropy,te,,base_adaptive_rag,max_entropy,0.0013245033112582738,-0.01655629139072845,0.01887417218543047,0.944,0.8896,10000,False
+llama3.1-8b,adaptive_rag budget-AUC diff vs max entropy,bn,,base_adaptive_rag,max_entropy,-0.03543046357615898,-0.064569536423841,-0.008940397350993334,0.014,0.0104,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / all,hi,,max_entropy,en,-0.1040716715288248,-0.16510795549911395,-0.04420950576916931,0.002,0.0016,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / all,te,,max_entropy,en,-0.03896833476613948,-0.10479945783201633,0.02636042532617451,0.234,0.2386,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / all,bn,,max_entropy,en,-0.027687141352380817,-0.0895837868451872,0.03231428247622967,0.364,0.378,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / native,hi,,max_entropy,en,-0.033345618383607833,-0.11377057640068027,0.04680700878762773,0.406,0.4168,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / native,te,,max_entropy,en,-0.04836642914296718,-0.13209468547041148,0.031900569154881986,0.246,0.2364,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / native,bn,,max_entropy,en,0.09627861326456189,0.01583041071636398,0.17616170242508966,0.014,0.0192,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / parallel,hi,,max_entropy,en,-0.16656889443349543,-0.28354944289813255,-0.05106988759013628,0.002,0.0062,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / parallel,te,,max_entropy,en,-0.1659625992838567,-0.30269262730642815,-0.024738100579219664,0.036,0.0214,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / parallel,bn,,max_entropy,en,-0.24250325694254404,-0.34693653645258793,-0.13584618146082716,0.0,0.0,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / all,hi,,max_entropy,en,0.03615761025157738,-0.014451838799590229,0.08634723161340004,0.15,0.1742,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / all,te,,max_entropy,en,0.09508429245110206,0.047231441612705115,0.14136847771413638,0.0,0.0,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / all,bn,,max_entropy,en,0.034931108843262226,-0.013741887293191153,0.08378583453834973,0.166,0.1708,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / native,hi,,max_entropy,en,0.03889113054575477,-0.033371725011316904,0.10933628249792393,0.292,0.2846,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / native,te,,max_entropy,en,0.11907757143934794,0.05209715722507831,0.18512321554814298,0.0,0.0006,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / native,bn,,max_entropy,en,0.04493131070376899,-0.023991474360873954,0.11122177907748589,0.184,0.1896,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / parallel,hi,,max_entropy,en,0.023060762375278543,-0.03954145363021538,0.08323399611987486,0.456,0.4516,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / parallel,te,,max_entropy,en,0.04458449788418728,-0.014755424502274487,0.10194969683376388,0.124,0.14,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / parallel,bn,,max_entropy,en,0.02431508541299421,-0.029209630953562146,0.07728454099906486,0.39,0.3534,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / all,hi,,mean_entropy,en,-0.10020374572809676,-0.16038825945928745,-0.04165798605721416,0.002,0.0016,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / all,te,,mean_entropy,en,-0.041622924729775024,-0.10499974037567436,0.020919897711575194,0.204,0.1958,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / all,bn,,mean_entropy,en,-0.06747185544291867,-0.12711145400651197,-0.006440069550070441,0.028,0.0324,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / native,hi,,mean_entropy,en,-0.018804279470556517,-0.09668133680989775,0.059918713546931214,0.648,0.6356,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / native,te,,mean_entropy,en,-0.006404171239259404,-0.08817909538605823,0.07180101891989302,0.874,0.8718,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / native,bn,,mean_entropy,en,0.03862831778032283,-0.04200570467796557,0.11772407368537692,0.34,0.3498,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / parallel,hi,,mean_entropy,en,-0.10660787792588566,-0.23267359861518977,0.0142080835101855,0.09,0.0848,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / parallel,te,,mean_entropy,en,-0.16951422467511157,-0.32115778234862696,-0.023983247117069173,0.024,0.0238,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / parallel,bn,,mean_entropy,en,-0.17504589920181168,-0.2749496922273547,-0.07434236974691719,0.0,0.0014,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / all,hi,,mean_entropy,en,0.030232614314600115,-0.01983374261917871,0.07905352892393831,0.248,0.233,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / all,te,,mean_entropy,en,0.04286399369834759,-0.01445607985875216,0.09798523544858545,0.144,0.1398,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / all,bn,,mean_entropy,en,0.02789102650056674,-0.02443440832664759,0.07892015650605981,0.272,0.2924,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / native,hi,,mean_entropy,en,0.04314575357205419,-0.02865153043226858,0.1115150870603773,0.218,0.2252,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / native,te,,mean_entropy,en,0.05578550858490727,-0.02843343434377449,0.1369136916046551,0.204,0.187,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / native,bn,,mean_entropy,en,0.04044089497211234,-0.02925279818469779,0.10940362108179469,0.24,0.2462,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / parallel,hi,,mean_entropy,en,0.017994203881300685,-0.04150790859063079,0.07606124293590277,0.522,0.5334,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / parallel,te,,mean_entropy,en,0.009700999297272639,-0.06400424499217726,0.08009708627898389,0.786,0.7618,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / parallel,bn,,mean_entropy,en,0.018032708051719526,-0.05886010103882133,0.08894903760751649,0.642,0.6054,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / all,hi,,perplexity,en,-0.11420028595079756,-0.17437255283333222,-0.05455342279650745,0.0,0.0002,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / all,te,,perplexity,en,-0.043452791173949956,-0.10688433651635272,0.019595820794592753,0.194,0.1778,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / all,bn,,perplexity,en,-0.07818887955758569,-0.13761773593213614,-0.01785873024691219,0.01,0.0134,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / native,hi,,perplexity,en,-0.02030715999155508,-0.09813953327389857,0.05832404980508076,0.638,0.6078,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / native,te,,perplexity,en,0.0036500307180802327,-0.07669571815404501,0.0812986424197167,0.924,0.9282,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / native,bn,,perplexity,en,0.04089413442782386,-0.03821489852451323,0.11961961666682433,0.288,0.309,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / parallel,hi,,perplexity,en,-0.13898331035665623,-0.25835088950775065,-0.02275309536061051,0.018,0.0216,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / parallel,te,,perplexity,en,-0.19167293883962833,-0.34130302321827427,-0.04360498644584231,0.01,0.012,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / parallel,bn,,perplexity,en,-0.20664394202505393,-0.3060964233673788,-0.1045342011361157,0.0,0.0002,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / all,hi,,perplexity,en,0.04392747821181031,-0.005678295614897539,0.09213897504018262,0.074,0.0812,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / all,te,,perplexity,en,0.06167166507031785,0.007047475029818028,0.11382681955027214,0.036,0.0258,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / all,bn,,perplexity,en,0.03524344039553717,-0.016562787979301427,0.08590396448109623,0.178,0.1798,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / native,hi,,perplexity,en,0.059993775492330426,-0.011311951886858148,0.12727249257847084,0.096,0.096,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / native,te,,perplexity,en,0.08265623349045836,0.0021578974125985423,0.15851878826266338,0.04,0.0454,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / native,bn,,perplexity,en,0.04486439487404226,-0.023547809542141,0.11352611243466053,0.202,0.2002,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / parallel,hi,,perplexity,en,0.028813894539701068,-0.0324056416888494,0.08893975454135107,0.324,0.3482,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / parallel,te,,perplexity,en,0.015944999407732308,-0.05637474343824697,0.08466634623010574,0.666,0.633,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / parallel,bn,,perplexity,en,0.029692872896294964,-0.04205913294831416,0.09616038708743523,0.416,0.3872,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / all,hi,,probe_en,en,-0.15015590976111326,-0.21269058048922418,-0.08604479781583561,0.0,0.0,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / all,te,,probe_en,en,-0.04101001741275079,-0.10740774626397397,0.024125474516422295,0.214,0.2198,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / all,bn,,probe_en,en,-0.12513016385689568,-0.19266067544221555,-0.058764773693826274,0.0,0.0,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / native,hi,,probe_en,en,7.927652579897693e-05,-0.08089392184138872,0.08302269916569294,0.97,0.993,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / native,te,,probe_en,en,0.003918863484274282,-0.07518064358791354,0.08223852607796472,0.968,0.937,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / native,bn,,probe_en,en,0.017532909218697434,-0.06333805643604791,0.09848881778348788,0.676,0.6764,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / parallel,hi,,probe_en,en,-0.23203401842664773,-0.35023367259230576,-0.11288434219209942,0.0,0.0004,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / parallel,te,,probe_en,en,-0.19281833215213795,-0.35522639517092164,-0.03803788580741099,0.012,0.016,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) helps / parallel,bn,,probe_en,en,-0.21452229463600792,-0.3276329641121816,-0.10028919817178861,0.002,0.0002,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / all,hi,,probe_en,en,0.06051687745761314,-0.0034868538299726876,0.12260733661205125,0.068,0.062,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / all,te,,probe_en,en,0.1581823344376927,0.1056348671225339,0.2111374088022649,0.0,0.0,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / all,bn,,probe_en,en,0.09972427513003412,0.041321219099819076,0.15620284654036415,0.0,0.0008,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / native,hi,,probe_en,en,0.09385287641067996,0.006345078546301021,0.1784701004932326,0.044,0.0362,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / native,te,,probe_en,en,0.25428176583414974,0.18477971669027113,0.32211187596098884,0.0,0.0,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / native,bn,,probe_en,en,0.1366432566338085,0.05709319847928504,0.21240270623061386,0.0,0.0008,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / parallel,hi,,probe_en,en,0.010706270786915884,-0.06911852227626313,0.09042577533934314,0.842,0.783,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / parallel,te,,probe_en,en,0.009822332415500123,-0.07179904902750457,0.09061674252588602,0.798,0.8002,10000,False
+llama3.1-8b,rq1_diff (AUC Indic - English) cb_wrong / parallel,bn,,probe_en,en,0.04997065286989233,-0.02646464854277363,0.12609945962631433,0.206,0.1968,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),en,0.1,en_gate+lang_thr,en_only,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),en,0.1,full_lang,en_only,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),en,0.1,full_lang,en_gate+lang_thr,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),en,0.1,pooled+mondrian,pooled+global,-0.006622516556291391,-0.033112582781456956,0.013245033112582781,0.782,0.7928,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),en,0.1,twopart_lang,full_lang,0.006622516556291391,-0.013245033112582781,0.033112582781456956,0.79,0.7822,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),en,0.1,twopart_lang,lang_thr:max_entropy,-0.006622516556291391,-0.033112582781456956,0.019867549668874173,0.842,0.8372,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),en,0.1,twopart_lang_top5,full_lang,0.0,-0.019867549668874173,0.019867549668874173,1.0,1.0,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),hi,0.1,en_gate+lang_thr,en_only,0.033112582781456956,0.0,0.06622516556291391,0.072,0.0702,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),hi,0.1,full_lang,en_only,0.006622516556291391,-0.033112582781456956,0.052980132450331126,0.896,0.8756,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),hi,0.1,full_lang,en_gate+lang_thr,-0.026490066225165563,-0.059602649006622516,0.0,0.122,0.122,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),hi,0.1,pooled+mondrian,pooled+global,0.006622516556291391,0.0,0.019867549668874173,0.766,0.7322,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),hi,0.1,twopart_lang,full_lang,0.013245033112582781,-0.013245033112582781,0.039735099337748346,0.432,0.4444,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),hi,0.1,twopart_lang,lang_thr:max_entropy,-0.013245033112582781,-0.039735099337748346,0.013245033112582781,0.42,0.4378,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),hi,0.1,twopart_lang_top5,full_lang,0.033112582781456956,0.006622516556291391,0.06622516556291391,0.012,0.0124,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),te,0.1,en_gate+lang_thr,en_only,0.006622516556291391,0.0,0.019867549668874173,0.706,0.7462,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),te,0.1,full_lang,en_only,0.006622516556291391,0.0,0.019867549668874173,0.706,0.7462,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),te,0.1,full_lang,en_gate+lang_thr,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),te,0.1,pooled+mondrian,pooled+global,0.039735099337748346,0.013245033112582781,0.0728476821192053,0.002,0.0054,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),te,0.1,twopart_lang,full_lang,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),te,0.1,twopart_lang,lang_thr:max_entropy,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),te,0.1,twopart_lang_top5,full_lang,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),bn,0.1,en_gate+lang_thr,en_only,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),bn,0.1,full_lang,en_only,0.006622516556291391,0.0,0.019867549668874173,0.76,0.7524,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),bn,0.1,full_lang,en_gate+lang_thr,0.006622516556291391,0.0,0.019867549668874173,0.76,0.7524,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),bn,0.1,pooled+mondrian,pooled+global,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),bn,0.1,twopart_lang,full_lang,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),bn,0.1,twopart_lang,lang_thr:max_entropy,0.013245033112582781,0.0,0.033112582781456956,0.284,0.2586,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),bn,0.1,twopart_lang_top5,full_lang,-0.006622516556291391,-0.019867549668874173,0.0,0.76,0.7524,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),en,0.2,en_gate+lang_thr,en_only,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),en,0.2,full_lang,en_only,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),en,0.2,full_lang,en_gate+lang_thr,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),en,0.2,pooled+mondrian,pooled+global,-0.033112582781456956,-0.0728476821192053,0.0,0.074,0.0674,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),en,0.2,twopart_lang,full_lang,0.006622516556291391,0.0,0.019867549668874173,0.756,0.7432,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),en,0.2,twopart_lang,lang_thr:max_entropy,-0.026490066225165563,-0.0728476821192053,0.019867549668874173,0.296,0.3058,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),en,0.2,twopart_lang_top5,full_lang,0.039735099337748346,0.006622516556291391,0.07947019867549669,0.036,0.032,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),hi,0.2,en_gate+lang_thr,en_only,0.052980132450331126,0.006622516556291391,0.10596026490066225,0.036,0.0376,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),hi,0.2,full_lang,en_only,0.046357615894039736,-0.006622516556291391,0.09933774834437085,0.108,0.1042,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),hi,0.2,full_lang,en_gate+lang_thr,-0.006622516556291391,-0.046357615894039736,0.033112582781456956,0.868,0.8752,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),hi,0.2,pooled+mondrian,pooled+global,0.059602649006622516,0.026490066225165563,0.09933774834437085,0.0,0.0002,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),hi,0.2,twopart_lang,full_lang,-0.033112582781456956,-0.06622516556291391,-0.006622516556291391,0.018,0.0114,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),hi,0.2,twopart_lang,lang_thr:max_entropy,-0.039735099337748346,-0.08609271523178808,0.0,0.092,0.096,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),hi,0.2,twopart_lang_top5,full_lang,0.006622516556291391,-0.033112582781456956,0.046357615894039736,0.866,0.8746,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),te,0.2,en_gate+lang_thr,en_only,0.013245033112582781,0.0,0.033112582781456956,0.278,0.2696,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),te,0.2,full_lang,en_only,-0.006622516556291391,-0.033112582781456956,0.013245033112582781,0.82,0.781,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),te,0.2,full_lang,en_gate+lang_thr,-0.019867549668874173,-0.046357615894039736,0.0,0.102,0.1024,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),te,0.2,pooled+mondrian,pooled+global,0.033112582781456956,0.006622516556291391,0.06622516556291391,0.018,0.0166,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),te,0.2,twopart_lang,full_lang,0.006622516556291391,0.0,0.019867549668874173,0.742,0.7412,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),te,0.2,twopart_lang,lang_thr:max_entropy,-0.019867549668874173,-0.046357615894039736,0.0,0.08,0.1014,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),te,0.2,twopart_lang_top5,full_lang,0.019867549668874173,-0.006622516556291391,0.052980132450331126,0.238,0.2472,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),bn,0.2,en_gate+lang_thr,en_only,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),bn,0.2,full_lang,en_only,0.006622516556291391,-0.033112582781456956,0.046357615894039736,0.928,0.8618,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),bn,0.2,full_lang,en_gate+lang_thr,0.006622516556291391,-0.033112582781456956,0.046357615894039736,0.928,0.8618,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),bn,0.2,pooled+mondrian,pooled+global,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),bn,0.2,twopart_lang,full_lang,-0.006622516556291391,-0.039735099337748346,0.026490066225165563,0.888,0.8464,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),bn,0.2,twopart_lang,lang_thr:max_entropy,-0.019867549668874173,-0.052980132450331126,0.006622516556291391,0.236,0.2422,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),bn,0.2,twopart_lang_top5,full_lang,0.006622516556291391,-0.019867549668874173,0.033112582781456956,0.772,0.8524,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),en,0.3,en_gate+lang_thr,en_only,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),en,0.3,full_lang,en_only,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),en,0.3,full_lang,en_gate+lang_thr,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),en,0.3,pooled+mondrian,pooled+global,-0.019867549668874173,-0.052980132450331126,0.006622516556291391,0.224,0.2332,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),en,0.3,twopart_lang,full_lang,0.0,-0.019867549668874173,0.019867549668874173,1.0,1.0,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),en,0.3,twopart_lang,lang_thr:max_entropy,-0.033112582781456956,-0.07947019867549669,0.013245033112582781,0.208,0.2042,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),en,0.3,twopart_lang_top5,full_lang,0.026490066225165563,-0.013245033112582781,0.06622516556291391,0.268,0.2598,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),hi,0.3,en_gate+lang_thr,en_only,0.07947019867549669,0.033112582781456956,0.13245033112582782,0.002,0.002,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),hi,0.3,full_lang,en_only,0.052980132450331126,-0.006622516556291391,0.11258278145695365,0.092,0.089,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),hi,0.3,full_lang,en_gate+lang_thr,-0.026490066225165563,-0.07947019867549669,0.026490066225165563,0.352,0.3728,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),hi,0.3,pooled+mondrian,pooled+global,0.019867549668874173,-0.006622516556291391,0.052980132450331126,0.228,0.256,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),hi,0.3,twopart_lang,full_lang,0.006622516556291391,-0.019867549668874173,0.033112582781456956,0.844,0.8362,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),hi,0.3,twopart_lang,lang_thr:max_entropy,-0.033112582781456956,-0.07947019867549669,0.013245033112582781,0.198,0.2016,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),hi,0.3,twopart_lang_top5,full_lang,0.039735099337748346,-0.0001655629139071342,0.08609271523178808,0.116,0.1036,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),te,0.3,en_gate+lang_thr,en_only,0.006622516556291391,0.0,0.019867549668874173,0.676,0.7384,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),te,0.3,full_lang,en_only,-0.006622516556291391,-0.033112582781456956,0.019867549668874173,0.886,0.8286,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),te,0.3,full_lang,en_gate+lang_thr,-0.013245033112582781,-0.039735099337748346,0.013245033112582781,0.478,0.4596,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),te,0.3,pooled+mondrian,pooled+global,0.013245033112582781,0.0,0.033112582781456956,0.274,0.2682,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),te,0.3,twopart_lang,full_lang,0.006622516556291391,-0.013245033112582781,0.033112582781456956,0.812,0.7928,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),te,0.3,twopart_lang,lang_thr:max_entropy,-0.019867549668874173,-0.052980132450331126,0.006622516556291391,0.254,0.2528,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),te,0.3,twopart_lang_top5,full_lang,0.026490066225165563,-0.006622516556291391,0.059602649006622516,0.106,0.1316,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),bn,0.3,en_gate+lang_thr,en_only,-0.019867549668874173,-0.046357615894039736,0.0,0.096,0.0982,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),bn,0.3,full_lang,en_only,0.026490066225165563,-0.019867549668874173,0.0728476821192053,0.308,0.3058,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),bn,0.3,full_lang,en_gate+lang_thr,0.046357615894039736,0.006622516556291391,0.09271523178807947,0.038,0.0384,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),bn,0.3,pooled+mondrian,pooled+global,-0.006622516556291391,-0.019867549668874173,0.0,0.742,0.7492,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),bn,0.3,twopart_lang,full_lang,0.019867549668874173,-0.006622516556291391,0.052980132450331126,0.22,0.2484,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),bn,0.3,twopart_lang,lang_thr:max_entropy,-0.006622516556291391,-0.039735099337748346,0.026490066225165563,0.848,0.862,10000,False
+qwen2.5-1.5b,paired_tests (acc diff),bn,0.3,twopart_lang_top5,full_lang,-0.006622516556291391,-0.039735099337748346,0.026490066225165563,0.872,0.8366,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),en,,gate_lang,max_entropy,-0.018874172185430527,-0.04668874172185425,0.007947019867549698,0.204,0.1836,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),en,,gate_en,max_entropy,-0.018874172185430527,-0.04668874172185433,0.007955298013244941,0.202,0.176,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),en,,gate_lang,gate_en,0.0,0.0,0.0,1.0,1.0,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),en,,gate_pooled,gate_en,0.0019867549668874385,-0.013245033112582766,0.017880794701986696,0.82,0.8042,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),en,,probe_en,max_entropy,-0.0072847682119205615,-0.03675496688741722,0.021854304635761546,0.66,0.644,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),en,,gate_lang,gate_lang_no_bm25,-0.0029801324503311855,-0.02152317880794702,0.01456953642384104,0.776,0.7562,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),en,,gate_lang,gate_lang_no_question,-0.008609271523178835,-0.025165562913907258,0.006953642384105979,0.368,0.3088,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),en,,gate_lang,gate_lang_no_bm25+question,-0.024172185430463594,-0.04801324503311258,-0.0033112582781456568,0.034,0.0254,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),en,,twopart_lang,gate_lang,0.01192052980132452,0.0023178807947019653,0.020860927152317882,0.024,0.0158,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),en,,twopart_lang,max_entropy,-0.006953642384106007,-0.03443708609271526,0.020198675496688773,0.574,0.632,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),en,,twopart_lang_top5,gate_lang,0.013245033112582821,-0.0006622516556291091,0.027814569536423833,0.04,0.0608,10000,True
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),hi,,gate_lang,max_entropy,0.0043046357615894315,-0.029139072847682163,0.03609271523178806,0.842,0.8472,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),hi,,gate_en,max_entropy,0.011920529801324492,-0.019205298013245053,0.04205298013245032,0.472,0.4828,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),hi,,gate_lang,gate_en,-0.0076158940397350605,-0.03543046357615892,0.018874172185430443,0.612,0.5784,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),hi,,gate_pooled,gate_en,-0.007284768211920506,-0.026490066225165587,0.010264900662251636,0.49,0.4408,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),hi,,probe_en,max_entropy,-0.0023178807947019653,-0.03278145695364239,0.027814569536423833,0.824,0.8924,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),hi,,gate_lang,gate_lang_no_xling,-0.00562913907284765,-0.015562913907284787,0.0019867549668874107,0.156,0.1524,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),hi,,gate_lang,gate_lang_no_bm25,0.005298013245033123,-0.006953642384105951,0.016225165562913924,0.42,0.4132,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),hi,,gate_lang,gate_lang_no_question,-0.005960264900662232,-0.020198675496688717,0.00794701986754967,0.374,0.4066,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),hi,,gate_lang,gate_lang_no_bm25+question,0.0043046357615894315,-0.016225165562913896,0.022847682119205265,0.804,0.7606,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),hi,,twopart_lang,gate_lang,-0.0003311258278146101,-0.015562913907284759,0.015231788079470204,0.992,0.9782,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),hi,,twopart_lang,max_entropy,0.003973509933774821,-0.030463576158940395,0.03576158940397353,0.88,0.852,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),hi,,twopart_lang_top5,gate_lang,0.005960264900662204,-0.016887417218543033,0.030132450331125826,0.574,0.6048,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),te,,gate_lang,max_entropy,-0.0062913907284768145,-0.025165562913907293,0.013576158940397348,0.534,0.5412,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),te,,gate_en,max_entropy,-0.007615894039735102,-0.022847682119205293,0.007284768211920527,0.302,0.3476,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),te,,gate_lang,gate_en,0.0013245033112582877,-0.010596026490066225,0.013576158940397348,0.876,0.8626,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),te,,gate_pooled,gate_en,0.004304635761589404,-0.0056291390728476776,0.013576158940397348,0.446,0.4534,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),te,,probe_en,max_entropy,-0.009271523178807944,-0.03178807947019867,0.014238410596026485,0.456,0.4692,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),te,,gate_lang,gate_lang_no_xling,-0.002317880794701986,-0.01192052980132452,0.010596026490066218,0.712,0.6816,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),te,,gate_lang,gate_lang_no_bm25,0.0006622516556291508,-0.009271523178807944,0.0109271523178808,0.892,0.9078,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),te,,gate_lang,gate_lang_no_question,0.0033112582781456984,-0.004304635761589404,0.010596026490066218,0.378,0.332,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),te,,gate_lang,gate_lang_no_bm25+question,0.007615894039735102,-0.0016556291390728561,0.019205298013245033,0.17,0.143,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),te,,twopart_lang,gate_lang,0.0033112582781456984,-0.008278145695364246,0.01523178807947019,0.554,0.5566,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),te,,twopart_lang,max_entropy,-0.002980132450331116,-0.022185430463576163,0.017218543046357608,0.836,0.798,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),te,,twopart_lang_top5,gate_lang,0.007615894039735102,-0.008940397350993369,0.026821192052980128,0.422,0.3988,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),bn,,gate_lang,max_entropy,0.011589403973509924,-0.013245033112582794,0.037417218543046374,0.32,0.3638,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),bn,,gate_en,max_entropy,0.003973509933774821,-0.019205298013245026,0.027814569536423833,0.75,0.758,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),bn,,gate_lang,gate_en,0.007615894039735102,-0.00596026490066226,0.02350993377483443,0.288,0.257,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),bn,,gate_pooled,gate_en,0.00298013245033113,-0.009933774834437081,0.016887417218543047,0.66,0.622,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),bn,,probe_en,max_entropy,0.004635761589403958,-0.016887417218543033,0.02748344370860928,0.688,0.674,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),bn,,gate_lang,gate_lang_no_xling,0.00033112582781456845,-0.0006622516556291369,0.00033112582781458233,1.0,1.0,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),bn,,gate_lang,gate_lang_no_bm25,0.01225165562913906,-0.004635761589403958,0.030794701986754977,0.18,0.1524,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),bn,,gate_lang,gate_lang_no_question,-0.0062913907284768145,-0.017880794701986752,0.005960264900662232,0.35,0.401,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),bn,,gate_lang,gate_lang_no_bm25+question,0.01026490066225165,-0.012251655629139074,0.034437086092715216,0.332,0.3616,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),bn,,twopart_lang,gate_lang,0.013245033112582794,0.00298013245033113,0.022516556291390724,0.006,0.006,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),bn,,twopart_lang,max_entropy,0.024834437086092717,0.002317880794701993,0.04701986754966889,0.012,0.0288,10000,False
+qwen2.5-1.5b,paired_auc_tests (budget-AUC diff),bn,,twopart_lang_top5,gate_lang,-0.002980132450331102,-0.014238410596026485,0.007284768211920534,0.49,0.5156,10000,False
+qwen2.5-1.5b,adaptive_rag_tests (acc diff),en,0.2,adaptive_rag,always_rag,0.0,-0.039735099337748346,0.039735099337748346,1.0,1.0,10000,False
+qwen2.5-1.5b,adaptive_rag_tests (acc diff),en,0.2,adaptive_rag,max_entropy@matched_budget,0.013245033112582781,-0.026490066225165563,0.052980132450331126,0.626,0.6328,10000,False
+qwen2.5-1.5b,adaptive_rag_tests (acc diff),en,0.2,adaptive_rag,LAG full_lang (alpha=0.2),0.033112582781456956,0.0,0.06622516556291391,0.062,0.0614,10000,False
+qwen2.5-1.5b,adaptive_rag_tests (acc diff),en,0.2,adaptive_rag,max_entropy lang_thr (alpha=0.2),0.0,-0.033112582781456956,0.039735099337748346,1.0,1.0,10000,False
+qwen2.5-1.5b,adaptive_rag_tests (acc diff),hi,0.2,adaptive_rag,always_rag,-0.039735099337748346,-0.07947019867549669,0.0,0.086,0.0698,10000,False
+qwen2.5-1.5b,adaptive_rag_tests (acc diff),hi,0.2,adaptive_rag,max_entropy@matched_budget,0.0,-0.046357615894039736,0.046357615894039736,1.0,1.0,10000,False
+qwen2.5-1.5b,adaptive_rag_tests (acc diff),hi,0.2,adaptive_rag,LAG full_lang (alpha=0.2),-0.006622516556291391,-0.052980132450331126,0.039735099337748346,0.944,0.8986,10000,False
+qwen2.5-1.5b,adaptive_rag_tests (acc diff),hi,0.2,adaptive_rag,max_entropy lang_thr (alpha=0.2),-0.013245033112582781,-0.059602649006622516,0.033112582781456956,0.654,0.6624,10000,False
+qwen2.5-1.5b,adaptive_rag_tests (acc diff),te,0.2,adaptive_rag,always_rag,-0.006622516556291391,-0.019867549668874173,0.0,0.758,0.7446,10000,False
+qwen2.5-1.5b,adaptive_rag_tests (acc diff),te,0.2,adaptive_rag,max_entropy@matched_budget,0.0,-0.019867549668874173,0.019867549668874173,1.0,1.0,10000,False
+qwen2.5-1.5b,adaptive_rag_tests (acc diff),te,0.2,adaptive_rag,LAG full_lang (alpha=0.2),0.019867549668874173,-0.006622516556291391,0.052980132450331126,0.254,0.2538,10000,False
+qwen2.5-1.5b,adaptive_rag_tests (acc diff),te,0.2,adaptive_rag,max_entropy lang_thr (alpha=0.2),-0.006622516556291391,-0.019867549668874173,0.0,0.758,0.7446,10000,False
+qwen2.5-1.5b,adaptive_rag_tests (acc diff),bn,0.2,adaptive_rag,always_rag,-0.046357615894039736,-0.08609271523178808,-0.013245033112582781,0.012,0.0152,10000,False
+qwen2.5-1.5b,adaptive_rag_tests (acc diff),bn,0.2,adaptive_rag,max_entropy@matched_budget,-0.019867549668874173,-0.06622516556291391,0.019867549668874173,0.434,0.4472,10000,False
+qwen2.5-1.5b,adaptive_rag_tests (acc diff),bn,0.2,adaptive_rag,LAG full_lang (alpha=0.2),-0.013245033112582781,-0.052980132450331126,0.019867549668874173,0.63,0.584,10000,False
+qwen2.5-1.5b,adaptive_rag_tests (acc diff),bn,0.2,adaptive_rag,max_entropy lang_thr (alpha=0.2),-0.026490066225165563,-0.06622516556291391,0.013245033112582781,0.244,0.258,10000,False
+qwen2.5-1.5b,adaptive_rag budget-AUC diff vs max entropy,en,,base_adaptive_rag,max_entropy,-0.005960264900662288,-0.02980132450331127,0.016887417218543033,0.632,0.6482,10000,False
+qwen2.5-1.5b,adaptive_rag budget-AUC diff vs max entropy,hi,,base_adaptive_rag,max_entropy,-0.003642384105960239,-0.03410596026490065,0.025173841059602582,0.77,0.7658,10000,False
+qwen2.5-1.5b,adaptive_rag budget-AUC diff vs max entropy,te,,base_adaptive_rag,max_entropy,-0.011589403973509937,-0.029139072847682128,0.003311258278145695,0.136,0.1336,10000,False
+qwen2.5-1.5b,adaptive_rag budget-AUC diff vs max entropy,bn,,base_adaptive_rag,max_entropy,-0.00728476821192052,-0.032450331125827805,0.01655629139072845,0.524,0.5258,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / all,hi,,max_entropy,en,-0.08258794254484497,-0.15198707502692155,-0.015357052347027637,0.006,0.0166,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / all,te,,max_entropy,en,-0.10488807231420372,-0.18419000590653342,-0.02427616571763367,0.018,0.0114,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / all,bn,,max_entropy,en,0.0046848246964587,-0.06427724963990207,0.07190815987647506,0.876,0.892,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / native,hi,,max_entropy,en,-0.11276059087376472,-0.19936013295658123,-0.026078617860936855,0.01,0.0114,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / native,te,,max_entropy,en,-0.10411797120990274,-0.2015043279540065,-0.005767499614826614,0.042,0.037,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / native,bn,,max_entropy,en,-0.0012766395075624049,-0.0865204872165637,0.08146518136559443,0.976,0.9778,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / parallel,hi,,max_entropy,en,-0.045088213317062975,-0.1706793266212983,0.07878031230613669,0.41,0.4724,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / parallel,te,,max_entropy,en,0.08244663284985865,-0.05899132363171161,0.21989035418585035,0.23623623623623624,0.22302446851183313,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / parallel,bn,,max_entropy,en,-0.024268491365265543,-0.15000035702350792,0.10089933003913527,0.694,0.7078,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / all,hi,,max_entropy,en,-0.13941941861505946,-0.3002210714418169,0.01429653086446034,0.068,0.0738,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / all,te,,max_entropy,en,-0.15540853752359785,-0.5041399954644363,0.1637295798546565,0.33633633633633636,0.3380112269446672,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / all,bn,,max_entropy,en,-0.12832957771895448,-0.290614960114775,0.019947472019920028,0.096,0.1002,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / native,hi,,max_entropy,en,-0.012356842842923266,-0.26412399507281537,0.18569138335555413,0.9496981891348089,0.9568099638409,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / native,te,,max_entropy,en,-0.5546985699733827,-0.8248127099361517,-0.3274127638528253,0.0,0.0,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / native,bn,,max_entropy,en,-0.14046515707033402,-0.334479608358929,0.04284325151359841,0.128,0.1278,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / parallel,hi,,max_entropy,en,-0.17926035585358602,-0.3854266511416557,0.04043607299605247,0.106,0.0986,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / parallel,te,,max_entropy,en,0.1825778026903152,0.07393506615551036,0.29703049097780376,0.0,0.0006321112515802782,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / parallel,bn,,max_entropy,en,-0.1254427804615782,-0.4993932711549176,0.18925683817404212,0.3910386965376782,0.41710794297352344,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / all,hi,,mean_entropy,en,-0.09245921876079904,-0.16233103690262699,-0.02419452662298425,0.006,0.0074,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / all,te,,mean_entropy,en,-0.012593993811947257,-0.09635586195516206,0.06893744315835741,0.77,0.7578,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / all,bn,,mean_entropy,en,-0.046639226239551856,-0.11388991398065412,0.020955069428293126,0.162,0.175,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / native,hi,,mean_entropy,en,-0.06968261809443893,-0.15419221731805613,0.015643813267205205,0.116,0.1078,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / native,te,,mean_entropy,en,-0.08282590936292744,-0.17810993537391978,0.01816282794526924,0.108,0.1068,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / native,bn,,mean_entropy,en,-0.05005524732975275,-0.1346000824472368,0.035987442289217596,0.25,0.2536,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / parallel,hi,,mean_entropy,en,-0.14790441179267777,-0.2707178467509098,-0.023891582178905697,0.02,0.0176,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / parallel,te,,mean_entropy,en,-0.033572863263016006,-0.29399020234879786,0.2143310534093626,0.7867867867867868,0.777577216205375,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / parallel,bn,,mean_entropy,en,-0.0723177445078973,-0.20340199437910772,0.060474721045706226,0.314,0.2816,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / all,hi,,mean_entropy,en,-0.2444632073644296,-0.46843255232218295,-0.030166786572119623,0.026,0.024,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / all,te,,mean_entropy,en,-0.26674481725094223,-0.6103724144122119,0.06458808798226329,0.12412412412412413,0.11126704089815558,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / all,bn,,mean_entropy,en,-0.22729745555172554,-0.4354981848641852,-0.04045375751234123,0.012,0.0186,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / native,hi,,mean_entropy,en,-0.2055199810745546,-0.6863916233312319,0.15152050958074215,0.31388329979879276,0.31498593812776216,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / native,te,,mean_entropy,en,-0.33318455437293076,-0.8181878030634556,-0.043917606922901975,0.0021141649048625794,0.0037720033528918693,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / native,bn,,mean_entropy,en,-0.22125790046750482,-0.4618197399475634,0.007018814739810254,0.068,0.0582,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / parallel,hi,,mean_entropy,en,-0.23723894400674717,-0.5337909358143416,0.05528818402479288,0.108,0.1074,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / parallel,te,,mean_entropy,en,-0.16178835215906373,-0.7493348168214654,0.19114762768301827,0.6540084388185654,0.6890012642225032,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / parallel,bn,,mean_entropy,en,-0.27957751514081497,-0.7824369753865384,0.09303955715710094,0.15682281059063136,0.16659877800407333,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / all,hi,,perplexity,en,-0.07712386578761798,-0.14665120516972668,-0.008281305871175738,0.028,0.0288,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / all,te,,perplexity,en,0.0057358469057355865,-0.08127831489426601,0.09182050295834684,0.87,0.9048,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / all,bn,,perplexity,en,-0.0815128585073398,-0.14913044753965107,-0.013093137798666077,0.024,0.0218,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / native,hi,,perplexity,en,-0.03859071439593875,-0.126080460785181,0.04703509799376641,0.35,0.3784,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / native,te,,perplexity,en,-0.05205245005008652,-0.15079154059653843,0.05079170552790193,0.32,0.322,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / native,bn,,perplexity,en,-0.07278462709115652,-0.15763604028815184,0.014243740224141124,0.094,0.0986,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / parallel,hi,,perplexity,en,-0.15574238369510174,-0.2756363391114789,-0.0387719549308739,0.012,0.01,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / parallel,te,,perplexity,en,-0.056101469195696696,-0.3032509304443118,0.18056883135308782,0.6466466466466466,0.6155234657039711,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / parallel,bn,,perplexity,en,-0.0988380694322969,-0.22918140252114264,0.033753794345281245,0.164,0.1492,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / all,hi,,perplexity,en,-0.2030769891949623,-0.4222825991825445,-0.0019282112697909459,0.05,0.0474,10000,True
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / all,te,,perplexity,en,-0.23208624869040906,-0.5377296692017974,0.0645157756417372,0.13413413413413414,0.11587810745789896,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / all,bn,,perplexity,en,-0.21289658549997204,-0.43335194852958925,-0.012066229113018221,0.03,0.0374,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / native,hi,,perplexity,en,-0.1800297718680397,-0.6332432671769094,0.15453260805793329,0.36217303822937624,0.36239453595821614,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / native,te,,perplexity,en,-0.3467570039473844,-0.8258809642351781,-0.05825093992368209,0.0021141649048625794,0.0006286672254819782,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / native,bn,,perplexity,en,-0.19415625227788758,-0.4501168556813467,0.04336519211090103,0.114,0.1098,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / parallel,hi,,perplexity,en,-0.19167594626513262,-0.4750799752070645,0.08092185031478799,0.162,0.1668,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / parallel,te,,perplexity,en,-0.10637834828019221,-0.6130690984401095,0.2001213931632604,0.70042194092827,0.7279814580699536,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / parallel,bn,,perplexity,en,-0.29131059821098315,-0.817355878027533,0.12141861897053674,0.15682281059063136,0.16191446028513237,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / all,hi,,probe_en,en,-0.08823314251595205,-0.15587547009693353,-0.019852553462749892,0.014,0.0134,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / all,te,,probe_en,en,0.0693110898283289,-0.020447346008695015,0.1591458411608871,0.122,0.128,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / all,bn,,probe_en,en,-0.07297877359918692,-0.14273537720746704,-0.004001270026582334,0.04,0.0388,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / native,hi,,probe_en,en,-0.011561017617169655,-0.09665815469170397,0.07673303943184029,0.794,0.795,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / native,te,,probe_en,en,0.095876266718669,-0.009303124888205849,0.20049696990909774,0.082,0.0696,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / native,bn,,probe_en,en,-0.03829338435109475,-0.12431804605917632,0.04733217504775375,0.408,0.3998,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / parallel,hi,,probe_en,en,-0.17186229903659506,-0.28681906231111826,-0.056085709258658835,0.0,0.004,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / parallel,te,,probe_en,en,-0.21038431161521143,-0.43207974269152516,0.007024586119128353,0.06006006006006006,0.059366225431207384,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) helps / parallel,bn,,probe_en,en,-0.14708328331418313,-0.2834576153439306,-0.0077635903478078215,0.032,0.0382,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / all,hi,,probe_en,en,-0.06173649638073342,-0.23770107164587814,0.09380760658631741,0.492,0.4662,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / all,te,,probe_en,en,-0.22406584921208866,-0.49801728054864214,0.09683014276777235,0.14214214214214213,0.13873295910184444,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / all,bn,,probe_en,en,-0.1547536017000185,-0.3152364797267333,-0.006416061248529909,0.03,0.0424,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / native,hi,,probe_en,en,0.16876712328767118,0.055515809174018535,0.2864898884822211,0.004024144869215292,0.002812374447569305,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / native,te,,probe_en,en,-0.3130839833521678,-0.5553095589896238,-0.13903380069379448,0.0,0.0,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / native,bn,,probe_en,en,-0.11239541027732647,-0.2968714132256542,0.06311223204092524,0.16,0.2098,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / parallel,hi,,probe_en,en,-0.2315844263804303,-0.4434485089099946,-0.027634185748921156,0.02,0.0268,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / parallel,te,,probe_en,en,-0.1694064928565997,-0.6874883407248449,0.18582647591200221,0.5379746835443038,0.5863885377159713,10000,False
+qwen2.5-1.5b,rq1_diff (AUC Indic - English) cb_wrong / parallel,bn,,probe_en,en,-0.18820236724774697,-0.7325012892100706,0.11196820426977017,0.35234215885947046,0.3757637474541752,10000,False

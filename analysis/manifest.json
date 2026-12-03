@@ -1,0 +1,336 @@
+{
+ "started": "2026-12-03 03:35:34",
+ "args": {
+  "results": "results",
+  "data": "data/processed",
+  "out": "analysis",
+  "alphas": [
+   0.1,
+   0.2,
+   0.3
+  ],
+  "risk": "fnr",
+  "label_metric": "in_acc",
+  "n_boot": 1000,
+  "reps": 50,
+  "seed": 13,
+  "embed_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "no_ablations": false,
+  "no_consistency": false,
+  "gold_filter": "ok",
+  "no_gold_robustness": false,
+  "strict_match": false,
+  "no_en_aliases": false,
+  "no_strict": false,
+  "resplits": 1000,
+  "n_boot_10k": 10000,
+  "no_review2": false,
+  "no_referee": false,
+  "no_panel": false,
+  "items": [
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16",
+   "17",
+   "18",
+   "22"
+  ],
+  "timing_csv": "results/bm25_search_timing.csv",
+  "judge_csv": "analysis/judge_check.csv",
+  "nested_outer": 1000,
+  "hits_dir": "results/cache/bm25",
+  "adaptive_rag": true
+ },
+ "discovered": {
+  "qwen2.5-7b": {
+   "en": [
+    "baseline_dragin.jsonl",
+    "baseline_flare.jsonl",
+    "closed_book.jsonl",
+    "config.yaml",
+    "consistency.jsonl",
+    "hidden.f16.bin",
+    "hidden.npy",
+    "hidden_dim.txt",
+    "rag.jsonl",
+    "rag_dense.jsonl",
+    "rag_xret.jsonl",
+    "tune_dragin.jsonl",
+    "tune_flare.jsonl"
+   ],
+   "hi": [
+    "baseline_dragin.jsonl",
+    "baseline_flare.jsonl",
+    "closed_book.jsonl",
+    "config.yaml",
+    "consistency.jsonl",
+    "hidden.f16.bin",
+    "hidden.npy",
+    "hidden_dim.txt",
+    "rag.jsonl",
+    "rag_dense.jsonl",
+    "rag_xret.jsonl",
+    "rag_xret_native.jsonl",
+    "translated.jsonl",
+    "tune_dragin.jsonl",
+    "tune_flare.jsonl"
+   ],
+   "te": [
+    "baseline_dragin.jsonl",
+    "baseline_flare.jsonl",
+    "closed_book.jsonl",
+    "config.yaml",
+    "consistency.jsonl",
+    "hidden.f16.bin",
+    "hidden.npy",
+    "hidden_dim.txt",
+    "rag.jsonl",
+    "rag_dense.jsonl",
+    "rag_xret.jsonl",
+    "rag_xret_native.jsonl",
+    "translated.jsonl",
+    "tune_dragin.jsonl",
+    "tune_flare.jsonl"
+   ],
+   "bn": [
+    "baseline_dragin.jsonl",
+    "baseline_flare.jsonl",
+    "closed_book.jsonl",
+    "config.yaml",
+    "consistency.jsonl",
+    "hidden.f16.bin",
+    "hidden.npy",
+    "hidden_dim.txt",
+    "rag.jsonl",
+    "rag_dense.jsonl",
+    "rag_xret.jsonl",
+    "rag_xret_native.jsonl",
+    "translated.jsonl",
+    "tune_dragin.jsonl",
+    "tune_flare.jsonl"
+   ]
+  },
+  "llama3.1-8b": {
+   "en": [
+    "baseline_dragin.jsonl",
+    "baseline_flare.jsonl",
+    "closed_book.jsonl",
+    "config.yaml",
+    "consistency.jsonl",
+    "hidden.f16.bin",
+    "hidden.npy",
+    "hidden_dim.txt",
+    "rag.jsonl",
+    "rag_dense.jsonl",
+    "rag_xret.jsonl",
+    "tune_dragin.jsonl",
+    "tune_flare.jsonl"
+   ],
+   "hi": [
+    "baseline_dragin.jsonl",
+    "baseline_flare.jsonl",
+    "closed_book.jsonl",
+    "config.yaml",
+    "consistency.jsonl",
+    "hidden.f16.bin",
+    "hidden.npy",
+    "hidden_dim.txt",
+    "rag.jsonl",
+    "rag_dense.jsonl",
+    "rag_xret.jsonl",
+    "rag_xret_native.jsonl",
+    "translated.jsonl",
+    "tune_dragin.jsonl",
+    "tune_flare.jsonl"
+   ],
+   "te": [
+    "baseline_dragin.jsonl",
+    "baseline_flare.jsonl",
+    "closed_book.jsonl",
+    "config.yaml",
+    "consistency.jsonl",
+    "hidden.f16.bin",
+    "hidden.npy",
+    "hidden_dim.txt",
+    "rag.jsonl",
+    "rag_dense.jsonl",
+    "rag_xret.jsonl",
+    "rag_xret_native.jsonl",
+    "translated.jsonl",
+    "tune_dragin.jsonl",
+    "tune_flare.jsonl"
+   ],
+   "bn": [
+    "baseline_dragin.jsonl",
+    "baseline_flare.jsonl",
+    "closed_book.jsonl",
+    "config.yaml",
+    "consistency.jsonl",
+    "hidden.f16.bin",
+    "hidden.npy",
+    "hidden_dim.txt",
+    "rag.jsonl",
+    "rag_dense.jsonl",
+    "rag_xret.jsonl",
+    "rag_xret_native.jsonl",
+    "translated.jsonl",
+    "tune_dragin.jsonl",
+    "tune_flare.jsonl"
+   ]
+  },
+  "qwen2.5-1.5b": {
+   "en": [
+    "closed_book.jsonl",
+    "config.yaml",
+    "hidden.f16.bin",
+    "hidden.npy",
+    "hidden_dim.txt",
+    "rag.jsonl"
+   ],
+   "hi": [
+    "closed_book.jsonl",
+    "config.yaml",
+    "hidden.f16.bin",
+    "hidden.npy",
+    "hidden_dim.txt",
+    "rag.jsonl",
+    "translated.jsonl"
+   ],
+   "te": [
+    "closed_book.jsonl",
+    "config.yaml",
+    "hidden.f16.bin",
+    "hidden.npy",
+    "hidden_dim.txt",
+    "rag.jsonl",
+    "translated.jsonl"
+   ],
+   "bn": [
+    "closed_book.jsonl",
+    "config.yaml",
+    "hidden.f16.bin",
+    "hidden.npy",
+    "hidden_dim.txt",
+    "rag.jsonl",
+    "translated.jsonl"
+   ]
+  }
+ },
+ "synthetic": false,
+ "normalizer_fallback": false,
+ "match_options": {
+  "script_robust": true,
+  "accept_en_aliases": true
+ },
+ "models": {
+  "qwen2.5-7b": {
+   "xling": {
+    "xling_embed_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "xling_binary_cutoff_apriori": 0.8,
+    "xling_agree_rate_at_0.8_by_lang": {
+     "hi": 0.25311720698254364,
+     "te": 0.24438902743142144,
+     "bn": 0.26683291770573564
+    }
+   },
+   "n_rows": 3208,
+   "n_rows_before_gold_filter": 4000,
+   "gold_filter": "ok",
+   "langs": [
+    "en",
+    "hi",
+    "te",
+    "bn"
+   ],
+   "hidden_langs": [
+    "en",
+    "hi",
+    "te",
+    "bn"
+   ],
+   "split_fallback_rows": 0,
+   "has_rag_labels": true,
+   "feature_families": [
+    "logit",
+    "probe",
+    "xling",
+    "bm25",
+    "question"
+   ]
+  },
+  "llama3.1-8b": {
+   "xling": {
+    "xling_embed_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "xling_binary_cutoff_apriori": 0.8,
+    "xling_agree_rate_at_0.8_by_lang": {
+     "hi": 0.30174563591022446,
+     "te": 0.21571072319201995,
+     "bn": 0.24812967581047382
+    }
+   },
+   "n_rows": 3208,
+   "n_rows_before_gold_filter": 4000,
+   "gold_filter": "ok",
+   "langs": [
+    "en",
+    "hi",
+    "te",
+    "bn"
+   ],
+   "hidden_langs": [
+    "en",
+    "hi",
+    "te",
+    "bn"
+   ],
+   "split_fallback_rows": 0,
+   "has_rag_labels": true,
+   "feature_families": [
+    "logit",
+    "probe",
+    "xling",
+    "bm25",
+    "question"
+   ]
+  },
+  "qwen2.5-1.5b": {
+   "xling": {
+    "xling_embed_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "xling_binary_cutoff_apriori": 0.8,
+    "xling_agree_rate_at_0.8_by_lang": {
+     "hi": 0.1433915211970075,
+     "te": 0.07107231920199501,
+     "bn": 0.11346633416458853
+    }
+   },
+   "n_rows": 3208,
+   "n_rows_before_gold_filter": 4000,
+   "gold_filter": "ok",
+   "langs": [
+    "en",
+    "hi",
+    "te",
+    "bn"
+   ],
+   "hidden_langs": [
+    "en",
+    "hi",
+    "te",
+    "bn"
+   ],
+   "split_fallback_rows": 0,
+   "has_rag_labels": true,
+   "feature_families": [
+    "logit",
+    "probe",
+    "xling",
+    "bm25",
+    "question"
+   ]
+  }
+ },
+ "finished": "2026-12-03 04:06:49"
+}

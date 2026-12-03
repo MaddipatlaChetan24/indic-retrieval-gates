@@ -1,0 +1,120 @@
+\begin{table}[t]
+\centering
+\small
+\caption{AUC(Indic) minus AUC(English), bootstrap 95% CI}
+\label{tab:rq1_diff}
+\begin{tabular}{llrrrrr}
+\toprule
+model & subset & signal & lang & auc & diff & p \\
+\midrule
+qwen2.5-7b & all & max\_entropy & hi & 0.51 vs 0.61 & -0.102 [-0.162, -0.042] & 0.000 \\
+qwen2.5-7b & all & max\_entropy & te & 0.47 vs 0.61 & -0.138 [-0.202, -0.077] & 0.000 \\
+qwen2.5-7b & all & max\_entropy & bn & 0.57 vs 0.61 & -0.043 [-0.109, +0.018] & 0.172 \\
+qwen2.5-7b & native & max\_entropy & hi & 0.52 vs 0.62 & -0.091 [-0.173, -0.017] & 0.016 \\
+qwen2.5-7b & native & max\_entropy & te & 0.48 vs 0.62 & -0.141 [-0.222, -0.057] & 0.000 \\
+qwen2.5-7b & native & max\_entropy & bn & 0.62 vs 0.62 & +0.009 [-0.066, +0.089] & 0.810 \\
+qwen2.5-7b & parallel & max\_entropy & hi & 0.50 vs 0.60 & -0.098 [-0.217, +0.018] & 0.094 \\
+qwen2.5-7b & parallel & max\_entropy & te & 0.50 vs 0.60 & -0.102 [-0.274, +0.069] & 0.238 \\
+qwen2.5-7b & parallel & max\_entropy & bn & 0.44 vs 0.60 & -0.163 [-0.272, -0.048] & 0.006 \\
+qwen2.5-7b & all & mean\_entropy & hi & 0.48 vs 0.63 & -0.149 [-0.210, -0.091] & 0.000 \\
+qwen2.5-7b & all & mean\_entropy & te & 0.52 vs 0.63 & -0.111 [-0.176, -0.047] & 0.000 \\
+qwen2.5-7b & all & mean\_entropy & bn & 0.58 vs 0.63 & -0.049 [-0.116, +0.009] & 0.104 \\
+qwen2.5-7b & native & mean\_entropy & hi & 0.51 vs 0.62 & -0.110 [-0.192, -0.037] & 0.006 \\
+qwen2.5-7b & native & mean\_entropy & te & 0.50 vs 0.62 & -0.120 [-0.196, -0.047] & 0.000 \\
+qwen2.5-7b & native & mean\_entropy & bn & 0.64 vs 0.62 & +0.023 [-0.057, +0.096] & 0.574 \\
+qwen2.5-7b & parallel & mean\_entropy & hi & 0.45 vs 0.64 & -0.186 [-0.318, -0.068] & 0.000 \\
+qwen2.5-7b & parallel & mean\_entropy & te & 0.43 vs 0.64 & -0.208 [-0.364, -0.055] & 0.010 \\
+qwen2.5-7b & parallel & mean\_entropy & bn & 0.45 vs 0.64 & -0.191 [-0.302, -0.084] & 0.002 \\
+qwen2.5-7b & all & perplexity & hi & 0.49 vs 0.64 & -0.149 [-0.210, -0.092] & 0.000 \\
+qwen2.5-7b & all & perplexity & te & 0.54 vs 0.64 & -0.092 [-0.160, -0.028] & 0.008 \\
+qwen2.5-7b & all & perplexity & bn & 0.58 vs 0.64 & -0.054 [-0.118, +0.005] & 0.076 \\
+qwen2.5-7b & native & perplexity & hi & 0.52 vs 0.62 & -0.100 [-0.183, -0.022] & 0.012 \\
+qwen2.5-7b & native & perplexity & te & 0.51 vs 0.62 & -0.105 [-0.184, -0.026] & 0.004 \\
+qwen2.5-7b & native & perplexity & bn & 0.65 vs 0.62 & +0.030 [-0.049, +0.107] & 0.432 \\
+qwen2.5-7b & parallel & perplexity & hi & 0.44 vs 0.65 & -0.206 [-0.324, -0.091] & 0.000 \\
+qwen2.5-7b & parallel & perplexity & te & 0.42 vs 0.65 & -0.227 [-0.374, -0.076] & 0.006 \\
+qwen2.5-7b & parallel & perplexity & bn & 0.44 vs 0.65 & -0.207 [-0.319, -0.096] & 0.000 \\
+qwen2.5-7b & all & probe\_en & hi & 0.52 vs 0.61 & -0.092 [-0.152, -0.033] & 0.008 \\
+qwen2.5-7b & all & probe\_en & te & 0.55 vs 0.61 & -0.060 [-0.130, +0.005] & 0.062 \\
+qwen2.5-7b & all & probe\_en & bn & 0.52 vs 0.61 & -0.089 [-0.154, -0.028] & 0.006 \\
+qwen2.5-7b & native & probe\_en & hi & 0.55 vs 0.60 & -0.051 [-0.129, +0.032] & 0.214 \\
+qwen2.5-7b & native & probe\_en & te & 0.52 vs 0.60 & -0.073 [-0.157, +0.009] & 0.094 \\
+qwen2.5-7b & native & probe\_en & bn & 0.56 vs 0.60 & -0.035 [-0.112, +0.048] & 0.402 \\
+qwen2.5-7b & parallel & probe\_en & hi & 0.44 vs 0.58 & -0.137 [-0.239, -0.027] & 0.004 \\
+qwen2.5-7b & parallel & probe\_en & te & 0.43 vs 0.58 & -0.145 [-0.284, +0.001] & 0.054 \\
+qwen2.5-7b & parallel & probe\_en & bn & 0.48 vs 0.58 & -0.100 [-0.226, +0.031] & 0.130 \\
+llama3.1-8b & all & max\_entropy & hi & 0.54 vs 0.65 & -0.104 [-0.164, -0.049] & 0.002 \\
+llama3.1-8b & all & max\_entropy & te & 0.61 vs 0.65 & -0.039 [-0.104, +0.027] & 0.234 \\
+llama3.1-8b & all & max\_entropy & bn & 0.62 vs 0.65 & -0.028 [-0.088, +0.034] & 0.364 \\
+llama3.1-8b & native & max\_entropy & hi & 0.57 vs 0.60 & -0.033 [-0.112, +0.046] & 0.406 \\
+llama3.1-8b & native & max\_entropy & te & 0.55 vs 0.60 & -0.048 [-0.128, +0.037] & 0.246 \\
+llama3.1-8b & native & max\_entropy & bn & 0.70 vs 0.60 & +0.096 [+0.020, +0.174] & 0.014 \\
+llama3.1-8b & parallel & max\_entropy & hi & 0.52 vs 0.69 & -0.167 [-0.289, -0.048] & 0.002 \\
+llama3.1-8b & parallel & max\_entropy & te & 0.52 vs 0.69 & -0.166 [-0.302, -0.016] & 0.036 \\
+llama3.1-8b & parallel & max\_entropy & bn & 0.44 vs 0.69 & -0.243 [-0.357, -0.139] & 0.000 \\
+llama3.1-8b & all & mean\_entropy & hi & 0.57 vs 0.67 & -0.100 [-0.158, -0.044] & 0.002 \\
+llama3.1-8b & all & mean\_entropy & te & 0.63 vs 0.67 & -0.042 [-0.107, +0.023] & 0.204 \\
+llama3.1-8b & all & mean\_entropy & bn & 0.60 vs 0.67 & -0.067 [-0.129, -0.008] & 0.028 \\
+llama3.1-8b & native & mean\_entropy & hi & 0.61 vs 0.62 & -0.019 [-0.094, +0.057] & 0.648 \\
+llama3.1-8b & native & mean\_entropy & te & 0.62 vs 0.62 & -0.006 [-0.087, +0.076] & 0.874 \\
+llama3.1-8b & native & mean\_entropy & bn & 0.66 vs 0.62 & +0.039 [-0.039, +0.117] & 0.340 \\
+llama3.1-8b & parallel & mean\_entropy & hi & 0.58 vs 0.68 & -0.107 [-0.234, +0.014] & 0.090 \\
+llama3.1-8b & parallel & mean\_entropy & te & 0.51 vs 0.68 & -0.170 [-0.317, -0.029] & 0.024 \\
+llama3.1-8b & parallel & mean\_entropy & bn & 0.51 vs 0.68 & -0.175 [-0.276, -0.081] & 0.000 \\
+llama3.1-8b & all & perplexity & hi & 0.56 vs 0.67 & -0.114 [-0.172, -0.057] & 0.000 \\
+llama3.1-8b & all & perplexity & te & 0.63 vs 0.67 & -0.043 [-0.109, +0.021] & 0.194 \\
+llama3.1-8b & all & perplexity & bn & 0.59 vs 0.67 & -0.078 [-0.139, -0.017] & 0.010 \\
+llama3.1-8b & native & perplexity & hi & 0.60 vs 0.62 & -0.020 [-0.101, +0.058] & 0.638 \\
+llama3.1-8b & native & perplexity & te & 0.62 vs 0.62 & +0.004 [-0.074, +0.083] & 0.924 \\
+llama3.1-8b & native & perplexity & bn & 0.66 vs 0.62 & +0.041 [-0.037, +0.119] & 0.288 \\
+llama3.1-8b & parallel & perplexity & hi & 0.56 vs 0.70 & -0.139 [-0.262, -0.025] & 0.018 \\
+llama3.1-8b & parallel & perplexity & te & 0.51 vs 0.70 & -0.192 [-0.337, -0.047] & 0.010 \\
+llama3.1-8b & parallel & perplexity & bn & 0.50 vs 0.70 & -0.207 [-0.306, -0.111] & 0.000 \\
+llama3.1-8b & all & probe\_en & hi & 0.50 vs 0.65 & -0.150 [-0.213, -0.088] & 0.000 \\
+llama3.1-8b & all & probe\_en & te & 0.61 vs 0.65 & -0.041 [-0.110, +0.024] & 0.214 \\
+llama3.1-8b & all & probe\_en & bn & 0.53 vs 0.65 & -0.125 [-0.191, -0.063] & 0.000 \\
+llama3.1-8b & native & probe\_en & hi & 0.58 vs 0.58 & +0.000 [-0.076, +0.080] & 0.970 \\
+llama3.1-8b & native & probe\_en & te & 0.58 vs 0.58 & +0.004 [-0.075, +0.082] & 0.968 \\
+llama3.1-8b & native & probe\_en & bn & 0.60 vs 0.58 & +0.018 [-0.068, +0.104] & 0.676 \\
+llama3.1-8b & parallel & probe\_en & hi & 0.46 vs 0.69 & -0.232 [-0.355, -0.115] & 0.000 \\
+llama3.1-8b & parallel & probe\_en & te & 0.50 vs 0.69 & -0.193 [-0.363, -0.043] & 0.012 \\
+llama3.1-8b & parallel & probe\_en & bn & 0.48 vs 0.69 & -0.215 [-0.324, -0.109] & 0.002 \\
+qwen2.5-1.5b & all & max\_entropy & hi & 0.46 vs 0.54 & -0.083 [-0.154, -0.014] & 0.006 \\
+qwen2.5-1.5b & all & max\_entropy & te & 0.43 vs 0.54 & -0.105 [-0.181, -0.021] & 0.018 \\
+qwen2.5-1.5b & all & max\_entropy & bn & 0.54 vs 0.54 & +0.005 [-0.063, +0.072] & 0.876 \\
+qwen2.5-1.5b & native & max\_entropy & hi & 0.44 vs 0.56 & -0.113 [-0.210, -0.032] & 0.010 \\
+qwen2.5-1.5b & native & max\_entropy & te & 0.45 vs 0.56 & -0.104 [-0.201, -0.005] & 0.042 \\
+qwen2.5-1.5b & native & max\_entropy & bn & 0.55 vs 0.56 & -0.001 [-0.083, +0.081] & 0.976 \\
+qwen2.5-1.5b & parallel & max\_entropy & hi & 0.49 vs 0.54 & -0.045 [-0.168, +0.070] & 0.410 \\
+qwen2.5-1.5b & parallel & max\_entropy & te & 0.62 vs 0.54 & +0.082 [-0.069, +0.210] & 0.236 \\
+qwen2.5-1.5b & parallel & max\_entropy & bn & 0.51 vs 0.54 & -0.024 [-0.161, +0.103] & 0.694 \\
+qwen2.5-1.5b & all & mean\_entropy & hi & 0.46 vs 0.55 & -0.092 [-0.162, -0.024] & 0.006 \\
+qwen2.5-1.5b & all & mean\_entropy & te & 0.54 vs 0.55 & -0.013 [-0.099, +0.070] & 0.770 \\
+qwen2.5-1.5b & all & mean\_entropy & bn & 0.50 vs 0.55 & -0.047 [-0.120, +0.019] & 0.162 \\
+qwen2.5-1.5b & native & mean\_entropy & hi & 0.50 vs 0.57 & -0.070 [-0.162, +0.017] & 0.116 \\
+qwen2.5-1.5b & native & mean\_entropy & te & 0.48 vs 0.57 & -0.083 [-0.184, +0.018] & 0.108 \\
+qwen2.5-1.5b & native & mean\_entropy & bn & 0.52 vs 0.57 & -0.050 [-0.136, +0.034] & 0.250 \\
+qwen2.5-1.5b & parallel & mean\_entropy & hi & 0.39 vs 0.53 & -0.148 [-0.269, -0.025] & 0.020 \\
+qwen2.5-1.5b & parallel & mean\_entropy & te & 0.50 vs 0.53 & -0.034 [-0.307, +0.208] & 0.787 \\
+qwen2.5-1.5b & parallel & mean\_entropy & bn & 0.46 vs 0.53 & -0.072 [-0.203, +0.065] & 0.314 \\
+qwen2.5-1.5b & all & perplexity & hi & 0.49 vs 0.57 & -0.077 [-0.145, -0.010] & 0.028 \\
+qwen2.5-1.5b & all & perplexity & te & 0.57 vs 0.57 & +0.006 [-0.081, +0.094] & 0.870 \\
+qwen2.5-1.5b & all & perplexity & bn & 0.49 vs 0.57 & -0.082 [-0.152, -0.015] & 0.024 \\
+qwen2.5-1.5b & native & perplexity & hi & 0.54 vs 0.58 & -0.039 [-0.135, +0.048] & 0.350 \\
+qwen2.5-1.5b & native & perplexity & te & 0.52 vs 0.58 & -0.052 [-0.159, +0.056] & 0.320 \\
+qwen2.5-1.5b & native & perplexity & bn & 0.50 vs 0.58 & -0.073 [-0.162, +0.013] & 0.094 \\
+qwen2.5-1.5b & parallel & perplexity & hi & 0.40 vs 0.56 & -0.156 [-0.275, -0.034] & 0.012 \\
+qwen2.5-1.5b & parallel & perplexity & te & 0.50 vs 0.56 & -0.056 [-0.312, +0.168] & 0.647 \\
+qwen2.5-1.5b & parallel & perplexity & bn & 0.46 vs 0.56 & -0.099 [-0.226, +0.036] & 0.164 \\
+qwen2.5-1.5b & all & probe\_en & hi & 0.50 vs 0.59 & -0.088 [-0.153, -0.020] & 0.014 \\
+qwen2.5-1.5b & all & probe\_en & te & 0.66 vs 0.59 & +0.069 [-0.021, +0.159] & 0.122 \\
+qwen2.5-1.5b & all & probe\_en & bn & 0.52 vs 0.59 & -0.073 [-0.143, -0.003] & 0.040 \\
+qwen2.5-1.5b & native & probe\_en & hi & 0.55 vs 0.56 & -0.012 [-0.093, +0.079] & 0.794 \\
+qwen2.5-1.5b & native & probe\_en & te & 0.65 vs 0.56 & +0.096 [-0.016, +0.193] & 0.082 \\
+qwen2.5-1.5b & native & probe\_en & bn & 0.52 vs 0.56 & -0.038 [-0.126, +0.049] & 0.408 \\
+qwen2.5-1.5b & parallel & probe\_en & hi & 0.42 vs 0.60 & -0.172 [-0.293, -0.057] & 0.000 \\
+qwen2.5-1.5b & parallel & probe\_en & te & 0.39 vs 0.60 & -0.210 [-0.420, +0.003] & 0.060 \\
+qwen2.5-1.5b & parallel & probe\_en & bn & 0.45 vs 0.60 & -0.147 [-0.289, -0.012] & 0.032 \\
+\bottomrule
+\end{tabular}
+\end{table}

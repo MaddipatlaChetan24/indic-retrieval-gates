@@ -1,0 +1,108 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Break-even price per unit cost at which a gate beats always-RAG}
+\label{tab:break_even_summary}
+\begin{tabular}{llrrrrrr}
+\toprule
+model & lang & setting & acc\_always\_minus\_policy & cost\_saved & break\_even\_lambda & break\_even\_lo & break\_even\_hi \\
+\midrule
+qwen2.5-7b & en & never & 0.173 & 1.000 & 0.173 & 0.137 & 0.209 \\
+qwen2.5-7b & en & full\_lang & -0.001 & 0.325 & -0.004 & -0.065 & 0.057 \\
+qwen2.5-7b & en & en\_gate+lang\_thr & -0.001 & 0.325 & -0.004 & -0.065 & 0.057 \\
+qwen2.5-7b & en & en\_only & -0.001 & 0.325 & -0.004 & -0.065 & 0.057 \\
+qwen2.5-7b & en & pooled+global & -0.006 & 0.266 & -0.023 & -0.094 & 0.042 \\
+qwen2.5-7b & en & lang\_thr:max\_entropy & 0.010 & 0.261 & 0.038 & -0.029 & 0.110 \\
+qwen2.5-7b & en & en\_thr:max\_entropy & 0.010 & 0.261 & 0.038 & -0.029 & 0.110 \\
+qwen2.5-7b & en & oracle & -0.074 & 0.753 & -0.098 & -0.123 & -0.075 \\
+qwen2.5-7b & hi & never & 0.248 & 1.000 & 0.248 & 0.213 & 0.283 \\
+qwen2.5-7b & hi & full\_lang & 0.032 & 0.246 & 0.132 & 0.066 & 0.198 \\
+qwen2.5-7b & hi & en\_gate+lang\_thr & 0.037 & 0.204 & 0.183 & 0.110 & 0.274 \\
+qwen2.5-7b & hi & en\_only & 0.072 & 0.438 & 0.165 & 0.114 & 0.219 \\
+qwen2.5-7b & hi & pooled+global & 0.030 & 0.229 & 0.130 & 0.065 & 0.201 \\
+qwen2.5-7b & hi & lang\_thr:max\_entropy & 0.036 & 0.177 & 0.204 & 0.113 & 0.296 \\
+qwen2.5-7b & hi & en\_thr:max\_entropy & 0.019 & 0.095 & 0.197 & 0.079 & 0.329 \\
+qwen2.5-7b & hi & oracle & -0.031 & 0.721 & -0.043 & -0.061 & -0.026 \\
+qwen2.5-7b & te & never & 0.162 & 1.000 & 0.162 & 0.133 & 0.193 \\
+qwen2.5-7b & te & full\_lang & 0.020 & 0.318 & 0.063 & 0.016 & 0.106 \\
+qwen2.5-7b & te & en\_gate+lang\_thr & 0.015 & 0.274 & 0.055 & 0.005 & 0.105 \\
+qwen2.5-7b & te & en\_only & 0.009 & 0.176 & 0.050 & -0.014 & 0.121 \\
+qwen2.5-7b & te & pooled+global & 0.037 & 0.532 & 0.070 & 0.035 & 0.108 \\
+qwen2.5-7b & te & lang\_thr:max\_entropy & 0.017 & 0.202 & 0.086 & 0.019 & 0.160 \\
+qwen2.5-7b & te & en\_thr:max\_entropy & 0.002 & 0.077 & 0.032 & -0.081 & 0.161 \\
+qwen2.5-7b & te & oracle & -0.027 & 0.810 & -0.034 & -0.048 & -0.022 \\
+qwen2.5-7b & bn & never & 0.217 & 1.000 & 0.217 & 0.185 & 0.249 \\
+qwen2.5-7b & bn & full\_lang & 0.019 & 0.300 & 0.062 & 0.012 & 0.112 \\
+qwen2.5-7b & bn & en\_gate+lang\_thr & 0.026 & 0.236 & 0.111 & 0.037 & 0.175 \\
+qwen2.5-7b & bn & en\_only & 0.032 & 0.297 & 0.109 & 0.050 & 0.168 \\
+qwen2.5-7b & bn & pooled+global & 0.035 & 0.362 & 0.097 & 0.048 & 0.148 \\
+qwen2.5-7b & bn & lang\_thr:max\_entropy & 0.031 & 0.242 & 0.129 & 0.072 & 0.186 \\
+qwen2.5-7b & bn & en\_thr:max\_entropy & 0.021 & 0.155 & 0.137 & 0.073 & 0.210 \\
+qwen2.5-7b & bn & oracle & -0.032 & 0.751 & -0.043 & -0.061 & -0.028 \\
+llama3.1-8b & en & never & 0.133 & 1.000 & 0.133 & 0.098 & 0.168 \\
+llama3.1-8b & en & full\_lang & -0.012 & 0.364 & -0.034 & -0.086 & 0.010 \\
+llama3.1-8b & en & en\_gate+lang\_thr & -0.012 & 0.364 & -0.034 & -0.086 & 0.010 \\
+llama3.1-8b & en & en\_only & -0.012 & 0.364 & -0.034 & -0.086 & 0.010 \\
+llama3.1-8b & en & pooled+global & -0.004 & 0.464 & -0.008 & -0.051 & 0.035 \\
+llama3.1-8b & en & lang\_thr:max\_entropy & -0.011 & 0.293 & -0.038 & -0.094 & 0.017 \\
+llama3.1-8b & en & en\_thr:max\_entropy & -0.011 & 0.293 & -0.038 & -0.094 & 0.017 \\
+llama3.1-8b & en & oracle & -0.079 & 0.788 & -0.100 & -0.123 & -0.078 \\
+llama3.1-8b & hi & never & 0.246 & 1.000 & 0.246 & 0.211 & 0.283 \\
+llama3.1-8b & hi & full\_lang & 0.020 & 0.296 & 0.068 & 0.008 & 0.127 \\
+llama3.1-8b & hi & en\_gate+lang\_thr & 0.022 & 0.244 & 0.092 & 0.015 & 0.163 \\
+llama3.1-8b & hi & en\_only & 0.056 & 0.441 & 0.127 & 0.076 & 0.181 \\
+llama3.1-8b & hi & pooled+global & 0.007 & 0.254 & 0.029 & -0.034 & 0.098 \\
+llama3.1-8b & hi & lang\_thr:max\_entropy & 0.020 & 0.246 & 0.081 & 0.010 & 0.162 \\
+llama3.1-8b & hi & en\_thr:max\_entropy & 0.004 & 0.089 & 0.042 & -0.085 & 0.155 \\
+llama3.1-8b & hi & oracle & -0.045 & 0.709 & -0.063 & -0.083 & -0.044 \\
+llama3.1-8b & te & never & 0.177 & 1.000 & 0.177 & 0.143 & 0.211 \\
+llama3.1-8b & te & full\_lang & 0.011 & 0.380 & 0.030 & -0.016 & 0.075 \\
+llama3.1-8b & te & en\_gate+lang\_thr & 0.010 & 0.322 & 0.031 & -0.023 & 0.085 \\
+llama3.1-8b & te & en\_only & 0.011 & 0.328 & 0.034 & -0.023 & 0.088 \\
+llama3.1-8b & te & pooled+global & 0.014 & 0.466 & 0.029 & -0.013 & 0.075 \\
+llama3.1-8b & te & lang\_thr:max\_entropy & -0.001 & 0.218 & -0.006 & -0.092 & 0.086 \\
+llama3.1-8b & te & en\_thr:max\_entropy & -0.010 & 0.103 & -0.096 & -0.229 & 0.024 \\
+llama3.1-8b & te & oracle & -0.050 & 0.773 & -0.065 & -0.085 & -0.045 \\
+llama3.1-8b & bn & never & 0.211 & 1.000 & 0.211 & 0.180 & 0.244 \\
+llama3.1-8b & bn & full\_lang & 0.020 & 0.367 & 0.054 & 0.007 & 0.105 \\
+llama3.1-8b & bn & en\_gate+lang\_thr & 0.016 & 0.279 & 0.058 & 0.004 & 0.112 \\
+llama3.1-8b & bn & en\_only & 0.051 & 0.493 & 0.104 & 0.063 & 0.144 \\
+llama3.1-8b & bn & pooled+global & 0.024 & 0.408 & 0.058 & 0.018 & 0.104 \\
+llama3.1-8b & bn & lang\_thr:max\_entropy & 0.019 & 0.249 & 0.075 & 0.015 & 0.145 \\
+llama3.1-8b & bn & en\_thr:max\_entropy & 0.020 & 0.193 & 0.103 & 0.032 & 0.181 \\
+llama3.1-8b & bn & oracle & -0.030 & 0.759 & -0.039 & -0.056 & -0.025 \\
+qwen2.5-1.5b & en & never & 0.208 & 1.000 & 0.208 & 0.177 & 0.242 \\
+qwen2.5-1.5b & en & full\_lang & 0.007 & 0.298 & 0.025 & -0.029 & 0.084 \\
+qwen2.5-1.5b & en & en\_gate+lang\_thr & 0.007 & 0.298 & 0.025 & -0.029 & 0.084 \\
+qwen2.5-1.5b & en & en\_only & 0.007 & 0.298 & 0.025 & -0.029 & 0.084 \\
+qwen2.5-1.5b & en & pooled+global & 0.000 & 0.086 & 0.000 & -0.101 & 0.101 \\
+qwen2.5-1.5b & en & lang\_thr:max\_entropy & 0.016 & 0.203 & 0.080 & 0.000 & 0.166 \\
+qwen2.5-1.5b & en & en\_thr:max\_entropy & 0.016 & 0.203 & 0.080 & 0.000 & 0.166 \\
+qwen2.5-1.5b & en & oracle & -0.044 & 0.748 & -0.058 & -0.078 & -0.040 \\
+qwen2.5-1.5b & hi & never & 0.168 & 1.000 & 0.168 & 0.142 & 0.197 \\
+qwen2.5-1.5b & hi & full\_lang & 0.021 & 0.221 & 0.096 & 0.056 & 0.141 \\
+qwen2.5-1.5b & hi & en\_gate+lang\_thr & 0.019 & 0.132 & 0.142 & 0.075 & 0.217 \\
+qwen2.5-1.5b & hi & en\_only & 0.066 & 0.468 & 0.141 & 0.101 & 0.184 \\
+qwen2.5-1.5b & hi & pooled+global & 0.039 & 0.303 & 0.128 & 0.086 & 0.177 \\
+qwen2.5-1.5b & hi & lang\_thr:max\_entropy & 0.024 & 0.106 & 0.224 & 0.118 & 0.329 \\
+qwen2.5-1.5b & hi & en\_thr:max\_entropy & 0.015 & 0.064 & 0.235 & 0.078 & 0.412 \\
+qwen2.5-1.5b & hi & oracle & -0.012 & 0.819 & -0.015 & -0.026 & -0.006 \\
+qwen2.5-1.5b & te & never & 0.080 & 1.000 & 0.080 & 0.059 & 0.100 \\
+qwen2.5-1.5b & te & full\_lang & 0.009 & 0.330 & 0.026 & 0.011 & 0.049 \\
+qwen2.5-1.5b & te & en\_gate+lang\_thr & 0.004 & 0.170 & 0.022 & -0.007 & 0.051 \\
+qwen2.5-1.5b & te & en\_only & 0.006 & 0.165 & 0.038 & 0.008 & 0.068 \\
+qwen2.5-1.5b & te & pooled+global & 0.050 & 0.840 & 0.059 & 0.040 & 0.079 \\
+qwen2.5-1.5b & te & lang\_thr:max\_entropy & 0.012 & 0.105 & 0.119 & 0.048 & 0.190 \\
+qwen2.5-1.5b & te & en\_thr:max\_entropy & 0.000 & 0.020 & 0.000 & 0.000 & 0.000 \\
+qwen2.5-1.5b & te & oracle & -0.005 & 0.915 & -0.005 & -0.011 & -0.001 \\
+qwen2.5-1.5b & bn & never & 0.167 & 1.000 & 0.167 & 0.140 & 0.195 \\
+qwen2.5-1.5b & bn & full\_lang & 0.029 & 0.267 & 0.107 & 0.065 & 0.154 \\
+qwen2.5-1.5b & bn & en\_gate+lang\_thr & 0.029 & 0.268 & 0.107 & 0.060 & 0.153 \\
+qwen2.5-1.5b & bn & en\_only & 0.022 & 0.237 & 0.095 & 0.047 & 0.147 \\
+qwen2.5-1.5b & bn & pooled+global & 0.037 & 0.332 & 0.113 & 0.075 & 0.154 \\
+qwen2.5-1.5b & bn & lang\_thr:max\_entropy & 0.025 & 0.191 & 0.131 & 0.072 & 0.190 \\
+qwen2.5-1.5b & bn & en\_thr:max\_entropy & 0.007 & 0.046 & 0.162 & 0.054 & 0.297 \\
+qwen2.5-1.5b & bn & oracle & -0.009 & 0.824 & -0.011 & -0.020 & -0.003 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,44 @@
+\begin{table}[t]
+\centering
+\small
+\caption{label noise bound (PANEL_REVIEW.md, exploratory)}
+\label{tab:label_noise_bound}
+\begin{tabular}{llrrrrrrr}
+\toprule
+model & lang & signal & auc\_observed & auc\_sim\_mean & auc\_sim\_lo & auc\_sim\_hi & auc\_adversarial\_down & auc\_adversarial\_up \\
+\midrule
+qwen2.5-7b & en & max\_entropy & 0.536 & 0.515 & 0.479 & 0.549 & 0.313 & 0.744 \\
+qwen2.5-7b & en & mean\_entropy & 0.558 & 0.530 & 0.493 & 0.565 & 0.334 & 0.763 \\
+qwen2.5-7b & en & perplexity & 0.563 & 0.534 & 0.497 & 0.567 & 0.337 & 0.767 \\
+qwen2.5-7b & en & probe\_en & 0.549 & 0.528 & 0.493 & 0.563 & 0.323 & 0.757 \\
+qwen2.5-7b & hi & max\_entropy & 0.488 & 0.490 & 0.460 & 0.518 & 0.271 & 0.717 \\
+qwen2.5-7b & hi & mean\_entropy & 0.455 & 0.467 & 0.438 & 0.500 & 0.242 & 0.686 \\
+qwen2.5-7b & hi & perplexity & 0.456 & 0.468 & 0.438 & 0.500 & 0.243 & 0.687 \\
+qwen2.5-7b & hi & probe\_en & 0.496 & 0.496 & 0.463 & 0.527 & 0.275 & 0.721 \\
+qwen2.5-7b & te & max\_entropy & 0.461 & 0.476 & 0.443 & 0.509 & 0.198 & 0.750 \\
+qwen2.5-7b & te & mean\_entropy & 0.509 & 0.504 & 0.468 & 0.540 & 0.233 & 0.782 \\
+qwen2.5-7b & te & perplexity & 0.532 & 0.517 & 0.483 & 0.552 & 0.250 & 0.794 \\
+qwen2.5-7b & te & probe\_en & 0.529 & 0.515 & 0.482 & 0.548 & 0.250 & 0.793 \\
+qwen2.5-7b & bn & max\_entropy & 0.554 & 0.533 & 0.500 & 0.564 & 0.305 & 0.773 \\
+qwen2.5-7b & bn & mean\_entropy & 0.563 & 0.538 & 0.505 & 0.571 & 0.311 & 0.783 \\
+qwen2.5-7b & bn & perplexity & 0.558 & 0.534 & 0.501 & 0.567 & 0.307 & 0.776 \\
+qwen2.5-7b & bn & probe\_en & 0.495 & 0.495 & 0.463 & 0.526 & 0.267 & 0.728 \\
+llama3.1-8b & en & max\_entropy & 0.537 & 0.508 & 0.468 & 0.552 & 0.304 & 0.748 \\
+llama3.1-8b & en & mean\_entropy & 0.559 & 0.522 & 0.479 & 0.563 & 0.321 & 0.769 \\
+llama3.1-8b & en & perplexity & 0.568 & 0.528 & 0.488 & 0.567 & 0.328 & 0.774 \\
+llama3.1-8b & en & probe\_en & 0.596 & 0.553 & 0.517 & 0.590 & 0.355 & 0.790 \\
+llama3.1-8b & hi & max\_entropy & 0.468 & 0.471 & 0.442 & 0.505 & 0.262 & 0.682 \\
+llama3.1-8b & hi & mean\_entropy & 0.497 & 0.492 & 0.463 & 0.522 & 0.287 & 0.708 \\
+llama3.1-8b & hi & perplexity & 0.484 & 0.483 & 0.453 & 0.513 & 0.275 & 0.699 \\
+llama3.1-8b & hi & probe\_en & 0.444 & 0.456 & 0.424 & 0.490 & 0.241 & 0.665 \\
+llama3.1-8b & te & max\_entropy & 0.556 & 0.530 & 0.497 & 0.561 & 0.302 & 0.783 \\
+llama3.1-8b & te & mean\_entropy & 0.583 & 0.548 & 0.516 & 0.578 & 0.322 & 0.796 \\
+llama3.1-8b & te & perplexity & 0.584 & 0.548 & 0.517 & 0.579 & 0.322 & 0.799 \\
+llama3.1-8b & te & probe\_en & 0.566 & 0.537 & 0.503 & 0.572 & 0.307 & 0.793 \\
+llama3.1-8b & bn & max\_entropy & 0.555 & 0.526 & 0.492 & 0.559 & 0.314 & 0.769 \\
+llama3.1-8b & bn & mean\_entropy & 0.533 & 0.512 & 0.478 & 0.548 & 0.296 & 0.755 \\
+llama3.1-8b & bn & perplexity & 0.525 & 0.507 & 0.472 & 0.542 & 0.288 & 0.750 \\
+llama3.1-8b & bn & probe\_en & 0.462 & 0.467 & 0.436 & 0.498 & 0.241 & 0.701 \\
+\bottomrule
+\end{tabular}
+\end{table}
