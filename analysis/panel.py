@@ -478,6 +478,15 @@ def judge_rates(judge_csv: Path) -> pd.DataFrame:
     return pd.DataFrame(rows).rename(columns={"pass_": "pass"})
 
 
+def judge_csvs(judge_csv: Path) -> dict:
+    """Human-label files per model: the Qwen2.5-7B sample, plus judge_check_<model>.csv beside it if present
+    (written by analysis/annotation_kit.py score)."""
+    out = {"qwen2.5-7b": Path(judge_csv)}
+    for f in Path(judge_csv).parent.glob("judge_check_*.csv"):
+        out[f.stem.removeprefix("judge_check_")] = f
+    return out
+
+
 def label_noise(frames: dict, judge_csv: Path, n_sim: int = B, seed: int = SEED) -> pd.DataFrame:
     """P1-4. Three views of how far matcher noise could move the within-error AUC (helps vs useless):
     auc_disattenuated: class-conditional noise (missed correct RAG answers behave like true helps) -> AUC moves away
@@ -489,16 +498,22 @@ def label_noise(frames: dict, judge_csv: Path, n_sim: int = B, seed: int = SEED)
     judge_subset rows: AUC on the human-labelled questions with automatic vs human-substituted labels."""
     if not Path(judge_csv).exists():
         return pd.DataFrame()
-    R = judge_rates(judge_csv)
-    rows = [dict(part="rates", model="qwen2.5-7b", **r) for r in R.to_dict("records")]
-    ra = R[R.lang == "all"].set_index(["pass", "kind"])
+    J = judge_csvs(judge_csv)
+    rows = []
+    RA, DRAWS = {}, {}
     rng = np.random.default_rng(seed)
-    # one draw of the four rates per simulation (Beta on unweighted counts, rescaled to the weighted point rate)
-    draws = {}
-    for (p, kd), r in ra.iterrows():
-        b = rng.beta(r.k + .5, r.n - r.k + .5, n_sim)
-        draws[(p, kd)] = np.clip(b * (r.rate_weighted / max(r.rate_unweighted, 1e-9)), 0, 1) if r.k else b
+    for jm, f in J.items():
+        R = judge_rates(f)
+        rows += [dict(part="rates", model=jm, **r) for r in R.to_dict("records")]
+        RA[jm] = R[R.lang == "all"].set_index(["pass", "kind"])
+        # one draw of the four rates per simulation (Beta on unweighted counts, rescaled to the weighted point rate)
+        DRAWS[jm] = {}
+        for (p, kd), r in RA[jm].iterrows():
+            b = rng.beta(r.k + .5, r.n - r.k + .5, n_sim)
+            DRAWS[jm][(p, kd)] = np.clip(b * (r.rate_weighted / max(r.rate_unweighted, 1e-9)), 0, 1) if r.k else b
     for m, df in frames.items():
+        src = m if m in J else "qwen2.5-7b"
+        ra, draws = RA[src], DRAWS[src]
         d = labelled(df)
         for l in _langs(d):
             g = d[d.lang == l]
@@ -550,8 +565,8 @@ def label_noise(frames: dict, judge_csv: Path, n_sim: int = B, seed: int = SEED)
                                  max_abs_shift_sim_95=float(np.nanquantile(np.abs(sim - obs), .95)),
                                  n_moved_useless_to_helps=int(round(n_up)), n_moved_helps_to_useless=int(round(n_dn)),
                                  auc_adversarial_up=adv["up"], auc_adversarial_down=adv["down"],
-                                 rates_from="qwen2.5-7b human labels (all languages pooled)" +
-                                            ("" if m == "qwen2.5-7b" else "; applied to this model unverified")))
+                                 rates_from=f"{src} human labels (all languages pooled)" +
+                                            ("" if src == m else "; applied to this model unverified")))
     # within-error AUC on the human-labelled questions themselves (one pass human, the other automatic)
     j = pd.read_csv(judge_csv)
     j = j[j.human_correct.notna()]

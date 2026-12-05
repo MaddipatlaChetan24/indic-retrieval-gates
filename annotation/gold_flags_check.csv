@@ -1,0 +1,121 @@
+parallel_id,question_en,answers_en,label,source_url,note,annotator
+par-0386,From which era did the practice of Indian classical music begin?,13th-14th centuries CE,wrong,https://en.wikipedia.org/wiki/Indian_classical_music,,human
+par-0079,Where is the supreme court of India located?,New Delhi,ok,https://en.wikipedia.org/wiki/Supreme_Court_of_India,,human
+par-0025,When was the name of that district changed to YSR district?,Kadapa,wrong,https://en.wikipedia.org/wiki/Kadapa_district,,human
+par-0236,How long did the 1971 war of independence of Bangladesh last?,13 days,wrong,https://en.wikipedia.org/wiki/Bangladesh_Liberation_War,,human
+par-0385,When was Radhika Kumaraswamy born?,11 November 1986,ok,https://en.wikipedia.org/wiki/Radhika_Kumaraswamy,,human
+par-0463,What is the current population of the Sinai Peninsula?,"1,400,000",ambiguous,https://en.wikipedia.org/wiki/Sinai_Peninsula,,human
+par-0305,When did astrology originate?,3rd millennium BC,ok,https://en.wikipedia.org/wiki/History_of_astrology,,human
+par-0161,Who is the first female textile designer in India?,Ritu Kumar,ambiguous,https://en.wikipedia.org/wiki/Ritu_Kumar,,human
+par-0269,Where did the politician Nara Chandrababu Naidu born in Chittoor district?,Naravaripalle,ok,https://en.wikipedia.org/wiki/N._Chandrababu_Naidu,,human
+par-0396,What is the name of the first film directed by Rahul Dholakia?,Kehtaa Hai Dil Baar Baar,ok,https://en.wikipedia.org/wiki/Rahul_Dholakia,,human
+par-0444,Which college did Engineer Mosharraf Hossain attend?,University of Dhak,ok,https://en.wikipedia.org/wiki/Mosharraf_Hossain,,human
+par-0020,What is the Bengali term for the word transgender?,shamakami,wrong,https://en.wikipedia.org/wiki/Transgender,,human
+par-0042,What is the total number of mantras mentioned in the Vedas?,four,wrong,https://en.wikipedia.org/wiki/Vedas,,human
+par-0215,What is the main festival for the Hindus?,Diwali,ambiguous,https://en.wikipedia.org/wiki/Diwali,,human
+par-0316,"Who is the current Chief Minister of Manipur, India?",Nongthombam Biren Singh,wrong,https://en.wikipedia.org/wiki/Manipur,,human
+par-0111,Who was the finance minister of Bangladesh in 2011?,Abul Maal Abdul Muhith,ok,https://en.wikipedia.org/wiki/Abul_Maal_Abdul_Muhith,,human
+par-0028,In which year was the novel Padma Nadir Majhi first published?,1993,wrong,https://en.wikipedia.org/wiki/Padma_Nadir_Majhi,,human
+par-0285,Famous Bengali musician Manna Dey first composed music for which Hindi film?,Tamanna,ok,https://en.wikipedia.org/wiki/Manna_Dey,,human
+par-0353,What was the name of the first film starring Indian actress Alia Bhatt?,Student of the Year,ok,https://en.wikipedia.org/wiki/Alia_Bhatt,,human
+par-0392,What is the total number of verses in Bhagavata Purana?,"between 16,000 and 18,000",ok,https://en.wikipedia.org/wiki/Bhagavata_Purana,,human
+par-0242,Who's the chief minister of Bihar in 2002?,Rabri Devi,ok,https://en.wikipedia.org/wiki/Rabri_Devi,,human
+par-0465,Is Hajj one of the five pillars of Islam?,Five Pillars,wrong,https://en.wikipedia.org/wiki/Five_Pillars_of_Islam,,human
+par-0229,How many upazilas are there in Naogaon district?,11,ok,https://en.wikipedia.org/wiki/Naogaon_District,,human
+par-0075,what is the term of office of the chief election commissioner?,5 years,wrong,https://en.wikipedia.org/wiki/Chief_Election_Commissioner_of_India,,human
+par-0250,Who is the lead actor in Nayakudu movie?,"Akkineni Nageshwara Rao, Jayalalitha",ok,https://en.wikipedia.org/wiki/Nayakudu,,human
+par-0167,Which mandal exists in the west of Koyyuru mandal?,Visakhapatnam,wrong,https://en.wikipedia.org/wiki/Koyyuru,,human
+par-0337,Who is the lead actor in Brahmana movie?,"Krishnam Raju, Sharada and Jayasudha",ok,https://en.wikipedia.org/wiki/Brahmana,,human
+par-0486,In 1972 who was the education minister of Bangladesh when the Dalal Act was made ?,Sheikh Mujibur Rahman,wrong,,none found,human
+par-0492,"What is the name of the first Dalai Lama of the Dge-Lugs religious group, one of the major denominations of Tibetan Buddhism?",Sonam Gyatso,wrong,https://en.wikipedia.org/wiki/1st_Dalai_Lama,,human
+par-0406,In which book was the word Jannat first used?,Quran,ambiguous,https://en.wikipedia.org/wiki/Jannah,,human
+par-0404,When was the movie Chitram released?,2000,ok,https://en.wikipedia.org/wiki/Chitram,,human
+par-0373,Where is the original manuscript of the Quran preserved?,Bibliothèque nationale de France,wrong,https://en.wikipedia.org/wiki/Quran,,human
+par-0053,Who is the first captain of Indian national cricket team?,Ajit Wadekar,wrong,https://en.wikipedia.org/wiki/India_national_cricket_team,,human
+par-0431,Who was the first president of independent Pakistan?,Iskander Mirza,ok,https://en.wikipedia.org/wiki/Iskander_Mirza,,human
+par-0377,What is the name of the largest country in South Asia?,India,ok,https://en.wikipedia.org/wiki/South_Asia,,human
+par-0363,What is the name of Laila bint Al-Minhal's father?,Al Minhal,ambiguous,,none found,human
+par-0155,How many districts are in the neighborhood of Amritsar district?,22,wrong,https://en.wikipedia.org/wiki/Amritsar_district,,human
+par-0455,Which company produces the India's Daughter series?,BBC,ok,https://en.wikipedia.org/wiki/India%27s_Daughter,,human
+par-0264,Who is the first Indian to go to space travel?,Rakesh Sharma,ok,https://en.wikipedia.org/wiki/Rakesh_Sharma,,human
+par-0360,What is the another name for Visakhapatnam?,Vizag () and Waltair,ok,https://en.wikipedia.org/wiki/Visakhapatnam,,human
+par-0341,In which year the first film festival of independent Bangladesh was organized?,1995,ambiguous,,none found,human
+par-0085,What is the area of Palamaneru town?,"683 meters (2,244 ft)",wrong,https://en.wikipedia.org/wiki/Palamaner,,human
+par-0244,Which is the most ancient tree in India?,Great Banyan,ambiguous,https://en.wikipedia.org/wiki/The_Great_Banyan,,human
+par-0238,What is the name of the first novel written by Sarat Chandra Chatterjee?,Palli Samaj,wrong,https://en.wikipedia.org/wiki/Sarat_Chandra_Chattopadhyay,,human
+par-0456,How many years was Amir Abdullah Khan Niazi in charge of martial law administrator?,1966–67,wrong,https://en.wikipedia.org/wiki/A._A._K._Niazi,,human
+par-0170,What is the birthplace of Nannaya?,Telugu,wrong,https://en.wikipedia.org/wiki/Nannaya,,human
+par-0131,How many Hindi films has Alia Bhatt acted in with Shah Rukh Khan?,Alia Bhatt,wrong,https://en.wikipedia.org/wiki/Alia_Bhatt_filmography,,human
+par-0034,Which is the first film starring the famous Bangladeshi heroine Shabnam?,Samunda,ambiguous,,none found,human
+par-0307,How many mandals from Visakhapatnam district were joined to Srikakulam district?,38,wrong,https://en.wikipedia.org/wiki/Visakhapatnam_district,,human
+par-0152,What is the first movie released in Telugu?,Bhishma Pratigna,ok,https://en.wikipedia.org/wiki/Bhishma_Pratigna_(1921_film),,human
+par-0218,What is the name of the first film directed by eminent film director and writer Satyajit Ray?,Pather Panchali,ok,https://en.wikipedia.org/wiki/Satyajit_Ray,,human
+par-0365,"According to the 2011 census, what is the population of Uttarakhand state?","10,086,292",ok,https://en.wikipedia.org/wiki/Uttarakhand,,human
+par-0473,Which god is being worshiped in Tirumala Tirupati?,Venkateswara,ok,https://en.wikipedia.org/wiki/Venkateswara_Temple,,human
+par-0129,Which is the highest mountain in Ladakh?,Stok Kangr,wrong,https://en.wikipedia.org/wiki/Stok_Kangri,,human
+par-0322,When was the port of Calcutta built?,1870,ambiguous,https://en.wikipedia.org/wiki/Kolkata_Port,,human
+par-0052,What was the official language of the Khilji dynasty?,Khalaj,wrong,https://en.wikipedia.org/wiki/Khalji_dynasty,,human
+par-0290,How many districts are there across Andhra Pradesh in 2017?,It has a total of 13 districts,ok,https://en.wikipedia.org/wiki/Andhra_Pradesh,,human
+par-0060,How many hadiths are there in Islam?,six,wrong,https://en.wikipedia.org/wiki/Kutub_al-Sittah,,human
+par-0228,What is the name of the first basic literary epic written in Bengali language?,Radha and Krishna,wrong,https://en.wikipedia.org/wiki/Bengali_literature,,human
+par-0213,Which mandal exists in the east of Gangavaram mandal?,Ganaga-varam,ambiguous,https://en.wikipedia.org/wiki/Gangavaram,,human
+par-0115,Abdur Rahman Khan was an heir of which dynasty?,Afghanistan,wrong,https://en.wikipedia.org/wiki/Abdur_Rahman_Khan,,human
+par-0223,Who was the Prime Minister of Pakistan in 2001?,Pervez Musharraf,wrong,https://en.wikipedia.org/wiki/Pervez_Musharraf,,human
+par-0097,"In the history of Sylhet, what period is meant by Muslim rule?",Islamic influence in Sylhet,wrong,https://en.wikipedia.org/wiki/History_of_Sylhet,,human
+par-0065,"Who was the first to establish a military-run ""cadet college""?",John Le Marchant,ambiguous,https://en.wikipedia.org/wiki/John_Le_Marchant,,human
+par-0207,Who was the first president of the Communist Party of India?,Elamkulam Manakkal Sankaran Namboodiripad,wrong,https://en.wikipedia.org/wiki/Communist_Party_of_India,,human
+par-0045,Which religion is closely associated with the word 'Salam'?,Arabic,wrong,https://en.wikipedia.org/wiki/Salam,,human
+par-0178,When was Paritala Ravi born?,30 August 1958,ok,https://en.wikipedia.org/wiki/Paritala_Ravi,,human
+par-0487,In what year did Akbar Ali Khan get his bachelor's degree?,1964 and 1965,ambiguous,https://en.wikipedia.org/wiki/Akbar_Ali_Khan,,human
+par-0394,Who is the prime minister of India in 1989?,Rajiv Ratna Gandhi,wrong,https://en.wikipedia.org/wiki/V._P._Singh,,human
+par-0333,Which is the capital of the Khyber-Pakhtunkhwa state of Pakistan?,Pushkalavati,wrong,https://en.wikipedia.org/wiki/Khyber_Pakhtunkhwa,,human
+par-0015,What is the first Telugu movie with Hip Hop Aadi as it's music director?,Aadi,ambiguous,https://en.wikipedia.org/wiki/Hiphop_Tamizha,,human
+par-0145,When was the movie Swagatham released?,2008,ok,https://en.wikipedia.org/wiki/Swagatham,,human
+par-0041,Which is the first movie that came under Goodavalli Ramabrahmam's director?,"""Draupadi Vasthrapharanam""",ok,,none found,human
+par-0440,When was the book A Passage to India first published?,1924,ok,https://en.wikipedia.org/wiki/A_Passage_to_India,,human
+par-0000,Who directed the movie Gamyam?,Radha Krishna Jagarlamudi,ok,https://en.wikipedia.org/wiki/Gamyam,,human
+par-0076,How many revenue mandals are there in West Godavari district?,5,wrong,https://en.wikipedia.org/wiki/West_Godavari_district,,human
+par-0239,What is the daily energy generation capacity of Nagarjuna Sagar dam?,815.6 MW,wrong,https://en.wikipedia.org/wiki/Nagarjuna_Sagar_Dam,,human
+par-0336,"How many Hindus live in Dhaka, the capital of Bangladesh?",17million,wrong,https://en.wikipedia.org/wiki/Dhaka,,human
+par-0355,What is the highly cultivated crop in Guntur district?,paddy,ok,https://en.wikipedia.org/wiki/Guntur_district,,human
+par-0287,What is Aam Aadmi Party leader Anna Hazare's father's name?,Baburao Hazare,ok,https://en.wikipedia.org/wiki/Anna_Hazare,,human
+par-0046,What is the name of the international airport located in Krishna district?,Vijayawada Airport,ok,https://en.wikipedia.org/wiki/Vijayawada_Airport,,human
+par-0476,"Whose son is Indra, the king of Hindu gods?",Jayanta,wrong,https://en.wikipedia.org/wiki/Jayanta,,human
+par-0420,Shahidul Alam Sachchu of Bangladesh started his acting career by acting in which television drama?,Meghla Akash,wrong,https://en.wikipedia.org/wiki/Shahidul_Alam_Sachchu,,human
+par-0340,Who was the director of the first film starring Indian actor Imran Khan?,Abbas Tyrewala,ok,https://en.wikipedia.org/wiki/Imran_Khan_(film_actor),,human
+par-0399,Which is the most populous city in Comilla district?,Chittagong,wrong,https://en.wikipedia.org/wiki/Comilla_District,,human
+par-0219,Who is the first female writer in Bangladesh?,Begum Rokeya,ambiguous,https://en.wikipedia.org/wiki/Begum_Rokeya,,human
+par-0283,"Who was the producer of the Hindi film ""Ra.One"" made in 2011?","Bobby Chawla, but Gauri Khan later stepped in",wrong,https://en.wikipedia.org/wiki/Ra.One,,human
+par-0460,Where is the largest prostitute area in Asia located?,Hong Kong,ambiguous,https://en.wikipedia.org/wiki/Red-light_district,,human
+par-0448,What is the name of the first film of Bangladeshi model and actress Jaya Ahsan?,Aborto,ok,https://en.wikipedia.org/wiki/Jaya_Ahsan,,human
+par-0453,Who is the director for Doctor Chakravathi movie?,Adurthi Subba Rao,ok,https://en.wikipedia.org/wiki/Doctor_Chakravarty,,human
+par-0035,What is the name of the largest forest in Assam?,Dehing Patkai,ambiguous,https://en.wikipedia.org/wiki/Dehing_Patkai_National_Park,,human
+par-0429,According to Hindu mythology who is the brother of Lord Krishna?,Balarama,ok,https://en.wikipedia.org/wiki/Balarama,,human
+par-0144,Who was the first Vice Chancellor of Rajshahi University of Engineering and Technology?,Itrat Hossain Zuberi,ok,https://en.wikipedia.org/wiki/Rajshahi_University_of_Engineering_%26_Technology,,human
+par-0187,When was the first telecommunication network launched in India?,VSNL,wrong,https://en.wikipedia.org/wiki/Telecommunications_in_India,,human
+par-0397,Who is the director of the Telugu movie Meelo Evaru Kotiswarudu?,E. Satti Babu,ok,https://en.wikipedia.org/wiki/Meelo_Evaru_Koteeswarudu,,human
+par-0490,Which is the biggest church in India?,Catholic,wrong,https://en.wikipedia.org/wiki/Churches_in_India,,human
+par-0419,Leader of which party worked as the chief minister of Madhya Pradesh in 2015?,Bharatiya Janata Party,ok,https://en.wikipedia.org/wiki/Madhya_Pradesh,,human
+par-0063,Where is the headquarters of the Indian Space Research Organization?,Bengaluru,ok,https://en.wikipedia.org/wiki/Indian_Space_Research_Organisation,,human
+par-0421,Who is the first female prime minister of India?,Indira Priyadarshini Gandhi,ok,https://en.wikipedia.org/wiki/Indira_Gandhi,,human
+par-0376,Sher-e-Bangla Abul Kashem Fazlul Huq became the Governor of East Pakistan in which year?,1956,ok,https://en.wikipedia.org/wiki/A._K._Fazlul_Huq,,human
+par-0268,Which is the oldest of Indian language?,Vedic Sanskrit,ambiguous,https://en.wikipedia.org/wiki/Vedic_Sanskrit,,human
+par-0304,Who directed the movie Amar?,Mehboob Khan,ok,https://en.wikipedia.org/wiki/Amar_(1954_film),,human
+par-0469,Which empire ruled Tibet after the fall of the Qing Dynasty?,Government of the Republic of China,ambiguous,https://en.wikipedia.org/wiki/Tibet_(1912%E2%80%931951),,human
+par-0113,What is the name of the first book written by Bangladeshi feminist writer Taslima Nasrin?,"Meyebela, My Bengali Girlhood",wrong,https://en.wikipedia.org/wiki/Taslima_Nasrin,,human
+par-0121,Who is the Chief Secretary of Indian Air Force?,Marshal Birender Singh Dhanoa,wrong,https://en.wikipedia.org/wiki/Birender_Singh_Dhanoa,,human
+par-0186,Which is the highly populated district in Telangana state in 2001?,Warangal,wrong,https://en.wikipedia.org/wiki/Telangana,,human
+par-0132,What are the total current population in West bengal ?,"91,347,736",wrong,https://en.wikipedia.org/wiki/West_Bengal,,human
+par-0127,What is the name of the largest city in Uttar Pradesh in terms of size?,Kanpur,ambiguous,https://en.wikipedia.org/wiki/Uttar_Pradesh,,human
+par-0169,What is the main language of the state of Chhattisgarh?,Chhattisgarhi,ok,https://en.wikipedia.org/wiki/Chhattisgarhi_language,,human
+par-0389,What is the name of the father of Bangladeshi politician Muhammad Kamaruzzaman?,Moulavi Insan Ali Sarker,ok,https://en.wikipedia.org/wiki/Muhammad_Kamaruzzaman,,human
+par-0117,Which is the first mobile tower built in Sangam mandal?,Madurai telecom,wrong,,none found,human
+par-0428,What is the current total population of Chennai?,"4,646,732",wrong,https://en.wikipedia.org/wiki/Chennai,,human
+par-0260,Which country ranks first in the world in agricultural production?,India,wrong,https://en.wikipedia.org/wiki/Agriculture,,human
+par-0474,Which is the largest city of Sylhet division in terms of size?,Sylhet,wrong,https://en.wikipedia.org/wiki/Sylhet,,human
+par-0163,Which district of West Bengal is famous for its Baul songs?,Baul,wrong,https://en.wikipedia.org/wiki/Baul,,human
+par-0122,In which state of India do you see the establishment year ?,"Maharashtra, northern Karnataka, Andhra Pradesh, Odisha, Gujarat, Telangana and Rajasthan",wrong,https://en.wikipedia.org/wiki/States_and_union_territories_of_India,,human
+par-0276,What is the height of the Dwarakadeesh Hindu temple?,51.8 m,ambiguous,https://en.wikipedia.org/wiki/Dwarkadhish_Temple,,human
+par-0038,Who is the current Chief Minister of the Indian state of Tamil Nadu?,Edappadi K.Palanisamy,wrong,https://en.wikipedia.org/wiki/Tamil_Nadu,,human
+par-0179,Who is the current captain of Bangladesh International Cricket Team?,Habibul Bashar,wrong,https://en.wikipedia.org/wiki/Bangladesh_national_cricket_team,,human
+par-0189,Which region of India receives maximum rainfall throughout the year?,monsoon,wrong,https://en.wikipedia.org/wiki/Mawsynram,,human

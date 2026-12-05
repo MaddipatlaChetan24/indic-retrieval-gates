@@ -80,7 +80,8 @@ BUDGET_METHODS = {"oracle": "Oracle (retrieve iff it helps)", "gate_lang": "LAG,
                   "random": "Random"}
 
 
-def budget_curves(curves: pd.DataFrame, settings: pd.DataFrame, path: Path, alpha=0.2, show_settings: bool = False):
+def budget_curves(curves: pd.DataFrame, settings: pd.DataFrame, path: Path, alpha=0.2, show_settings: bool = False,
+                  bands: pd.DataFrame | None = None, panel_start: int | None = None):
     """Accuracy vs budget per language. Calibrated operating points are in tables/settings.csv; they are drawn only
     with show_settings=True (off for the paper figure: they overlapped and duplicated the table)."""
     if curves.empty:
@@ -95,14 +96,19 @@ def budget_curves(curves: pd.DataFrame, settings: pd.DataFrame, path: Path, alph
             g = c[c.method == m]
             if not g.empty:
                 ax.plot(g.budget, g.acc_in, color=col, ls=ls, marker=mk, markevery=5, label=name)
+            if bands is not None:
+                b = bands[(bands.lang == l) & (bands.method == m)]
+                if not b.empty:
+                    ax.fill_between(b.budget, b.lo, b.hi, color=col, alpha=0.15, lw=0)
         if show_settings and not settings.empty:
             for s, (col, mk) in SETTING_STYLE.items():
                 p = settings[(settings.lang == l) & (settings.setting == s) & (settings.alpha == alpha)]
                 if not p.empty:
                     ax.scatter(p.budget, p.acc_in, color=col, marker=mk, s=70, edgecolor="black", linewidth=0.6, zorder=5,
                                label=f"{SETTING_LABEL[s]} (α={alpha})")
-        ax.set_title(_ln(l), fontsize=9)
-        ax.set_xlabel("retrieval budget", fontsize=9)
+        pl = "" if panel_start is None else f"({chr(ord('a') + panel_start + langs.index(l))}) "
+        ax.set_title(pl + _ln(l), fontsize=9)
+        ax.set_xlabel("passage-injection rate", fontsize=9)
         ax.tick_params(labelsize=8)
     axes[0].set_ylabel("accuracy (In-Acc)", fontsize=9)
     h, lab = _handles(axes[:len(langs)])
@@ -155,7 +161,7 @@ def conformal(settings: pd.DataFrame, path: Path):
     _save(fig, path)
 
 
-def label_sweep(sw: pd.DataFrame, path: Path, alpha=0.2):
+def label_sweep(sw: pd.DataFrame, path: Path, alpha=0.2, panel_start: int | None = None):
     """x axis is categorical (equally spaced label budgets); legend outside the panels (REVIEW round 2, N6)."""
     s = sw[(sw.alpha == alpha) & (sw.reps > 0)] if not sw.empty else sw
     if s.empty:
@@ -171,11 +177,15 @@ def label_sweep(sw: pd.DataFrame, path: Path, alpha=0.2):
         a1.errorbar(x, g.fnr_mean, yerr=g.fnr_sd, color=col, marker=mk, lw=1, capsize=2, label=_ln(l))
         a2.errorbar(x, g.budget_mean, yerr=g.budget_sd, color=col, marker=mk, lw=1, capsize=2, label=_ln(l))
     a1.axhline(alpha, color="#999999", ls=":", lw=1, label=f"α = {alpha}")
-    for a, yl in ((a1, "realised missed-gain rate"), (a2, "retrieval budget")):
-        a.set_xticks(range(len(ks)), [str(k) for k in ks])
+    for a, yl in ((a1, "realised missed-gain rate"), (a2, "passage-injection rate")):
+        lab = dict(zip(s.k, s.k_label)) if "k_label" in s else {}
+        a.set_xticks(range(len(ks)), [str(lab.get(k, k)) for k in ks])
         a.set_xlim(-0.4, len(ks) - 0.6)
         a.set_xlabel("labelled questions per language (calibration)")
         a.set_ylabel(yl)
+    if panel_start is not None:
+        for j, a in enumerate((a1, a2)):
+            a.set_title(f"({chr(ord('a') + panel_start + j)})", fontsize=8, loc="left")
     fig.suptitle(f"English-trained gate, per-language threshold, α={alpha} (mean ± sd over resamples)", fontsize=8)
     h, lab = a1.get_legend_handles_labels()
     fig.tight_layout(rect=(0, 0.08, 1, 1))

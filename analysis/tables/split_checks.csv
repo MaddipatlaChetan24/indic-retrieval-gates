@@ -1,0 +1,7 @@
+check,n_keys,violations
+fixed split constant within question key,2500,0
+cross-fit (seed 13): one fold per question key,2302,0
+cross-fit: keys present in all four languages (parallel),302,0
+refit bootstrap (20 replicates): all copies of a key in one fold,20,0
+held-out Indic rows whose English twin trains the probe (fold 0),644,0
+duplicate question texts within a language (reported),0,0

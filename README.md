@@ -1,6 +1,6 @@
-# Uncertainty Finds Errors, Not the Ones Retrieval Can Fix: Evaluating When-to-Retrieve Gates in Hindi, Telugu and Bengali
+# Evaluating Retrieval Gain and Uncertainty-Based Adaptive Retrieval in Low-Resource Indic Question Answering
 
-Code and evaluation data for *Uncertainty Finds Errors, Not the Ones Retrieval Can Fix: Evaluating When-to-Retrieve Gates in Hindi, Telugu and Bengali* (Frontiers in Artificial Intelligence, submitted).
+Code and evaluation data for *Evaluating Retrieval Gain and Uncertainty-Based Adaptive Retrieval in Low-Resource Indic Question Answering* (Frontiers in Artificial Intelligence, submitted).
 
 The study asks whether cheap uncertainty signals that decide *when* a language model should retrieve still work
 when the question is in Hindi, Telugu or Bengali instead of English, and whether a per-language conformal
@@ -47,9 +47,27 @@ states; see Data below) and unpack it at the repository root, then:
 ```
 
 Without `--referee3-refit`, `make_all` takes about 30 min on CPU (including the strict-match pass) but does not
-rebuild `tables/lag_vs_maxent_seeds.csv`: the 50 fold seeds and 200 refit-bootstrap replicates behind the refit
+rebuild `tables/lag_vs_maxent_seeds.csv`: the 50 fold seeds and the first 200 refit-bootstrap replicates behind the refit
 row of Table 5 and Table S-lagseeds. The flag adds about 50 min per model (three models). The 14B size-trend
 tables are rebuilt only when `results/qwen2.5-14b/` is present; otherwise `make_all` prints a warning.
+
+Analyses added in revision (each reads saved outputs only; run after `make_all`):
+
+```bash
+.venv/bin/python -m analysis.matched_gates --n-boot 1000        # matched cross-fitted gates, TOST (Table S-matched)
+.venv/bin/python -m analysis.cost_pareto                        # per-question cost, p50/p95 latency, Pareto fronts
+.venv/bin/python -m analysis.label_sweep_cal                    # label sweep, calibration-only pool (Figure 2)
+.venv/bin/python -m analysis.budget_figure                      # Figure 3 with bootstrap bands
+.venv/bin/python -m analysis.split_checks                       # fold/split overlap assertions, split manifest
+.venv/bin/python -m analysis.bm25_miracl_dev                    # BM25 indexes on MIRACL dev qrels (needs indexes)
+.venv/bin/python -m analysis.helps_counts                       # n and helps counts used in captions
+.venv/bin/python -m analysis.refit_more --reps 1000 --no-summary && .venv/bin/python -m analysis.refit_more --summary-only
+.venv/bin/python -m analysis.refit_extend --reps 1000 && .venv/bin/python -m analysis.referee3 --parts Bsum
+.venv/bin/python -m analysis.refit_mc                           # Monte Carlo error of the refit intervals
+.venv/bin/python paper/tables/build_tables.py && bash paper/build_pdf.sh
+```
+
+The refit bootstrap (1,000 replicates per model) takes several hours on CPU and is resumable.
 
 `analysis/manifest.json` records the configuration of each run. Seeds are fixed (13); the bootstrap uses
 1,000 resamples and the guarantee check 1,000 calibration/test re-splits.
